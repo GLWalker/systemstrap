@@ -81,7 +81,7 @@ $class_name = (strpos($slug, 'page') !== false)
 // Output the dynamic template part block
 $block_attrs = [
   'slug' => "part-{$slug}",
-  'theme' => 'systemstrap',
+  // 'theme' => 'systemstrap',
   'tagName' => 'main',
   'area' => 'uncategorized',
   'className' => $class_name,
