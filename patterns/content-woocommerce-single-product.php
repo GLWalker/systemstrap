@@ -70,9 +70,9 @@
 					<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|10","margin":{"bottom":"var:preset|spacing|20"}}},"layout":{"type":"constrained"}} -->
 					<div class="wp-block-group" style="margin-bottom:var(--wp--preset--spacing--20)">
 
-						<!-- wp:post-terms {"term":"product_cat","prefix":"Category: ","separator":" ","className":"is-style-system-badge","style":{"layout":{"selfStretch":"fit","flexSize":null}}} /-->
+						<!-- wp:post-terms {"term":"product_cat",<?php echo substr( serialize_block_attributes( array( 'prefix' => __( 'Category: ', 'systemstrap' ) ) ), 1, -1 ); ?>,"separator":" ","className":"is-style-system-badge","style":{"layout":{"selfStretch":"fit","flexSize":null}}} /-->
 
-						<!-- wp:post-terms {"term":"product_tag","prefix":"Tags: ","separator":" ","className":"is-style-system-badge"} /-->
+						<!-- wp:post-terms {"term":"product_tag",<?php echo substr( serialize_block_attributes( array( 'prefix' => __( 'Tags: ', 'systemstrap' ) ) ), 1, -1 ); ?>,"separator":" ","className":"is-style-system-badge"} /-->
 
 						<!-- wp:woocommerce/product-sku /-->
 

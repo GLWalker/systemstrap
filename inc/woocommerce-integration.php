@@ -471,12 +471,14 @@ function strap_woocommerce_register_reviews_pagination_styles( $assets ) {
 		'woocommerce/product-reviews-pagination-numbers',
 		'woocommerce/product-reviews-pagination-next',
 	);
+	$registry = WP_Block_Styles_Registry::get_instance();
 	foreach ( $assets['core/comments-pagination'] ?? array() as $token => $styles ) {
 		$name = substr( $token, strlen( 'is-style-' ) );
 		$asset = $styles['core-comments-pagination-' . $name ];
 		$handle = 'strap-woocommerce-product-reviews-pagination-' . $name;
 		$asset['handle'] = $handle;
-		$label = str_replace( 'System Ui', 'System UI', ucwords( str_replace( '-', ' ', $name ) ) );
+		$style = $registry->get_registered( 'core/comments-pagination', $name );
+		$label = $style['label'] ?? str_replace( 'System Ui', 'System UI', ucwords( str_replace( '-', ' ', $name ) ) );
 		foreach ( $blocks as $block_name ) {
 			$assets[ $block_name ][ $token ][ $handle ] = $asset;
 			register_block_style( $block_name, array( 'name' => $name, 'label' => $label ) );

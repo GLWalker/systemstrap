@@ -459,16 +459,16 @@ function strap_register_woocommerce_product_categories_compatibility() {
 
 	$styles = array(
 		'system-badge'      => array(
-			'label' => 'System Badge',
+			'label' => __( 'System Badge', 'systemstrap' ),
 		),
 		'system-flat-list'  => array(
-			'label' => 'System Flat List',
+			'label' => __( 'System Flat List', 'systemstrap' ),
 		),
 		'system-list'       => array(
-			'label' => 'System List',
+			'label' => __( 'System List', 'systemstrap' ),
 		),
 		'system-list-flush' => array(
-			'label' => 'System List Flush',
+			'label' => __( 'System List Flush', 'systemstrap' ),
 		),
 	);
 

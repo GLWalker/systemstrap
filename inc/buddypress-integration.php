@@ -1546,7 +1546,7 @@ add_action('init', 'strap_buddypress_register_sidebar_render_filters', 21);
  */
 function strap_buddypress_dynamic_directory_semantics($block_content, $block)
 {
-	$labels = array('bp/dynamic-members' => array('Members directory', 'Member sorting options', 'Members'), 'bp/dynamic-groups' => array('Groups directory', 'Group sorting options', 'Groups'));
+	$labels = array('bp/dynamic-members' => array(__('Members directory', 'systemstrap'), __('Member sorting options', 'systemstrap'), __('Members', 'systemstrap')), 'bp/dynamic-groups' => array(__('Groups directory', 'systemstrap'), __('Group sorting options', 'systemstrap'), __('Groups', 'systemstrap')));
 	$name   = $block['blockName'] ?? '';
 	if (! isset($labels[$name]) || ! class_exists('WP_HTML_Tag_Processor')) {
 		return $block_content;
@@ -1590,6 +1590,7 @@ function strap_buddypress_render_directory_group_cover()
 	printf(
 		'<div class="strap-bp-group-card-cover"><img src="%1$s" alt="%2$s" /></div>',
 		esc_url($cover_url),
+		/* translators: %s: BuddyPress group name. */
 		esc_attr(sprintf(__('%s group cover', 'systemstrap'), bp_get_group_name()))
 	);
 }

@@ -145,6 +145,31 @@ function strap_register_block_styles() {
 		'core-accordion-system-flat-panel' => 'core-accordion-system-accordion',
 	);
 
+	$variation_labels = array(
+		'system-accordion'                    => __( 'System Accordion', 'systemstrap' ),
+		'system-badge'                        => __( 'System Badge', 'systemstrap' ),
+		'system-classic'                      => __( 'System Classic', 'systemstrap' ),
+		'system-details'                      => __( 'System Details', 'systemstrap' ),
+		'system-flat-list'                    => __( 'System Flat List', 'systemstrap' ),
+		'system-flat-panel'                   => __( 'System Flat Panel', 'systemstrap' ),
+		'system-list'                         => __( 'System List', 'systemstrap' ),
+		'system-nav-button'                   => __( 'System Nav Button', 'systemstrap' ),
+		'system-nav-gen'                      => __( 'System Nav Gen', 'systemstrap' ),
+		'system-panel'                        => __( 'System Panel', 'systemstrap' ),
+		'system-panel-footer'                 => __( 'System Panel Footer', 'systemstrap' ),
+		'system-panel-header'                 => __( 'System Panel Header', 'systemstrap' ),
+		'system-tags'                         => __( 'System Tags', 'systemstrap' ),
+		'system-ui-pagination'                => __( 'System UI Pagination', 'systemstrap' ),
+		'system-ui-pagination-badge'          => __( 'System UI Pagination Badge', 'systemstrap' ),
+		'system-ui-pagination-outline'        => __( 'System UI Pagination Outline', 'systemstrap' ),
+		'system-ui-pagination-pill'           => __( 'System UI Pagination Pill', 'systemstrap' ),
+		'system-ui-pagination-pill-outline'   => __( 'System UI Pagination Pill Outline', 'systemstrap' ),
+		'system-ui-pagination-square'         => __( 'System UI Pagination Square', 'systemstrap' ),
+		'system-ui-pagination-square-outline' => __( 'System UI Pagination Square Outline', 'systemstrap' ),
+		'system-ui-query'                     => __( 'System UI Query', 'systemstrap' ),
+		'system-vertical'                     => __( 'System Vertical', 'systemstrap' ),
+	);
+
 	// Derive variation registrations and their asset loading paths from filenames.
 	// Expected filename format: [namespace]-[block]-[variation].css (e.g., core-details-system-details.css)
 	foreach ( $files_to_process as $file ) {
@@ -202,24 +227,22 @@ function strap_register_block_styles() {
 			}
 
 			// 2. Register the Block Style Variation and map it to the handle
-			$variation_label = ucwords( str_replace( '-', ' ', $variation_name ) );
+			$variation_label = $variation_labels[ $variation_name ] ?? str_replace( 'System Ui', 'System UI', ucwords( str_replace( '-', ' ', $variation_name ) ) );
 
 			if ( 'system-flat-panel' === $variation_name ) {
 				if ( 'core/details' === $block_name ) {
-					$variation_label = 'System Flat Details';
+					$variation_label = __( 'System Flat Details', 'systemstrap' );
 				} elseif ( 'core/accordion' === $block_name ) {
-					$variation_label = 'System Flat Accordion';
+					$variation_label = __( 'System Flat Accordion', 'systemstrap' );
 				} elseif ( in_array( $block_name, array( 'core/tabs', 'core/tab-panels' ), true ) ) {
-					$variation_label = 'System Flat Panel';
+					$variation_label = __( 'System Flat Panel', 'systemstrap' );
 				} else {
-					$variation_label = 'System Flat';
+					$variation_label = __( 'System Flat', 'systemstrap' );
 				}
 			} elseif ( 'core/tabs' === $block_name && 'system-classic' === $variation_name ) {
-				$variation_label = 'Classic';
+				$variation_label = __( 'Classic', 'systemstrap' );
 			} elseif ( 'core/tabs' === $block_name && 'system-vertical' === $variation_name ) {
-				$variation_label = 'Vertical';
-			} elseif ( str_starts_with( $variation_name, 'system-ui-pagination' ) ) {
-				$variation_label = str_replace( 'System Ui', 'System UI', $variation_label );
+				$variation_label = __( 'Vertical', 'systemstrap' );
 			}
 
 			$variation = array(
@@ -244,7 +267,9 @@ function strap_register_block_styles() {
 			if ( str_starts_with( $variation_name, 'system-list' ) && ! in_array( $block_name, array( 'core/comments', 'core/latest-comments', 'core/tabs', 'core/tab-list' ), true ) ) {
 				$flush = $variation;
 				$flush['name'] .= '-flush';
-				$flush['label'] = ucwords( str_replace( '-', ' ', $variation_name ) ) . ' Flush';
+				$flush['label'] = 'system-list' === $variation_name
+					? __( 'System List Flush', 'systemstrap' )
+					: ucwords( str_replace( '-', ' ', $variation_name ) ) . ' Flush';
 				$conditional_assets[ $block_name ][ 'is-style-' . $flush['name'] ][ $handle ] = $asset;
 				register_block_style( $block_name, $flush );
 			}
@@ -297,7 +322,7 @@ function strap_load_conditional_variation_assets( $assets_by_block, $ordered_han
 		}
 
 		$queue = wp_styles();
-		$registered = $registered_by_queue->contains( $queue ) ? $registered_by_queue[ $queue ] : array();
+		$registered = $registered_by_queue->offsetExists( $queue ) ? $registered_by_queue[ $queue ] : array();
 
 		foreach ( $variations as $assets ) {
 			foreach ( $assets as $handle => $asset ) {

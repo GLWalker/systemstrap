@@ -5,7 +5,7 @@
  * Categories: systemstrap
  */
 ?>
-<!-- wp:group {"metadata":{"name":"Colors Modal"},"className":"is-style-system-panel is-style-system-modal systemstrap-color-modal","backgroundColor":"base","layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{<?php echo substr( serialize_block_attributes( array( 'name' => __( 'Colors Modal', 'systemstrap' ) ) ), 1, -1 ); ?>},"className":"is-style-system-panel is-style-system-modal systemstrap-color-modal","backgroundColor":"base","layout":{"type":"default"}} -->
 <div
     class="wp-block-group is-style-system-panel is-style-system-modal systemstrap-color-modal has-base-background-color has-background">
     <!-- wp:html -->
@@ -31,7 +31,7 @@
 
     <!-- wp:group {"className":"is-style-system-panel-header","layout":{"type":"default"}} -->
     <div class="wp-block-group is-style-system-panel-header"><!-- wp:heading -->
-        <h2 class="wp-block-heading">Colors</h2>
+        <h2 class="wp-block-heading"><?php esc_html_e( 'Colors', 'systemstrap' ); ?></h2>
         <!-- /wp:heading -->
     </div>
     <!-- /wp:group -->
@@ -42,15 +42,15 @@
         <!-- wp:tabs {"className":"is-style-system-classic"} -->
 
         <div class="wp-block-tabs is-style-system-classic"><!-- wp:tab-list -->
-            <div role="tablist" class="wp-block-tab-list"><button type="button" role="tab">Surface</button><button
-                    type="button" role="tab">Accent</button><button type="button" role="tab">Utility</button><button
-                    type="button" role="tab">Gradients</button></div>
+            <div role="tablist" class="wp-block-tab-list"><button type="button" role="tab"><?php esc_html_e( 'Surface', 'systemstrap' ); ?></button><button
+                    type="button" role="tab"><?php esc_html_e( 'Accent', 'systemstrap' ); ?></button><button type="button" role="tab"><?php esc_html_e( 'Utility', 'systemstrap' ); ?></button><button
+                    type="button" role="tab"><?php esc_html_e( 'Gradients', 'systemstrap' ); ?></button></div>
             <!-- /wp:tab-list -->
 
             <!-- wp:tab-panels {"className":"is-style-system-panel"} -->
-            <div class="wp-block-tab-panels is-style-system-panel"><!-- wp:tab-panel {"label":"Surface"} -->
+            <div class="wp-block-tab-panels is-style-system-panel"><!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Surface', 'systemstrap' ) ) ), 1, -1 ); ?>} -->
                 <section role="tabpanel" tabindex="0" class="wp-block-tab-panel"><!-- wp:heading {"level":3} -->
-                    <h3 class="wp-block-heading">Surface</h3>
+                    <h3 class="wp-block-heading"><?php esc_html_e( 'Surface', 'systemstrap' ); ?></h3>
                     <!-- /wp:heading -->
 
                     <!-- wp:group {"className":"systemstrap-color-grid","layout":{"type":"grid","columnCount":3}} -->
@@ -58,7 +58,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel systemstrap-color-grid-card","style":{"dimensions":{"minHeight":"5.5rem"}},"backgroundColor":"base","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel systemstrap-color-grid-card has-base-background-color has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>base</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>base</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -66,7 +66,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel systemstrap-color-grid-card","style":{"dimensions":{"minHeight":"5.5rem"}},"backgroundColor":"contrast","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel systemstrap-color-grid-card has-contrast-background-color has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>contrast</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>contrast</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -74,7 +74,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel systemstrap-color-grid-card","style":{"dimensions":{"minHeight":"5.5rem"}},"backgroundColor":"secondary-bg","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel systemstrap-color-grid-card has-secondary-bg-background-color has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>secondary-bg</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>secondary-bg</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -82,7 +82,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel systemstrap-color-grid-card","style":{"dimensions":{"minHeight":"5.5rem"}},"backgroundColor":"secondary-color","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel systemstrap-color-grid-card has-secondary-color-background-color has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>secondary-color</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>secondary-color</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -90,7 +90,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel systemstrap-color-grid-card","style":{"dimensions":{"minHeight":"5.5rem"}},"backgroundColor":"tertiary-bg","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel systemstrap-color-grid-card has-tertiary-bg-background-color has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>tertiary-bg</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>tertiary-bg</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -98,7 +98,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel systemstrap-color-grid-card","style":{"dimensions":{"minHeight":"5.5rem"}},"backgroundColor":"tertiary-color","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel systemstrap-color-grid-card has-tertiary-color-background-color has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>tertiary-color</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>tertiary-color</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -107,15 +107,15 @@
                 </section>
                 <!-- /wp:tab-panel -->
 
-                <!-- wp:tab-panel {"label":"Accent"} -->
+                <!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Accent', 'systemstrap' ) ) ), 1, -1 ); ?>} -->
                 <section role="tabpanel" tabindex="0" class="wp-block-tab-panel"><!-- wp:heading {"level":3} -->
-                    <h3 class="wp-block-heading">Accent</h3>
+                    <h3 class="wp-block-heading"><?php esc_html_e( 'Accent', 'systemstrap' ); ?></h3>
                     <!-- /wp:heading -->
 
                     <!-- wp:paragraph {"fontSize":"small"} -->
-                    <p class="has-small-font-size">Each accent preset generates a coordinated 10–90 color ladder.
+                    <p class="has-small-font-size"><?php echo wp_kses_post( __( 'Each accent preset generates a coordinated 10–90 color ladder.
                         Reference any shade with <code>--wp--preset--color--{slug}-{10…90}</code>.
-                    </p>
+                    ', 'systemstrap' ) ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:group {"className":"systemstrap-accent-grid","layout":{"type":"grid","columnCount":2}} -->
@@ -126,7 +126,7 @@
                             <div class="wp-block-group is-style-system-flat-panel systemstrap-color-parent has-custom-css has-primary-background-color has-background"
                                 style="border-top-right-radius:0px;border-bottom-right-radius:0px;min-height:9rem">
                                 <!-- wp:paragraph {"fontSize":"small"} -->
-                                <p class="has-small-font-size"><code>primary</code></p>
+                                <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>primary</code>', 'systemstrap' ) ); ?></p>
                                 <!-- /wp:paragraph -->
                             </div>
                             <!-- /wp:group -->
@@ -188,7 +188,7 @@
                             <div class="wp-block-group is-style-system-flat-panel systemstrap-color-parent has-custom-css has-secondary-background-color has-background"
                                 style="border-top-right-radius:0px;border-bottom-right-radius:0px;min-height:9rem">
                                 <!-- wp:paragraph {"fontSize":"small"} -->
-                                <p class="has-small-font-size"><code>secondary</code></p>
+                                <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>secondary</code>', 'systemstrap' ) ); ?></p>
                                 <!-- /wp:paragraph -->
                             </div>
                             <!-- /wp:group -->
@@ -250,7 +250,7 @@
                             <div class="wp-block-group is-style-system-flat-panel systemstrap-color-parent has-custom-css has-success-background-color has-background"
                                 style="border-top-right-radius:0px;border-bottom-right-radius:0px;min-height:9rem">
                                 <!-- wp:paragraph {"fontSize":"small"} -->
-                                <p class="has-small-font-size"><code>success</code></p>
+                                <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>success</code>', 'systemstrap' ) ); ?></p>
                                 <!-- /wp:paragraph -->
                             </div>
                             <!-- /wp:group -->
@@ -312,7 +312,7 @@
                             <div class="wp-block-group is-style-system-flat-panel systemstrap-color-parent has-custom-css has-info-background-color has-background"
                                 style="border-top-right-radius:0px;border-bottom-right-radius:0px;min-height:9rem">
                                 <!-- wp:paragraph {"fontSize":"small"} -->
-                                <p class="has-small-font-size"><code>info</code></p>
+                                <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>info</code>', 'systemstrap' ) ); ?></p>
                                 <!-- /wp:paragraph -->
                             </div>
                             <!-- /wp:group -->
@@ -374,7 +374,7 @@
                             <div class="wp-block-group is-style-system-flat-panel systemstrap-color-parent has-custom-css has-warning-background-color has-background"
                                 style="border-top-right-radius:0px;border-bottom-right-radius:0px;min-height:9rem">
                                 <!-- wp:paragraph {"fontSize":"small"} -->
-                                <p class="has-small-font-size"><code>warning</code></p>
+                                <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>warning</code>', 'systemstrap' ) ); ?></p>
                                 <!-- /wp:paragraph -->
                             </div>
                             <!-- /wp:group -->
@@ -436,7 +436,7 @@
                             <div class="wp-block-group is-style-system-flat-panel systemstrap-color-parent has-custom-css has-danger-background-color has-background"
                                 style="border-top-right-radius:0px;border-bottom-right-radius:0px;min-height:9rem">
                                 <!-- wp:paragraph {"fontSize":"small"} -->
-                                <p class="has-small-font-size"><code>danger</code></p>
+                                <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>danger</code>', 'systemstrap' ) ); ?></p>
                                 <!-- /wp:paragraph -->
                             </div>
                             <!-- /wp:group -->
@@ -498,7 +498,7 @@
                             <div class="wp-block-group is-style-system-flat-panel systemstrap-color-parent has-custom-css has-light-background-color has-background"
                                 style="border-top-right-radius:0px;border-bottom-right-radius:0px;min-height:9rem">
                                 <!-- wp:paragraph {"fontSize":"small"} -->
-                                <p class="has-small-font-size"><code>light</code></p>
+                                <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>light</code>', 'systemstrap' ) ); ?></p>
                                 <!-- /wp:paragraph -->
                             </div>
                             <!-- /wp:group -->
@@ -560,7 +560,7 @@
                             <div class="wp-block-group is-style-system-flat-panel systemstrap-color-parent has-custom-css has-dark-background-color has-background"
                                 style="border-top-right-radius:0px;border-bottom-right-radius:0px;min-height:9rem">
                                 <!-- wp:paragraph {"fontSize":"small"} -->
-                                <p class="has-small-font-size"><code>dark</code></p>
+                                <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>dark</code>', 'systemstrap' ) ); ?></p>
                                 <!-- /wp:paragraph -->
                             </div>
                             <!-- /wp:group -->
@@ -620,9 +620,9 @@
                 </section>
                 <!-- /wp:tab-panel -->
 
-                <!-- wp:tab-panel {"label":"Utility"} -->
+                <!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Utility', 'systemstrap' ) ) ), 1, -1 ); ?>} -->
                 <section role="tabpanel" tabindex="0" class="wp-block-tab-panel"><!-- wp:heading {"level":3} -->
-                    <h3 class="wp-block-heading">Utility</h3>
+                    <h3 class="wp-block-heading"><?php esc_html_e( 'Utility', 'systemstrap' ); ?></h3>
                     <!-- /wp:heading -->
 
                     <!-- wp:group {"className":"systemstrap-color-grid","layout":{"type":"grid","columnCount":3}} -->
@@ -630,7 +630,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel systemstrap-color-grid-card","style":{"dimensions":{"minHeight":"5.5rem"}},"backgroundColor":"border-color","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel systemstrap-color-grid-card has-border-color-background-color has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>border-color</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>border-color</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -638,7 +638,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel systemstrap-color-grid-card","style":{"dimensions":{"minHeight":"5.5rem"}},"backgroundColor":"current","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel systemstrap-color-grid-card has-current-background-color has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>current</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>current</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -646,7 +646,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel systemstrap-color-grid-card","style":{"dimensions":{"minHeight":"5.5rem"}},"backgroundColor":"current-mix","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel systemstrap-color-grid-card has-current-mix-background-color has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>current-mix</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>current-mix</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -654,7 +654,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel systemstrap-color-grid-card","style":{"dimensions":{"minHeight":"5.5rem"}},"backgroundColor":"current-mix-color","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel systemstrap-color-grid-card has-current-mix-color-background-color has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>current-mix-color</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>current-mix-color</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -662,7 +662,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel systemstrap-color-grid-card","style":{"dimensions":{"minHeight":"5.5rem"}},"backgroundColor":"transparent","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel systemstrap-color-grid-card has-transparent-background-color has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>transparent</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>transparent</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -670,7 +670,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel systemstrap-color-grid-card","style":{"dimensions":{"minHeight":"5.5rem"}},"backgroundColor":"inherit","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel systemstrap-color-grid-card has-inherit-background-color has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>inherit</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>inherit</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -679,9 +679,9 @@
                 </section>
                 <!-- /wp:tab-panel -->
 
-                <!-- wp:tab-panel {"label":"Gradients"} -->
+                <!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Gradients', 'systemstrap' ) ) ), 1, -1 ); ?>} -->
                 <section role="tabpanel" tabindex="0" class="wp-block-tab-panel"><!-- wp:heading {"level":3} -->
-                    <h3 class="wp-block-heading">Core gradients</h3>
+                    <h3 class="wp-block-heading"><?php esc_html_e( 'Core gradients', 'systemstrap' ); ?></h3>
                     <!-- /wp:heading -->
 
                     <!-- wp:group {"className":"systemstrap-gradient-grid","layout":{"type":"grid","columnCount":4}} -->
@@ -689,7 +689,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"absolute-01","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-absolute-01-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>absolute-01</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>absolute-01</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -697,7 +697,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"absolute-02","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-absolute-02-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>absolute-02</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>absolute-02</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -705,7 +705,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"absolute-03","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-absolute-03-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>absolute-03</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>absolute-03</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -713,7 +713,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"absolute-04","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-absolute-04-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>absolute-04</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>absolute-04</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -721,7 +721,7 @@
                     <!-- /wp:group -->
 
                     <!-- wp:heading {"level":3,"className":"systemstrap-modal-section-title"} -->
-                    <h3 class="wp-block-heading systemstrap-modal-section-title">Accent gradients</h3>
+                    <h3 class="wp-block-heading systemstrap-modal-section-title"><?php esc_html_e( 'Accent gradients', 'systemstrap' ); ?></h3>
                     <!-- /wp:heading -->
 
                     <!-- wp:group {"className":"systemstrap-gradient-grid","layout":{"type":"grid","columnCount":4}} -->
@@ -729,7 +729,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"accent-10","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-accent-10-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>accent-10</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>accent-10</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -737,7 +737,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"accent-20","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-accent-20-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>accent-20</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>accent-20</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -745,7 +745,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"accent-30","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-accent-30-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>accent-30</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>accent-30</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -753,7 +753,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"accent-40","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-accent-40-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>accent-40</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>accent-40</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -761,7 +761,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"accent-50","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-accent-50-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>accent-50</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>accent-50</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -769,7 +769,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"accent-60","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-accent-60-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>accent-60</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>accent-60</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -777,7 +777,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"accent-70","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-accent-70-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>accent-70</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>accent-70</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -785,7 +785,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"accent-80","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-accent-80-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>accent-80</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>accent-80</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -793,7 +793,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"accent-90","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-accent-90-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>accent-90</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>accent-90</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -801,7 +801,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"accent-100","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-accent-100-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>accent-100</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>accent-100</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -809,7 +809,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"accent-110","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-accent-110-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>accent-110</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>accent-110</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -817,7 +817,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"accent-120","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-accent-120-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>accent-120</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>accent-120</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -825,7 +825,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"accent-130","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-accent-130-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>accent-130</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>accent-130</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -833,7 +833,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"accent-140","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-accent-140-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>accent-140</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>accent-140</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -841,7 +841,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"accent-150","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-accent-150-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>accent-150</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>accent-150</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -849,7 +849,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"accent-160","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-accent-160-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>accent-160</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>accent-160</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -857,7 +857,7 @@
                     <!-- /wp:group -->
 
                     <!-- wp:heading {"level":3,"className":"systemstrap-modal-section-title"} -->
-                    <h3 class="wp-block-heading systemstrap-modal-section-title">Patterns</h3>
+                    <h3 class="wp-block-heading systemstrap-modal-section-title"><?php esc_html_e( 'Patterns', 'systemstrap' ); ?></h3>
                     <!-- /wp:heading -->
 
                     <!-- wp:group {"className":"systemstrap-gradient-grid","layout":{"type":"grid","columnCount":4}} -->
@@ -865,7 +865,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-10","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-10-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-10</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-10</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -873,7 +873,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-20","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-20-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-20</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-20</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -881,7 +881,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-30","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-30-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-30</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-30</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -889,7 +889,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-40","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-40-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-40</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-40</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -897,7 +897,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-41","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-41-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-41</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-41</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -905,7 +905,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-42","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-42-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-42</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-42</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -913,7 +913,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-50","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-50-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-50</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-50</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -921,7 +921,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-60","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-60-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-60</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-60</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -929,7 +929,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-70","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-70-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-70</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-70</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -937,7 +937,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-80","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-80-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-80</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-80</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -945,7 +945,7 @@
                     <!-- /wp:group -->
 
                     <!-- wp:heading {"level":3,"className":"systemstrap-modal-section-title"} -->
-                    <h3 class="wp-block-heading systemstrap-modal-section-title">Textures</h3>
+                    <h3 class="wp-block-heading systemstrap-modal-section-title"><?php esc_html_e( 'Textures', 'systemstrap' ); ?></h3>
                     <!-- /wp:heading -->
 
                     <!-- wp:group {"className":"systemstrap-gradient-grid","layout":{"type":"grid","columnCount":4}} -->
@@ -953,7 +953,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-90","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-90-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-90</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-90</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -961,7 +961,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-100","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-100-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-100</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-100</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -969,7 +969,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-110","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-110-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-110</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-110</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -977,7 +977,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-120","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-120-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-120</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-120</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -985,7 +985,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-130","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-130-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-130</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-130</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -993,7 +993,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-140","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-140-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-140</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-140</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -1001,7 +1001,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-150","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-150-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-150</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-150</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -1009,7 +1009,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-160","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-160-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-160</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-160</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -1017,7 +1017,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-170","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-170-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-170</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-170</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -1025,7 +1025,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-180","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-180-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-180</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-180</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -1033,7 +1033,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-190","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-190-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-190</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-190</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
@@ -1041,7 +1041,7 @@
                         <!-- wp:group {"className":"is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card","style":{"dimensions":{"minHeight":"5.5rem"}},"gradient":"pattern-200","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel has-secondary-bg-background-color systemstrap-gradient-card has-pattern-200-gradient-background has-background"
                             style="min-height:5.5rem"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><code>pattern-200</code></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>pattern-200</code>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->

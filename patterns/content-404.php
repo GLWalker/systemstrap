@@ -44,7 +44,7 @@
 				<!-- wp:group {"style":{"layout":{"selfStretch":"fill","flexSize":"640px"}},"layout":{"type":"constrained"}} -->
 				<div class="wp-block-group">
 
-					<!-- wp:search {"label":"<?php echo esc_attr_x('Search', '404 search label', 'systemstrap'); ?>","showLabel":false,"placeholder":"<?php echo esc_attr_x('Search the site…', '404 search placeholder', 'systemstrap'); ?>","width":100,"widthUnit":"%","buttonText":"<?php echo esc_attr_x('Search', '404 search button text', 'systemstrap'); ?>","buttonUseIcon":true} /-->
+					<!-- wp:search {<?php echo substr( serialize_block_attributes( array( 'label' => _x( 'Search', '404 search label', 'systemstrap' ) ) ), 1, -1 ); ?>,"showLabel":false,<?php echo substr( serialize_block_attributes( array( 'placeholder' => _x( 'Search the site…', '404 search placeholder', 'systemstrap' ) ) ), 1, -1 ); ?>,"width":100,"widthUnit":"%",<?php echo substr( serialize_block_attributes( array( 'buttonText' => _x( 'Search', '404 search button text', 'systemstrap' ) ) ), 1, -1 ); ?>,"buttonUseIcon":true} /-->
 
 				</div>
 				<!-- /wp:group -->

@@ -12,7 +12,7 @@
 
 ?>
 
-<!-- wp:group {"metadata":{"name":"Front Page","patternName":"systemstrap/front-page","description":"Canonical SystemStrap front page built from native WordPress blocks, SystemStrap composition contracts, portable gradients, plugin-ready previews, and reusable patterns.","categories":["systemstrap"]},"align":"full","style":{"spacing":{"padding":{"top":"0","bottom":"0","left":"0","right":"0"},"blockGap":"0"}},"layout":{"type":"constrained"}} -->
+<!-- wp:group {"metadata":{<?php echo substr( serialize_block_attributes( array( 'name' => __( 'Front Page', 'systemstrap' ) ) ), 1, -1 ); ?>,"patternName":"systemstrap/front-page",<?php echo substr( serialize_block_attributes( array( 'description' => __( 'Canonical SystemStrap front page built from native WordPress blocks, SystemStrap composition contracts, portable gradients, plugin-ready previews, and reusable patterns.', 'systemstrap' ) ) ), 1, -1 ); ?>,"categories":["systemstrap"]},"align":"full","style":{"spacing":{"padding":{"top":"0","bottom":"0","left":"0","right":"0"},"blockGap":"0"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull" style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:group {"align":"full","className":"has-accent-20-gradient-background","style":{"spacing":{"padding":{"top":"var:preset|spacing|0","bottom":"var:preset|spacing|0","left":"var:preset|spacing|0","right":"var:preset|spacing|0"},"margin":{"top":"var:preset|spacing|0","bottom":"var:preset|spacing|0"},"blockGap":"var:preset|spacing|0"}},"gradient":"accent-20","layout":{"type":"constrained"},"anchor":"hero"} -->
     <div class="wp-block-group alignfull has-accent-20-gradient-background has-background" id="hero" style="margin-top:var(--wp--preset--spacing--0);margin-bottom:var(--wp--preset--spacing--0);padding-top:var(--wp--preset--spacing--0);padding-right:var(--wp--preset--spacing--0);padding-bottom:var(--wp--preset--spacing--0);padding-left:var(--wp--preset--spacing--0)"><!-- wp:group {"align":"full","className":"has-pattern-140-gradient-background","style":{"elements":{"link":{"color":{"text":"var:preset|color|info"}}}},"textColor":"info","gradient":"pattern-140","layout":{"type":"constrained"}} -->
         <div class="wp-block-group alignfull has-pattern-140-gradient-background has-info-color has-text-color has-background has-link-color"><!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|50"}},"elements":{"link":{"color":{"text":"var:preset|color|dark"}}}},"textColor":"dark","layout":{"type":"constrained"}} -->
@@ -180,39 +180,39 @@
                 <!-- wp:columns {"verticalAlignment":"center","className":"is-style-default systemstrap-front-hero-layout"} -->
                 <div class="wp-block-columns are-vertically-aligned-center is-style-default systemstrap-front-hero-layout"><!-- wp:column {"verticalAlignment":"center","width":"40%"} -->
                     <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:40%"><!-- wp:paragraph {"fontSize":"small"} -->
-                        <p class="has-small-font-size"><strong>SYSTEMSTRAP</strong></p>
+                        <p class="has-small-font-size"><?php echo wp_kses_post( __( '<strong>SYSTEMSTRAP</strong>', 'systemstrap' ) ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:heading {"level":1,"style":{"css":"text-shadow:\n\t0 1px 0 rgba(var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dbase-rgb), 0.32),\n\t0 3px 3px rgba(var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dcontrast-rgb), 0.20),\n\t0 7px 16px rgba(var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dcontrast-rgb), 0.24);"},"fontSize":"display-6"} -->
-                        <h1 class="wp-block-heading has-custom-css has-display-6-font-size">Default Blocks.<br>Endless Possibilities.</h1>
+                        <h1 class="wp-block-heading has-custom-css has-display-6-font-size"><?php echo wp_kses_post( __( 'Default Blocks.<br>Endless Possibilities.', 'systemstrap' ) ); ?></h1>
                         <!-- /wp:heading -->
 
                         <!-- wp:paragraph {"style":{"css":"text-shadow:\n\t0 1px 0 rgba(var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dbase-rgb), 0.32),\n\t0 3px 3px rgba(var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dcontrast-rgb), 0.20),\n\t0 7px 16px rgba(var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dcontrast-rgb), 0.24);"},"fontSize":"medium"} -->
-                        <p class="has-custom-css has-medium-font-size">Build beautiful WordPress websites with coordinated layouts, typography, components, and reusable patterns that work together as one complete system.</p>
+                        <p class="has-custom-css has-medium-font-size"><?php esc_html_e( 'Build beautiful WordPress websites with coordinated layouts, typography, components, and reusable patterns that work together as one complete system.', 'systemstrap' ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:group {"style":{"css":"text-shadow:\n\t0 1px 0 rgba(var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dbase-rgb), 0.32),\n\t0 3px 3px rgba(var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dcontrast-rgb), 0.20),\n\t0 7px 16px rgba(var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dcontrast-rgb), 0.24);"},"layout":{"type":"flex","flexWrap":"wrap"}} -->
                         <div class="wp-block-group has-custom-css"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size">✓ Native blocks</p>
+                            <p class="has-small-font-size"><?php esc_html_e( '✓ Native blocks', 'systemstrap' ); ?></p>
                             <!-- /wp:paragraph -->
 
                             <!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size">✓ Portable content</p>
+                            <p class="has-small-font-size"><?php esc_html_e( '✓ Portable content', 'systemstrap' ); ?></p>
                             <!-- /wp:paragraph -->
 
                             <!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size">✓ No proprietary builder</p>
+                            <p class="has-small-font-size"><?php esc_html_e( '✓ No proprietary builder', 'systemstrap' ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
 
                         <!-- wp:buttons -->
                         <div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"primary","className":"is-style-button-pill","fontSize":"small"} -->
-                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button" href="#theme-styles">Explore Styles →</a></div>
+                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button" href="#theme-styles"><?php esc_html_e( 'Explore Styles →', 'systemstrap' ); ?></a></div>
                             <!-- /wp:button -->
 
                             <!-- wp:button {"backgroundColor":"secondary-bg","textColor":"secondary-color","className":"is-style-button-pill","style":{"border":{"width":"3px"},"elements":{"link":{"color":{"text":"var:preset|color|secondary-color"}}}},"fontSize":"small","borderColor":"secondary-color"} -->
-                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-secondary-color-color has-secondary-bg-background-color has-text-color has-background has-link-color has-border-color has-secondary-color-border-color has-small-font-size has-custom-font-size wp-element-button" href="#wordpress-native" style="border-width:3px">Learn More</a></div>
+                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-secondary-color-color has-secondary-bg-background-color has-text-color has-background has-link-color has-border-color has-secondary-color-border-color has-small-font-size has-custom-font-size wp-element-button" href="#wordpress-native" style="border-width:3px"><?php esc_html_e( 'Learn More', 'systemstrap' ); ?></a></div>
                             <!-- /wp:button -->
                         </div>
                         <!-- /wp:buttons -->
@@ -223,26 +223,26 @@
                     <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:60%"><!-- wp:group {"layout":{"type":"constrained"}} -->
                         <div class="wp-block-group"><!-- wp:tabs {"className":"is-style-system-vertical systemstrap-front-hero-tabs","style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"backgroundColor":"dark"} -->
                             <div class="wp-block-tabs is-style-system-vertical systemstrap-front-hero-tabs has-dark-background-color has-background"><!-- wp:tab-list {"className":"is-style-system-nav-button","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"center"}} -->
-                                <div role="tablist" class="wp-block-tab-list is-style-system-nav-button"><button type="button" role="tab">▣ Hero</button><button type="button" role="tab">▦ Feature</button><button type="button" role="tab">▧ Gallery</button><button type="button" role="tab">▤ Content</button></div>
+                                <div role="tablist" class="wp-block-tab-list is-style-system-nav-button"><button type="button" role="tab"><?php esc_html_e( '▣ Hero', 'systemstrap' ); ?></button><button type="button" role="tab"><?php esc_html_e( '▦ Feature', 'systemstrap' ); ?></button><button type="button" role="tab"><?php esc_html_e( '▧ Gallery', 'systemstrap' ); ?></button><button type="button" role="tab"><?php esc_html_e( '▤ Content', 'systemstrap' ); ?></button></div>
                                 <!-- /wp:tab-list -->
 
                                 <!-- wp:tab-panels {"className":"is-style-system-flat-panel"} -->
-                                <div class="wp-block-tab-panels is-style-system-flat-panel"><!-- wp:tab-panel {"label":"▣ Hero","className":"systemstrap-front-hero-pane systemstrap-front-hero-pane\u002d\u002dimage"} -->
+                                <div class="wp-block-tab-panels is-style-system-flat-panel"><!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( '▣ Hero', 'systemstrap' ) ) ), 1, -1 ); ?>,"className":"systemstrap-front-hero-pane systemstrap-front-hero-pane\u002d\u002dimage"} -->
                                     <section role="tabpanel" tabindex="0" class="wp-block-tab-panel systemstrap-front-hero-pane systemstrap-front-hero-pane--image"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"is-dark"} -->
-                                        <figure class="wp-block-image size-full is-dark"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/site-editorial-business.webp" alt="SystemStrap editorial business site preview" /></figure>
+                                        <figure class="wp-block-image size-full is-dark"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/site-editorial-business.webp" alt="<?php esc_attr_e( 'SystemStrap editorial business site preview', 'systemstrap' ); ?>" /></figure>
                                         <!-- /wp:image -->
                                     </section>
                                     <!-- /wp:tab-panel -->
 
-                                    <!-- wp:tab-panel {"label":"▦ Feature","className":"systemstrap-front-hero-pane systemstrap-front-hero-pane\u002d\u002dfeature"} -->
+                                    <!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( '▦ Feature', 'systemstrap' ) ) ), 1, -1 ); ?>,"className":"systemstrap-front-hero-pane systemstrap-front-hero-pane\u002d\u002dfeature"} -->
                                     <section role="tabpanel" tabindex="0" class="wp-block-tab-panel systemstrap-front-hero-pane systemstrap-front-hero-pane--feature"><!-- wp:group {"className":"is-style-system-panel systemstrap-front-hero-pane\u002d\u002dfeature has-accent-10-gradient-background","gradient":"accent-10","layout":{"type":"default"}} -->
                                         <div class="wp-block-group is-style-system-panel systemstrap-front-hero-pane--feature has-accent-10-gradient-background has-background"><!-- wp:group {"className":"is-style-system-panel-header","layout":{"type":"constrained"}} -->
                                             <div class="wp-block-group is-style-system-panel-header"><!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}}} -->
-                                                <h4 class="wp-block-heading has-text-align-center">SYSTEMSTRAP LAUNCH CLOCK</h4>
+                                                <h4 class="wp-block-heading has-text-align-center"><?php esc_html_e( 'SYSTEMSTRAP LAUNCH CLOCK', 'systemstrap' ); ?></h4>
                                                 <!-- /wp:heading -->
 
                                                 <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
-                                                <p class="has-text-align-center has-small-font-size">NEXT SHOWCASE BUILD</p>
+                                                <p class="has-text-align-center has-small-font-size"><?php esc_html_e( 'NEXT SHOWCASE BUILD', 'systemstrap' ); ?></p>
                                                 <!-- /wp:paragraph -->
                                             </div>
                                             <!-- /wp:group -->
@@ -255,7 +255,7 @@
                                                         <!-- /wp:paragraph -->
 
                                                         <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"},"spacing":{"padding":{"top":"var:preset|spacing|0"}}},"fontSize":"small"} -->
-                                                        <p class="has-text-align-center has-small-font-size" style="padding-top:var(--wp--preset--spacing--0)">Days</p>
+                                                        <p class="has-text-align-center has-small-font-size" style="padding-top:var(--wp--preset--spacing--0)"><?php esc_html_e( 'Days', 'systemstrap' ); ?></p>
                                                         <!-- /wp:paragraph -->
                                                     </div>
                                                     <!-- /wp:group -->
@@ -269,7 +269,7 @@
                                                         <!-- /wp:paragraph -->
 
                                                         <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"},"spacing":{"padding":{"top":"var:preset|spacing|0"}}},"fontSize":"small"} -->
-                                                        <p class="has-text-align-center has-small-font-size" style="padding-top:var(--wp--preset--spacing--0)">Hours</p>
+                                                        <p class="has-text-align-center has-small-font-size" style="padding-top:var(--wp--preset--spacing--0)"><?php esc_html_e( 'Hours', 'systemstrap' ); ?></p>
                                                         <!-- /wp:paragraph -->
                                                     </div>
                                                     <!-- /wp:group -->
@@ -283,7 +283,7 @@
                                                         <!-- /wp:paragraph -->
 
                                                         <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"},"spacing":{"padding":{"top":"var:preset|spacing|0"}}},"fontSize":"small"} -->
-                                                        <p class="has-text-align-center has-small-font-size" style="padding-top:var(--wp--preset--spacing--0)">Minutes</p>
+                                                        <p class="has-text-align-center has-small-font-size" style="padding-top:var(--wp--preset--spacing--0)"><?php esc_html_e( 'Minutes', 'systemstrap' ); ?></p>
                                                         <!-- /wp:paragraph -->
                                                     </div>
                                                     <!-- /wp:group -->
@@ -298,7 +298,7 @@
 
                                             <!-- wp:group {"className":"is-style-system-panel-footer","layout":{"type":"constrained"}} -->
                                             <div class="wp-block-group is-style-system-panel-footer"><!-- wp:paragraph -->
-                                                <p>When the clock hits zero, the next SystemStrap showcase build goes live.</p>
+                                                <p><?php esc_html_e( 'When the clock hits zero, the next SystemStrap showcase build goes live.', 'systemstrap' ); ?></p>
                                                 <!-- /wp:paragraph -->
                                             </div>
                                             <!-- /wp:group -->
@@ -307,43 +307,43 @@
                                     </section>
                                     <!-- /wp:tab-panel -->
 
-                                    <!-- wp:tab-panel {"label":"▧ Gallery","className":"systemstrap-front-hero-pane systemstrap-front-hero-pane\u002d\u002dgallery"} -->
+                                    <!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( '▧ Gallery', 'systemstrap' ) ) ), 1, -1 ); ?>,"className":"systemstrap-front-hero-pane systemstrap-front-hero-pane\u002d\u002dgallery"} -->
                                     <section role="tabpanel" tabindex="0" class="wp-block-tab-panel systemstrap-front-hero-pane systemstrap-front-hero-pane--gallery"><!-- wp:gallery {"columns":3,"linkTo":"none"} -->
                                         <figure class="wp-block-gallery has-nested-images columns-3 is-cropped"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                            <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-mountain-lake.png" alt="Mountain lake landscape" /></figure>
+                                            <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-mountain-lake.png" alt="<?php esc_attr_e( 'Mountain lake landscape', 'systemstrap' ); ?>" /></figure>
                                             <!-- /wp:image -->
 
                                             <!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                            <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-coastal-bay.png" alt="Coastal bay landscape" /></figure>
+                                            <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-coastal-bay.png" alt="<?php esc_attr_e( 'Coastal bay landscape', 'systemstrap' ); ?>" /></figure>
                                             <!-- /wp:image -->
 
                                             <!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                            <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-shoreline.png" alt="Shoreline landscape" /></figure>
+                                            <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-shoreline.png" alt="<?php esc_attr_e( 'Shoreline landscape', 'systemstrap' ); ?>" /></figure>
                                             <!-- /wp:image -->
 
                                             <!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                            <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-coastal-cliffs.png" alt="Coastal cliffs landscape" /></figure>
+                                            <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-coastal-cliffs.png" alt="<?php esc_attr_e( 'Coastal cliffs landscape', 'systemstrap' ); ?>" /></figure>
                                             <!-- /wp:image -->
 
                                             <!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                            <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-minimal-seascape.png" alt="Minimal blue seascape" /></figure>
+                                            <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-minimal-seascape.png" alt="<?php esc_attr_e( 'Minimal blue seascape', 'systemstrap' ); ?>" /></figure>
                                             <!-- /wp:image -->
 
                                             <!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                            <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-constrained-mountain.png" alt="Mountain landscape" /></figure>
+                                            <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-constrained-mountain.png" alt="<?php esc_attr_e( 'Mountain landscape', 'systemstrap' ); ?>" /></figure>
                                             <!-- /wp:image -->
                                         </figure>
                                         <!-- /wp:gallery -->
                                     </section>
                                     <!-- /wp:tab-panel -->
 
-                                    <!-- wp:tab-panel {"label":"▤ Content","className":"systemstrap-front-hero-pane systemstrap-front-hero-pane\u002d\u002dcontent"} -->
+                                    <!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( '▤ Content', 'systemstrap' ) ) ), 1, -1 ); ?>,"className":"systemstrap-front-hero-pane systemstrap-front-hero-pane\u002d\u002dcontent"} -->
                                     <section role="tabpanel" tabindex="0" class="wp-block-tab-panel systemstrap-front-hero-pane systemstrap-front-hero-pane--content"><!-- wp:paragraph {"dropCap":true} -->
-                                        <p class="has-drop-cap">Good typography does not announce every decision. It gives the reader a clear entrance, a steady path through the page, and enough variation to understand where one idea ends and the next begins.</p>
+                                        <p class="has-drop-cap"><?php esc_html_e( 'Good typography does not announce every decision. It gives the reader a clear entrance, a steady path through the page, and enough variation to understand where one idea ends and the next begins.', 'systemstrap' ); ?></p>
                                         <!-- /wp:paragraph -->
 
                                         <!-- wp:paragraph -->
-                                        <p>This paragraph contains <strong>strong text</strong>, <em>emphasized text</em>, <s>deleted text</s>, <mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-warning-color">highlighted text</mark>, <code>inline_code()</code>, and a <a href="#theme-styles">working anchor link</a>. These details should remain readable without disturbing the paragraph rhythm.</p>
+                                        <p><?php esc_html_e( 'This paragraph contains', 'systemstrap' ); ?> <strong><?php esc_html_e( 'strong text', 'systemstrap' ); ?></strong>, <em><?php esc_html_e( 'emphasized text', 'systemstrap' ); ?></em>, <s><?php esc_html_e( 'deleted text', 'systemstrap' ); ?></s>, <mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-warning-color"><?php esc_html_e( 'highlighted text', 'systemstrap' ); ?></mark>, <code>inline_code()</code><?php esc_html_e( ', and a', 'systemstrap' ); ?> <a href="#theme-styles"><?php esc_html_e( 'working anchor link', 'systemstrap' ); ?></a><?php esc_html_e( '. These details should remain readable without disturbing the paragraph rhythm.', 'systemstrap' ); ?></p>
                                         <!-- /wp:paragraph -->
                                     </section>
                                     <!-- /wp:tab-panel -->
@@ -404,20 +404,20 @@
         <div class="wp-block-group"><!-- wp:columns {"verticalAlignment":"top","align":"wide","className":"is-style-default systemstrap-native-layout"} -->
             <div class="wp-block-columns alignwide are-vertically-aligned-top is-style-default systemstrap-native-layout"><!-- wp:column {"verticalAlignment":"top","width":"36%","className":"systemstrap-native-copy"} -->
                 <div class="wp-block-column is-vertically-aligned-top systemstrap-native-copy" style="flex-basis:36%"><!-- wp:paragraph {"fontSize":"small"} -->
-                    <p class="has-small-font-size"><strong>WordPress Native</strong></p>
+                    <p class="has-small-font-size"><?php echo wp_kses_post( __( '<strong>WordPress Native</strong>', 'systemstrap' ) ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:heading {"fontSize":"xxx-large"} -->
-                    <h2 class="wp-block-heading has-xxx-large-font-size">Start with WordPress.</h2>
+                    <h2 class="wp-block-heading has-xxx-large-font-size"><?php esc_html_e( 'Start with WordPress.', 'systemstrap' ); ?></h2>
                     <!-- /wp:heading -->
 
                     <!-- wp:paragraph {"fontSize":"medium"} -->
-                    <p class="has-medium-font-size">SystemStrap doesn't replace the Block Editor. It unlocks it. Use the blocks you already know, with a complete design system of layouts, styles, and components that work together.</p>
+                    <p class="has-medium-font-size"><?php esc_html_e( 'SystemStrap doesn\'t replace the Block Editor. It unlocks it. Use the blocks you already know, with a complete design system of layouts, styles, and components that work together.', 'systemstrap' ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                     <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-button-pill","fontSize":"x-large"} -->
-                        <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-x-large-font-size has-custom-font-size wp-element-button" href="#colors">See the System</a></div>
+                        <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-x-large-font-size has-custom-font-size wp-element-button" href="#colors"><?php esc_html_e( 'See the System', 'systemstrap' ); ?></a></div>
                         <!-- /wp:button -->
                     </div>
                     <!-- /wp:buttons -->
@@ -432,7 +432,7 @@
                                 <div class="wp-block-group"><!-- wp:icon {"icon":"core/group","align":"center"} /-->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
-                                    <p class="has-text-align-center has-small-font-size"><strong>Group</strong></p>
+                                    <p class="has-text-align-center has-small-font-size"><?php echo wp_kses_post( __( '<strong>Group</strong>', 'systemstrap' ) ); ?></p>
                                     <!-- /wp:paragraph -->
                                 </div>
                                 <!-- /wp:group -->
@@ -447,7 +447,7 @@
                                 <div class="wp-block-group"><!-- wp:icon {"icon":"core/drawer-right","align":"center"} /-->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
-                                    <p class="has-text-align-center has-small-font-size"><strong>Columns</strong></p>
+                                    <p class="has-text-align-center has-small-font-size"><?php echo wp_kses_post( __( '<strong>Columns</strong>', 'systemstrap' ) ); ?></p>
                                     <!-- /wp:paragraph -->
                                 </div>
                                 <!-- /wp:group -->
@@ -462,7 +462,7 @@
                                 <div class="wp-block-group"><!-- wp:icon {"icon":"core/cover","align":"center"} /-->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
-                                    <p class="has-text-align-center has-small-font-size"><strong>Cover</strong></p>
+                                    <p class="has-text-align-center has-small-font-size"><?php echo wp_kses_post( __( '<strong>Cover</strong>', 'systemstrap' ) ); ?></p>
                                     <!-- /wp:paragraph -->
                                 </div>
                                 <!-- /wp:group -->
@@ -480,7 +480,7 @@
                                 <div class="wp-block-group"><!-- wp:icon {"icon":"core/heading","align":"center"} /-->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
-                                    <p class="has-text-align-center has-small-font-size"><strong>Heading</strong></p>
+                                    <p class="has-text-align-center has-small-font-size"><?php echo wp_kses_post( __( '<strong>Heading</strong>', 'systemstrap' ) ); ?></p>
                                     <!-- /wp:paragraph -->
                                 </div>
                                 <!-- /wp:group -->
@@ -495,7 +495,7 @@
                                 <div class="wp-block-group"><!-- wp:icon {"icon":"core/paragraph","align":"center"} /-->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
-                                    <p class="has-text-align-center has-small-font-size"><strong>Paragraph</strong></p>
+                                    <p class="has-text-align-center has-small-font-size"><?php echo wp_kses_post( __( '<strong>Paragraph</strong>', 'systemstrap' ) ); ?></p>
                                     <!-- /wp:paragraph -->
                                 </div>
                                 <!-- /wp:group -->
@@ -510,7 +510,7 @@
                                 <div class="wp-block-group"><!-- wp:icon {"icon":"core/block-default","align":"center"} /-->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
-                                    <p class="has-text-align-center has-small-font-size"><strong>Buttons</strong></p>
+                                    <p class="has-text-align-center has-small-font-size"><?php echo wp_kses_post( __( '<strong>Buttons</strong>', 'systemstrap' ) ); ?></p>
                                     <!-- /wp:paragraph -->
                                 </div>
                                 <!-- /wp:group -->
@@ -526,28 +526,28 @@
                 <!-- wp:column {"width":"30%","className":"systemstrap-native-summary"} -->
                 <div class="wp-block-column systemstrap-native-summary" style="flex-basis:30%"><!-- wp:group {"className":"is-style-system-panel","backgroundColor":"secondary-bg","layout":{"type":"constrained"}} -->
                     <div class="wp-block-group is-style-system-panel has-secondary-bg-background-color has-background"><!-- wp:paragraph {"style":{"spacing":{"padding":{"bottom":"var:preset|spacing|10"}}},"fontSize":"small"} -->
-                        <p class="has-small-font-size" style="padding-bottom:var(--wp--preset--spacing--10)"><strong>CORE BLOCKS + SYSTEMSTRAP</strong></p>
+                        <p class="has-small-font-size" style="padding-bottom:var(--wp--preset--spacing--10)"><?php echo wp_kses_post( __( '<strong>CORE BLOCKS + SYSTEMSTRAP</strong>', 'systemstrap' ) ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:list {"className":"is-style-system-list-flush","style":{"spacing":{"margin":{"top":"var:preset|spacing|0","bottom":"var:preset|spacing|0"}}},"fontSize":"small"} -->
                         <ul style="margin-top:var(--wp--preset--spacing--0);margin-bottom:var(--wp--preset--spacing--0)" class="wp-block-list is-style-system-list-flush has-small-font-size"><!-- wp:list-item {"style":{"border":{"width":"0px","style":"none"}}} -->
-                            <li style="border-style:none;border-width:0px">☑ Coordinated layouts</li>
+                            <li style="border-style:none;border-width:0px"><?php esc_html_e( '☑ Coordinated layouts', 'systemstrap' ); ?></li>
                             <!-- /wp:list-item -->
 
                             <!-- wp:list-item {"style":{"border":{"width":"0px","style":"none"}}} -->
-                            <li style="border-style:none;border-width:0px">☑ Consistent typography</li>
+                            <li style="border-style:none;border-width:0px"><?php esc_html_e( '☑ Consistent typography', 'systemstrap' ); ?></li>
                             <!-- /wp:list-item -->
 
                             <!-- wp:list-item {"style":{"border":{"width":"0px","style":"none"}}} -->
-                            <li style="border-style:none;border-width:0px">☑ Semantic color system</li>
+                            <li style="border-style:none;border-width:0px"><?php esc_html_e( '☑ Semantic color system', 'systemstrap' ); ?></li>
                             <!-- /wp:list-item -->
 
                             <!-- wp:list-item {"style":{"border":{"width":"0px","style":"none"}}} -->
-                            <li style="border-style:none;border-width:0px">☑ Enhanced components</li>
+                            <li style="border-style:none;border-width:0px"><?php esc_html_e( '☑ Enhanced components', 'systemstrap' ); ?></li>
                             <!-- /wp:list-item -->
 
                             <!-- wp:list-item {"style":{"border":{"width":"0px","style":"none"}}} -->
-                            <li style="border-style:none;border-width:0px">☑ Reusable patterns</li>
+                            <li style="border-style:none;border-width:0px"><?php esc_html_e( '☑ Reusable patterns', 'systemstrap' ); ?></li>
                             <!-- /wp:list-item -->
                         </ul>
                         <!-- /wp:list -->
@@ -653,7 +653,7 @@
                 <div class="wp-block-columns are-vertically-aligned-center systemstrap-colors-layout is-style-default"><!-- wp:column {"verticalAlignment":"center","width":"46%","className":"systemstrap-colors-art-column"} -->
                     <div class="wp-block-column is-vertically-aligned-center systemstrap-colors-art-column" style="flex-basis:46%"><!-- wp:group {"className":"systemstrap-colors-art","layout":{"type":"default"}} -->
                         <div class="wp-block-group systemstrap-colors-art"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"is-style-rounded"} -->
-                            <figure class="wp-block-image size-full is-style-rounded"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/front-page-color-system-art.webp" alt="SystemStrap color system gradient artwork" /></figure>
+                            <figure class="wp-block-image size-full is-style-rounded"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/front-page-color-system-art.webp" alt="<?php esc_attr_e( 'SystemStrap color system gradient artwork', 'systemstrap' ); ?>" /></figure>
                             <!-- /wp:image -->
                         </div>
                         <!-- /wp:group -->
@@ -662,15 +662,15 @@
 
                     <!-- wp:column {"verticalAlignment":"center","width":"54%","className":"systemstrap-colors-copy"} -->
                     <div class="wp-block-column is-vertically-aligned-center systemstrap-colors-copy" style="flex-basis:54%"><!-- wp:paragraph {"fontSize":"small"} -->
-                        <p class="has-small-font-size"><strong>COLORS</strong></p>
+                        <p class="has-small-font-size"><?php echo wp_kses_post( __( '<strong>COLORS</strong>', 'systemstrap' ) ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:heading {"fontSize":"xxx-large"} -->
-                        <h2 class="wp-block-heading has-xxx-large-font-size">Color is a system.<br>Gradients are geometry.</h2>
+                        <h2 class="wp-block-heading has-xxx-large-font-size"><?php echo wp_kses_post( __( 'Color is a system.<br>Gradients are geometry.', 'systemstrap' ) ); ?></h2>
                         <!-- /wp:heading -->
 
                         <!-- wp:paragraph {"fontSize":"medium"} -->
-                        <p class="has-medium-font-size">A semantic color system with coordinated surfaces, readable foregrounds, and powerful gradients built for real design.</p>
+                        <p class="has-medium-font-size"><?php esc_html_e( 'A semantic color system with coordinated surfaces, readable foregrounds, and powerful gradients built for real design.', 'systemstrap' ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:group {"layout":{"type":"constrained"}} -->
@@ -681,7 +681,7 @@
                                     <!-- /wp:group -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
-                                    <p class="has-text-align-center has-small-font-size"><strong>Base</strong></p>
+                                    <p class="has-text-align-center has-small-font-size"><?php echo wp_kses_post( __( '<strong>Base</strong>', 'systemstrap' ) ); ?></p>
                                     <!-- /wp:paragraph -->
                                 </div>
                                 <!-- /wp:group -->
@@ -692,7 +692,7 @@
                                     <!-- /wp:group -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
-                                    <p class="has-text-align-center has-small-font-size"><strong>Contrast</strong></p>
+                                    <p class="has-text-align-center has-small-font-size"><?php echo wp_kses_post( __( '<strong>Contrast</strong>', 'systemstrap' ) ); ?></p>
                                     <!-- /wp:paragraph -->
                                 </div>
                                 <!-- /wp:group -->
@@ -703,7 +703,7 @@
                                     <!-- /wp:group -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
-                                    <p class="has-text-align-center has-small-font-size"><strong>Primary</strong></p>
+                                    <p class="has-text-align-center has-small-font-size"><?php echo wp_kses_post( __( '<strong>Primary</strong>', 'systemstrap' ) ); ?></p>
                                     <!-- /wp:paragraph -->
                                 </div>
                                 <!-- /wp:group -->
@@ -714,7 +714,7 @@
                                     <!-- /wp:group -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
-                                    <p class="has-text-align-center has-small-font-size"><strong>Secondary</strong></p>
+                                    <p class="has-text-align-center has-small-font-size"><?php echo wp_kses_post( __( '<strong>Secondary</strong>', 'systemstrap' ) ); ?></p>
                                     <!-- /wp:paragraph -->
                                 </div>
                                 <!-- /wp:group -->
@@ -725,7 +725,7 @@
                                     <!-- /wp:group -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
-                                    <p class="has-text-align-center has-small-font-size"><strong>Success</strong></p>
+                                    <p class="has-text-align-center has-small-font-size"><?php echo wp_kses_post( __( '<strong>Success</strong>', 'systemstrap' ) ); ?></p>
                                     <!-- /wp:paragraph -->
                                 </div>
                                 <!-- /wp:group -->
@@ -736,7 +736,7 @@
                                     <!-- /wp:group -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
-                                    <p class="has-text-align-center has-small-font-size"><strong>Info</strong></p>
+                                    <p class="has-text-align-center has-small-font-size"><?php echo wp_kses_post( __( '<strong>Info</strong>', 'systemstrap' ) ); ?></p>
                                     <!-- /wp:paragraph -->
                                 </div>
                                 <!-- /wp:group -->
@@ -747,7 +747,7 @@
                                     <!-- /wp:group -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
-                                    <p class="has-text-align-center has-small-font-size"><strong>Warning</strong></p>
+                                    <p class="has-text-align-center has-small-font-size"><?php echo wp_kses_post( __( '<strong>Warning</strong>', 'systemstrap' ) ); ?></p>
                                     <!-- /wp:paragraph -->
                                 </div>
                                 <!-- /wp:group -->
@@ -758,7 +758,7 @@
                                     <!-- /wp:group -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
-                                    <p class="has-text-align-center has-small-font-size"><strong>Danger</strong></p>
+                                    <p class="has-text-align-center has-small-font-size"><?php echo wp_kses_post( __( '<strong>Danger</strong>', 'systemstrap' ) ); ?></p>
                                     <!-- /wp:paragraph -->
                                 </div>
                                 <!-- /wp:group -->
@@ -773,7 +773,7 @@
 
                         <!-- wp:buttons -->
                         <div class="wp-block-buttons"><!-- wp:button {"textColor":"contrast","className":"is-style-button-pill-outline","style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast"}}}},"systemDialogAction":true,"systemDialogTemplatePart":"modal-colors","systemDialogPosition":"center"} -->
-                            <div class="wp-block-button is-style-button-pill-outline"><a class="wp-block-button__link has-contrast-color has-text-color has-link-color wp-element-button">Explore Colors</a></div>
+                            <div class="wp-block-button is-style-button-pill-outline"><a class="wp-block-button__link has-contrast-color has-text-color has-link-color wp-element-button"><?php esc_html_e( 'Explore Colors', 'systemstrap' ); ?></a></div>
                             <!-- /wp:button -->
                         </div>
                         <!-- /wp:buttons -->
@@ -851,15 +851,15 @@
 
         <!-- wp:group {"layout":{"type":"default"}} -->
         <div class="wp-block-group"><!-- wp:paragraph {"fontSize":"small"} -->
-            <p class="has-small-font-size"><strong>THEME STYLES</strong></p>
+            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<strong>THEME STYLES</strong>', 'systemstrap' ) ); ?></p>
             <!-- /wp:paragraph -->
 
             <!-- wp:heading {"fontSize":"xxx-large"} -->
-            <h2 class="wp-block-heading has-xxx-large-font-size">Same blocks. Different character.</h2>
+            <h2 class="wp-block-heading has-xxx-large-font-size"><?php esc_html_e( 'Same blocks. Different character.', 'systemstrap' ); ?></h2>
             <!-- /wp:heading -->
 
             <!-- wp:paragraph {"fontSize":"medium"} -->
-            <p class="has-medium-font-size">Color variations can reshape an entire design without changing the structure underneath. Each specimen uses the same blocks, the same semantic presets, and a different local color and typography system.</p>
+            <p class="has-medium-font-size"><?php esc_html_e( 'Color variations can reshape an entire design without changing the structure underneath. Each specimen uses the same blocks, the same semantic presets, and a different local color and typography system.', 'systemstrap' ); ?></p>
             <!-- /wp:paragraph -->
 
             <!-- wp:columns {"className":"systemstrap-theme-style-grid is-style-equal-heights"} -->
@@ -867,7 +867,7 @@
                 <div class="wp-block-column is-style-color-wordsmithdark"><!-- wp:group {"className":"is-style-system-flat-panel","backgroundColor":"base","layout":{"type":"default"}} -->
                     <div class="wp-block-group is-style-system-flat-panel has-base-background-color has-background"><!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top","justifyContent":"space-between"}} -->
                         <div class="wp-block-group"><!-- wp:paragraph {"className":"systemstrap-theme-style-aa","fontFamily":"display"} -->
-                            <p class="systemstrap-theme-style-aa has-display-font-family">Aa</p>
+                            <p class="systemstrap-theme-style-aa has-display-font-family"><?php esc_html_e( 'Aa', 'systemstrap' ); ?></p>
                             <!-- /wp:paragraph -->
 
                             <!-- wp:group {"layout":{"type":"constrained"}} -->
@@ -884,7 +884,7 @@
                         <!-- /wp:group -->
 
                         <!-- wp:heading {"level":3,"fontSize":"large"} -->
-                        <h3 class="wp-block-heading has-large-font-size">WordSmith Dark</h3>
+                        <h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'WordSmith Dark', 'systemstrap' ); ?></h3>
                         <!-- /wp:heading -->
                     </div>
                     <!-- /wp:group -->
@@ -895,7 +895,7 @@
                 <div class="wp-block-column is-style-color-cobalt"><!-- wp:group {"className":"is-style-system-flat-panel","backgroundColor":"base","layout":{"type":"default"}} -->
                     <div class="wp-block-group is-style-system-flat-panel has-base-background-color has-background"><!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top","justifyContent":"space-between"}} -->
                         <div class="wp-block-group"><!-- wp:paragraph {"className":"systemstrap-theme-style-aa","fontFamily":"display"} -->
-                            <p class="systemstrap-theme-style-aa has-display-font-family">Aa</p>
+                            <p class="systemstrap-theme-style-aa has-display-font-family"><?php esc_html_e( 'Aa', 'systemstrap' ); ?></p>
                             <!-- /wp:paragraph -->
 
                             <!-- wp:group {"layout":{"type":"constrained"}} -->
@@ -912,7 +912,7 @@
                         <!-- /wp:group -->
 
                         <!-- wp:heading {"level":3,"fontSize":"large"} -->
-                        <h3 class="wp-block-heading has-large-font-size">Cobalt</h3>
+                        <h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Cobalt', 'systemstrap' ); ?></h3>
                         <!-- /wp:heading -->
                     </div>
                     <!-- /wp:group -->
@@ -923,7 +923,7 @@
                 <div class="wp-block-column is-style-color-neonpopdark"><!-- wp:group {"className":"is-style-system-flat-panel","backgroundColor":"base","layout":{"type":"default"}} -->
                     <div class="wp-block-group is-style-system-flat-panel has-base-background-color has-background"><!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top","justifyContent":"space-between"}} -->
                         <div class="wp-block-group"><!-- wp:paragraph {"className":"systemstrap-theme-style-aa","fontFamily":"display"} -->
-                            <p class="systemstrap-theme-style-aa has-display-font-family">Aa</p>
+                            <p class="systemstrap-theme-style-aa has-display-font-family"><?php esc_html_e( 'Aa', 'systemstrap' ); ?></p>
                             <!-- /wp:paragraph -->
 
                             <!-- wp:group {"layout":{"type":"constrained"}} -->
@@ -940,7 +940,7 @@
                         <!-- /wp:group -->
 
                         <!-- wp:heading {"level":3,"fontSize":"large"} -->
-                        <h3 class="wp-block-heading has-large-font-size">Neon Pop Dark</h3>
+                        <h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Neon Pop Dark', 'systemstrap' ); ?></h3>
                         <!-- /wp:heading -->
                     </div>
                     <!-- /wp:group -->
@@ -951,7 +951,7 @@
                 <div class="wp-block-column is-style-color-rosewood"><!-- wp:group {"className":"is-style-system-flat-panel","backgroundColor":"base","layout":{"type":"default"}} -->
                     <div class="wp-block-group is-style-system-flat-panel has-base-background-color has-background"><!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top","justifyContent":"space-between"}} -->
                         <div class="wp-block-group"><!-- wp:paragraph {"className":"systemstrap-theme-style-aa","fontFamily":"display"} -->
-                            <p class="systemstrap-theme-style-aa has-display-font-family">Aa</p>
+                            <p class="systemstrap-theme-style-aa has-display-font-family"><?php esc_html_e( 'Aa', 'systemstrap' ); ?></p>
                             <!-- /wp:paragraph -->
 
                             <!-- wp:group {"layout":{"type":"constrained"}} -->
@@ -968,7 +968,7 @@
                         <!-- /wp:group -->
 
                         <!-- wp:heading {"level":3,"fontSize":"large"} -->
-                        <h3 class="wp-block-heading has-large-font-size">Rosewood</h3>
+                        <h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Rosewood', 'systemstrap' ); ?></h3>
                         <!-- /wp:heading -->
                     </div>
                     <!-- /wp:group -->
@@ -979,7 +979,7 @@
                 <div class="wp-block-column is-style-color-forestdark"><!-- wp:group {"className":"is-style-system-flat-panel","backgroundColor":"base","layout":{"type":"default"}} -->
                     <div class="wp-block-group is-style-system-flat-panel has-base-background-color has-background"><!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top","justifyContent":"space-between"}} -->
                         <div class="wp-block-group"><!-- wp:paragraph {"className":"systemstrap-theme-style-aa","fontFamily":"display"} -->
-                            <p class="systemstrap-theme-style-aa has-display-font-family">Aa</p>
+                            <p class="systemstrap-theme-style-aa has-display-font-family"><?php esc_html_e( 'Aa', 'systemstrap' ); ?></p>
                             <!-- /wp:paragraph -->
 
                             <!-- wp:group {"layout":{"type":"constrained"}} -->
@@ -996,7 +996,7 @@
                         <!-- /wp:group -->
 
                         <!-- wp:heading {"level":3,"fontSize":"large"} -->
-                        <h3 class="wp-block-heading has-large-font-size">Forest Dark</h3>
+                        <h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Forest Dark', 'systemstrap' ); ?></h3>
                         <!-- /wp:heading -->
                     </div>
                     <!-- /wp:group -->
@@ -1007,7 +1007,7 @@
                 <div class="wp-block-column is-style-color-aurora"><!-- wp:group {"className":"is-style-system-flat-panel","backgroundColor":"base","layout":{"type":"default"}} -->
                     <div class="wp-block-group is-style-system-flat-panel has-base-background-color has-background"><!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top","justifyContent":"space-between"}} -->
                         <div class="wp-block-group"><!-- wp:paragraph {"className":"systemstrap-theme-style-aa","fontFamily":"display"} -->
-                            <p class="systemstrap-theme-style-aa has-display-font-family">Aa</p>
+                            <p class="systemstrap-theme-style-aa has-display-font-family"><?php esc_html_e( 'Aa', 'systemstrap' ); ?></p>
                             <!-- /wp:paragraph -->
 
                             <!-- wp:group {"layout":{"type":"constrained"}} -->
@@ -1024,7 +1024,7 @@
                         <!-- /wp:group -->
 
                         <!-- wp:heading {"level":3,"fontSize":"large"} -->
-                        <h3 class="wp-block-heading has-large-font-size">Aurora</h3>
+                        <h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Aurora', 'systemstrap' ); ?></h3>
                         <!-- /wp:heading -->
                     </div>
                     <!-- /wp:group -->
@@ -1035,7 +1035,7 @@
                 <div class="wp-block-column is-style-color-radioactivecactusdark"><!-- wp:group {"className":"is-style-system-flat-panel","backgroundColor":"base","layout":{"type":"default"}} -->
                     <div class="wp-block-group is-style-system-flat-panel has-base-background-color has-background"><!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top","justifyContent":"space-between"}} -->
                         <div class="wp-block-group"><!-- wp:paragraph {"className":"systemstrap-theme-style-aa","fontFamily":"display"} -->
-                            <p class="systemstrap-theme-style-aa has-display-font-family">Aa</p>
+                            <p class="systemstrap-theme-style-aa has-display-font-family"><?php esc_html_e( 'Aa', 'systemstrap' ); ?></p>
                             <!-- /wp:paragraph -->
 
                             <!-- wp:group {"layout":{"type":"constrained"}} -->
@@ -1052,7 +1052,7 @@
                         <!-- /wp:group -->
 
                         <!-- wp:heading {"level":3,"fontSize":"large"} -->
-                        <h3 class="wp-block-heading has-large-font-size">Radioactive Cactus Dark</h3>
+                        <h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Radioactive Cactus Dark', 'systemstrap' ); ?></h3>
                         <!-- /wp:heading -->
                     </div>
                     <!-- /wp:group -->
@@ -1064,7 +1064,7 @@
                     <div class="wp-block-group is-panel-wrapper"><!-- wp:group {"className":"is-style-system-flat-panel","style":{"background":{"gradient":"var:preset|gradient|pattern-40"}},"layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-flat-panel"><!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top","justifyContent":"space-between"}} -->
                             <div class="wp-block-group"><!-- wp:paragraph {"className":"systemstrap-theme-style-aa","fontFamily":"display"} -->
-                                <p class="systemstrap-theme-style-aa has-display-font-family">Aa</p>
+                                <p class="systemstrap-theme-style-aa has-display-font-family"><?php esc_html_e( 'Aa', 'systemstrap' ); ?></p>
                                 <!-- /wp:paragraph -->
 
                                 <!-- wp:group {"layout":{"type":"constrained"}} -->
@@ -1081,7 +1081,7 @@
                             <!-- /wp:group -->
 
                             <!-- wp:heading {"level":3,"fontSize":"large"} -->
-                            <h3 class="wp-block-heading has-large-font-size">Wylde</h3>
+                            <h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Wylde', 'systemstrap' ); ?></h3>
                             <!-- /wp:heading -->
                         </div>
                         <!-- /wp:group -->
@@ -1094,7 +1094,7 @@
                 <div class="wp-block-column is-style-color-coffeedark"><!-- wp:group {"className":"is-style-system-flat-panel","backgroundColor":"base","layout":{"type":"default"}} -->
                     <div class="wp-block-group is-style-system-flat-panel has-base-background-color has-background"><!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top","justifyContent":"space-between"}} -->
                         <div class="wp-block-group"><!-- wp:paragraph {"className":"systemstrap-theme-style-aa","fontFamily":"display"} -->
-                            <p class="systemstrap-theme-style-aa has-display-font-family">Aa</p>
+                            <p class="systemstrap-theme-style-aa has-display-font-family"><?php esc_html_e( 'Aa', 'systemstrap' ); ?></p>
                             <!-- /wp:paragraph -->
 
                             <!-- wp:group {"layout":{"type":"constrained"}} -->
@@ -1111,7 +1111,7 @@
                         <!-- /wp:group -->
 
                         <!-- wp:heading {"level":3,"fontSize":"large"} -->
-                        <h3 class="wp-block-heading has-large-font-size">Coffee Dark</h3>
+                        <h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Coffee Dark', 'systemstrap' ); ?></h3>
                         <!-- /wp:heading -->
                     </div>
                     <!-- /wp:group -->
@@ -1308,20 +1308,20 @@
         <div class="wp-block-group"><!-- wp:columns {"verticalAlignment":"top","className":"systemstrap-layouts-shell is-style-default"} -->
             <div class="wp-block-columns are-vertically-aligned-top systemstrap-layouts-shell is-style-default"><!-- wp:column {"verticalAlignment":"top","width":"32%","className":"systemstrap-layouts-copy"} -->
                 <div class="wp-block-column is-vertically-aligned-top systemstrap-layouts-copy" style="flex-basis:32%"><!-- wp:paragraph {"fontSize":"small"} -->
-                    <p class="has-small-font-size"><strong>LAYOUTS</strong></p>
+                    <p class="has-small-font-size"><?php echo wp_kses_post( __( '<strong>LAYOUTS</strong>', 'systemstrap' ) ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:heading {"fontSize":"xxx-large"} -->
-                    <h2 class="wp-block-heading has-xxx-large-font-size">Structure without surrendering control.</h2>
+                    <h2 class="wp-block-heading has-xxx-large-font-size"><?php esc_html_e( 'Structure without surrendering control.', 'systemstrap' ); ?></h2>
                     <!-- /wp:heading -->
 
                     <!-- wp:paragraph {"fontSize":"medium"} -->
-                    <p class="has-medium-font-size">Flexible layouts for any idea. Use constrained, wide, full, grid and more — all built with native blocks.</p>
+                    <p class="has-medium-font-size"><?php esc_html_e( 'Flexible layouts for any idea. Use constrained, wide, full, grid and more — all built with native blocks.', 'systemstrap' ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:buttons -->
                     <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-button-pill","fontSize":"small"} -->
-                        <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-small-font-size has-custom-font-size wp-element-button" href="#typography">Font Structure →</a></div>
+                        <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-small-font-size has-custom-font-size wp-element-button" href="#typography"><?php esc_html_e( 'Font Structure →', 'systemstrap' ); ?></a></div>
                         <!-- /wp:button -->
                     </div>
                     <!-- /wp:buttons -->
@@ -1332,12 +1332,12 @@
                 <div class="wp-block-column is-vertically-aligned-top systemstrap-layouts-media" style="flex-basis:68%"><!-- wp:group {"className":"systemstrap-layouts-showcase is-style-equal-heights","layout":{"type":"flex","flexWrap":"nowrap"}} -->
                     <div class="wp-block-group systemstrap-layouts-showcase is-style-equal-heights"><!-- wp:group {"className":"systemstrap-layout-card","layout":{"type":"default"}} -->
                         <div class="wp-block-group systemstrap-layout-card"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><strong>CONSTRAINED</strong></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<strong>CONSTRAINED</strong>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
 
                             <!-- wp:group {"className":"is-style-system-flat-panel","layout":{"type":"constrained"}} -->
                             <div class="wp-block-group is-style-system-flat-panel"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"is-style-default"} -->
-                                <figure class="wp-block-image size-full is-style-default"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-constrained-mountain.png" alt="Constrained mountain layout example" /></figure>
+                                <figure class="wp-block-image size-full is-style-default"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-constrained-mountain.png" alt="<?php esc_attr_e( 'Constrained mountain layout example', 'systemstrap' ); ?>" /></figure>
                                 <!-- /wp:image -->
                             </div>
                             <!-- /wp:group -->
@@ -1346,12 +1346,12 @@
 
                         <!-- wp:group {"className":"systemstrap-layout-card","layout":{"type":"default"}} -->
                         <div class="wp-block-group systemstrap-layout-card"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><strong>WIDE</strong></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<strong>WIDE</strong>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
 
                             <!-- wp:group {"className":"systemstrap-layout-wide is-style-system-flat-panel","backgroundColor":"secondary-color","layout":{"type":"constrained"}} -->
                             <div class="wp-block-group systemstrap-layout-wide is-style-system-flat-panel has-secondary-color-background-color has-background"><!-- wp:heading {"level":3,"style":{"typography":{"textAlign":"center"}}} -->
-                                <h3 class="wp-block-heading has-text-align-center">Build without limits.</h3>
+                                <h3 class="wp-block-heading has-text-align-center"><?php esc_html_e( 'Build without limits.', 'systemstrap' ); ?></h3>
                                 <!-- /wp:heading -->
                             </div>
                             <!-- /wp:group -->
@@ -1360,32 +1360,32 @@
 
                         <!-- wp:group {"className":"systemstrap-layout-card systemstrap-layout-grid-card","layout":{"type":"default"}} -->
                         <div class="wp-block-group systemstrap-layout-card systemstrap-layout-grid-card"><!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size"><strong>GRID</strong></p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<strong>GRID</strong>', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
 
                             <!-- wp:group {"className":"systemstrap-layout-grid is-style-system-flat-panel","layout":{"type":"default"}} -->
                             <div class="wp-block-group systemstrap-layout-grid is-style-system-flat-panel"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-coastal-bay.png" alt="Coastal bay grid example" /></figure>
+                                <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-coastal-bay.png" alt="<?php esc_attr_e( 'Coastal bay grid example', 'systemstrap' ); ?>" /></figure>
                                 <!-- /wp:image -->
 
                                 <!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-mountain-lake.png" alt="Mountain lake grid example" /></figure>
+                                <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-mountain-lake.png" alt="<?php esc_attr_e( 'Mountain lake grid example', 'systemstrap' ); ?>" /></figure>
                                 <!-- /wp:image -->
 
                                 <!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-minimal-seascape.png" alt="Minimal seascape grid example" /></figure>
+                                <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-minimal-seascape.png" alt="<?php esc_attr_e( 'Minimal seascape grid example', 'systemstrap' ); ?>" /></figure>
                                 <!-- /wp:image -->
 
                                 <!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-coastal-cliffs.png" alt="Coastal cliffs grid example" /></figure>
+                                <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-coastal-cliffs.png" alt="<?php esc_attr_e( 'Coastal cliffs grid example', 'systemstrap' ); ?>" /></figure>
                                 <!-- /wp:image -->
 
                                 <!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-shoreline.png" alt="Shoreline grid example" /></figure>
+                                <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-shoreline.png" alt="<?php esc_attr_e( 'Shoreline grid example', 'systemstrap' ); ?>" /></figure>
                                 <!-- /wp:image -->
 
                                 <!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-coastal-bay.png" alt="Coastal grid example" /></figure>
+                                <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-grid-coastal-bay.png" alt="<?php esc_attr_e( 'Coastal grid example', 'systemstrap' ); ?>" /></figure>
                                 <!-- /wp:image -->
                             </div>
                             <!-- /wp:group -->
@@ -1396,11 +1396,11 @@
 
                     <!-- wp:group {"className":"systemstrap-layout-full","layout":{"type":"default"}} -->
                     <div class="wp-block-group systemstrap-layout-full"><!-- wp:paragraph {"fontSize":"small"} -->
-                        <p class="has-small-font-size"><strong>FULL</strong></p>
+                        <p class="has-small-font-size"><?php echo wp_kses_post( __( '<strong>FULL</strong>', 'systemstrap' ) ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"is-style-rounded"} -->
-                        <figure class="wp-block-image size-full is-style-rounded"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-full-coast-panorama.png" alt="Full width coastal panorama layout example" /></figure>
+                        <figure class="wp-block-image size-full is-style-rounded"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/layouts-full-coast-panorama.png" alt="<?php esc_attr_e( 'Full width coastal panorama layout example', 'systemstrap' ); ?>" /></figure>
                         <!-- /wp:image -->
                     </div>
                     <!-- /wp:group -->
@@ -1530,31 +1530,31 @@
 
         <!-- wp:group {"layout":{"type":"default"}} -->
         <div class="wp-block-group"><!-- wp:paragraph {"fontSize":"small"} -->
-            <p class="has-small-font-size"><strong>TYPOGRAPHY</strong></p>
+            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<strong>TYPOGRAPHY</strong>', 'systemstrap' ) ); ?></p>
             <!-- /wp:paragraph -->
 
             <!-- wp:heading {"fontSize":"xxx-large"} -->
-            <h2 class="wp-block-heading has-xxx-large-font-size">Type is structure.</h2>
+            <h2 class="wp-block-heading has-xxx-large-font-size"><?php esc_html_e( 'Type is structure.', 'systemstrap' ); ?></h2>
             <!-- /wp:heading -->
 
             <!-- wp:paragraph {"fontSize":"medium"} -->
-            <p class="has-medium-font-size">A coordinated type system gives content hierarchy, clarity, rhythm, and character without getting in the way of the story.</p>
+            <p class="has-medium-font-size"><?php esc_html_e( 'A coordinated type system gives content hierarchy, clarity, rhythm, and character without getting in the way of the story.', 'systemstrap' ); ?></p>
             <!-- /wp:paragraph -->
 
             <!-- wp:columns {"verticalAlignment":"top","className":"systemstrap-typography-layout is-style-default"} -->
             <div class="wp-block-columns are-vertically-aligned-top systemstrap-typography-layout is-style-default"><!-- wp:column {"verticalAlignment":"top","width":"50%","className":"systemstrap-type-content"} -->
                 <div class="wp-block-column is-vertically-aligned-top systemstrap-type-content" style="flex-basis:50%"><!-- wp:paragraph {"dropCap":true} -->
-                    <p class="has-drop-cap">Good typography does not announce every decision. It gives the reader a clear entrance, a steady path through the page, and enough variation to understand where one idea ends and the next begins.</p>
+                    <p class="has-drop-cap"><?php esc_html_e( 'Good typography does not announce every decision. It gives the reader a clear entrance, a steady path through the page, and enough variation to understand where one idea ends and the next begins.', 'systemstrap' ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:paragraph -->
-                    <p>This paragraph contains <strong>strong text</strong>, <em>emphasized text</em>, <s>deleted text</s>, <mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-warning-color">highlighted text</mark>, <code>inline_code()</code>, and a <a href="#theme-styles">working anchor link</a>. These details should remain readable without disturbing the paragraph rhythm.</p>
+                    <p><?php esc_html_e( 'This paragraph contains', 'systemstrap' ); ?> <strong><?php esc_html_e( 'strong text', 'systemstrap' ); ?></strong>, <em><?php esc_html_e( 'emphasized text', 'systemstrap' ); ?></em>, <s><?php esc_html_e( 'deleted text', 'systemstrap' ); ?></s>, <mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-warning-color"><?php esc_html_e( 'highlighted text', 'systemstrap' ); ?></mark>, <code>inline_code()</code><?php esc_html_e( ', and a', 'systemstrap' ); ?> <a href="#theme-styles"><?php esc_html_e( 'working anchor link', 'systemstrap' ); ?></a><?php esc_html_e( '. These details should remain readable without disturbing the paragraph rhythm.', 'systemstrap' ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:quote {"className":"systemstrap-type-quote is-style-plain","style":{"spacing":{"margin":{"right":"var:preset|spacing|0","left":"var:preset|spacing|0"}}}} -->
                     <blockquote class="wp-block-quote systemstrap-type-quote is-style-plain" style="margin-right:var(--wp--preset--spacing--0);margin-left:var(--wp--preset--spacing--0)"><!-- wp:paragraph -->
-                        <p>A theme should support the story without standing in front of it.</p>
-                        <!-- /wp:paragraph --><cite>SystemStrap design principle</cite>
+                        <p><?php esc_html_e( 'A theme should support the story without standing in front of it.', 'systemstrap' ); ?></p>
+                        <!-- /wp:paragraph --><cite><?php esc_html_e( 'SystemStrap design principle', 'systemstrap' ); ?></cite>
                     </blockquote>
                     <!-- /wp:quote -->
                 </div>
@@ -1565,66 +1565,66 @@
                     <div class="wp-block-group systemstrap-type-reference-row"><!-- wp:group {"className":"systemstrap-type-scale","layout":{"type":"default"}} -->
                         <div class="wp-block-group systemstrap-type-scale"><!-- wp:group {"className":"systemstrap-type-row","layout":{"type":"default"}} -->
                             <div class="wp-block-group systemstrap-type-row"><!-- wp:heading {"level":3,"fontSize":"xxx-large"} -->
-                                <h3 class="wp-block-heading has-xxx-large-font-size">Display</h3>
+                                <h3 class="wp-block-heading has-xxx-large-font-size"><?php esc_html_e( 'Display', 'systemstrap' ); ?></h3>
                                 <!-- /wp:heading -->
 
                                 <!-- wp:paragraph {"fontSize":"small"} -->
-                                <p class="has-small-font-size">For big ideas.</p>
+                                <p class="has-small-font-size"><?php esc_html_e( 'For big ideas.', 'systemstrap' ); ?></p>
                                 <!-- /wp:paragraph -->
                             </div>
                             <!-- /wp:group -->
 
                             <!-- wp:group {"className":"systemstrap-type-row","layout":{"type":"default"}} -->
                             <div class="wp-block-group systemstrap-type-row"><!-- wp:heading {"level":4,"fontSize":"x-large"} -->
-                                <h4 class="wp-block-heading has-x-large-font-size">Heading</h4>
+                                <h4 class="wp-block-heading has-x-large-font-size"><?php esc_html_e( 'Heading', 'systemstrap' ); ?></h4>
                                 <!-- /wp:heading -->
 
                                 <!-- wp:paragraph {"fontSize":"small"} -->
-                                <p class="has-small-font-size">For clear structure.</p>
+                                <p class="has-small-font-size"><?php esc_html_e( 'For clear structure.', 'systemstrap' ); ?></p>
                                 <!-- /wp:paragraph -->
                             </div>
                             <!-- /wp:group -->
 
                             <!-- wp:group {"className":"systemstrap-type-row","layout":{"type":"default"}} -->
                             <div class="wp-block-group systemstrap-type-row"><!-- wp:heading {"level":5,"fontSize":"large"} -->
-                                <h5 class="wp-block-heading has-large-font-size">Subheading</h5>
+                                <h5 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Subheading', 'systemstrap' ); ?></h5>
                                 <!-- /wp:heading -->
 
                                 <!-- wp:paragraph {"fontSize":"small"} -->
-                                <p class="has-small-font-size">For supporting details.</p>
+                                <p class="has-small-font-size"><?php esc_html_e( 'For supporting details.', 'systemstrap' ); ?></p>
                                 <!-- /wp:paragraph -->
                             </div>
                             <!-- /wp:group -->
 
                             <!-- wp:group {"className":"systemstrap-type-row","layout":{"type":"default"}} -->
                             <div class="wp-block-group systemstrap-type-row"><!-- wp:paragraph {"fontSize":"medium"} -->
-                                <p class="has-medium-font-size"><strong>Body</strong></p>
+                                <p class="has-medium-font-size"><?php echo wp_kses_post( __( '<strong>Body</strong>', 'systemstrap' ) ); ?></p>
                                 <!-- /wp:paragraph -->
 
                                 <!-- wp:paragraph {"fontSize":"small"} -->
-                                <p class="has-small-font-size">For the story.</p>
+                                <p class="has-small-font-size"><?php esc_html_e( 'For the story.', 'systemstrap' ); ?></p>
                                 <!-- /wp:paragraph -->
                             </div>
                             <!-- /wp:group -->
 
                             <!-- wp:group {"className":"systemstrap-type-row","layout":{"type":"default"}} -->
                             <div class="wp-block-group systemstrap-type-row"><!-- wp:paragraph {"fontSize":"small"} -->
-                                <p class="has-small-font-size"><strong>Caption</strong></p>
+                                <p class="has-small-font-size"><?php echo wp_kses_post( __( '<strong>Caption</strong>', 'systemstrap' ) ); ?></p>
                                 <!-- /wp:paragraph -->
 
                                 <!-- wp:paragraph {"fontSize":"small"} -->
-                                <p class="has-small-font-size">For the metadata.</p>
+                                <p class="has-small-font-size"><?php esc_html_e( 'For the metadata.', 'systemstrap' ); ?></p>
                                 <!-- /wp:paragraph -->
                             </div>
                             <!-- /wp:group -->
 
                             <!-- wp:group {"className":"systemstrap-type-row","layout":{"type":"default"}} -->
                             <div class="wp-block-group systemstrap-type-row"><!-- wp:paragraph {"fontSize":"small"} -->
-                                <p class="has-small-font-size"><strong>MONO</strong></p>
+                                <p class="has-small-font-size"><?php echo wp_kses_post( __( '<strong>MONO</strong>', 'systemstrap' ) ); ?></p>
                                 <!-- /wp:paragraph -->
 
                                 <!-- wp:paragraph {"fontSize":"small"} -->
-                                <p class="has-small-font-size"><code>For the technical stuff.</code></p>
+                                <p class="has-small-font-size"><?php echo wp_kses_post( __( '<code>For the technical stuff.</code>', 'systemstrap' ) ); ?></p>
                                 <!-- /wp:paragraph -->
                             </div>
                             <!-- /wp:group -->
@@ -1633,25 +1633,25 @@
 
                         <!-- wp:group {"className":"is-style-system-panel systemstrap-type-specimen","backgroundColor":"base","layout":{"type":"constrained"}} -->
                         <div class="wp-block-group is-style-system-panel systemstrap-type-specimen has-base-background-color has-background"><!-- wp:heading {"level":3,"fontSize":"display-3"} -->
-                            <h3 class="wp-block-heading has-display-3-font-size">Aa</h3>
+                            <h3 class="wp-block-heading has-display-3-font-size"><?php esc_html_e( 'Aa', 'systemstrap' ); ?></h3>
                             <!-- /wp:heading -->
 
                             <!-- wp:heading {"level":4,"fontSize":"x-large"} -->
-                            <h4 class="wp-block-heading has-x-large-font-size">System Typeface</h4>
+                            <h4 class="wp-block-heading has-x-large-font-size"><?php esc_html_e( 'System Typeface', 'systemstrap' ); ?></h4>
                             <!-- /wp:heading -->
 
                             <!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size">The quick brown fox jumps over the lazy dog.</p>
+                            <p class="has-small-font-size"><?php esc_html_e( 'The quick brown fox jumps over the lazy dog.', 'systemstrap' ); ?></p>
                             <!-- /wp:paragraph -->
 
                             <!-- wp:paragraph {"fontSize":"small"} -->
-                            <p class="has-small-font-size">0123456789<br>!@#$%^&amp;*()</p>
+                            <p class="has-small-font-size"><?php echo wp_kses_post( __( '0123456789<br>!@#$%^&amp;*()', 'systemstrap' ) ); ?></p>
                             <!-- /wp:paragraph -->
 
                             <!-- wp:group {"className":"is-style-system-panel-footer","layout":{"type":"constrained"}} -->
                             <div class="wp-block-group is-style-system-panel-footer"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"center"}} -->
                                 <div class="wp-block-group"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"300"}},"fontSize":"small"} -->
-                                    <p class="has-small-font-size" style="font-weight:300">Light</p>
+                                    <p class="has-small-font-size" style="font-weight:300"><?php esc_html_e( 'Light', 'systemstrap' ); ?></p>
                                     <!-- /wp:paragraph -->
 
                                     <!-- wp:paragraph {"fontSize":"small"} -->
@@ -1659,7 +1659,7 @@
                                     <!-- /wp:paragraph -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"fontWeight":"400"}},"fontSize":"small"} -->
-                                    <p class="has-small-font-size" style="font-weight:400">Regular</p>
+                                    <p class="has-small-font-size" style="font-weight:400"><?php esc_html_e( 'Regular', 'systemstrap' ); ?></p>
                                     <!-- /wp:paragraph -->
 
                                     <!-- wp:paragraph {"fontSize":"small"} -->
@@ -1667,7 +1667,7 @@
                                     <!-- /wp:paragraph -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"fontWeight":"500"}},"fontSize":"small"} -->
-                                    <p class="has-small-font-size" style="font-weight:500">Medium</p>
+                                    <p class="has-small-font-size" style="font-weight:500"><?php esc_html_e( 'Medium', 'systemstrap' ); ?></p>
                                     <!-- /wp:paragraph -->
 
                                     <!-- wp:paragraph {"fontSize":"small"} -->
@@ -1675,7 +1675,7 @@
                                     <!-- /wp:paragraph -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"}},"fontSize":"small"} -->
-                                    <p class="has-small-font-size" style="font-weight:600">Semibold</p>
+                                    <p class="has-small-font-size" style="font-weight:600"><?php esc_html_e( 'Semibold', 'systemstrap' ); ?></p>
                                     <!-- /wp:paragraph -->
 
                                     <!-- wp:paragraph {"fontSize":"small"} -->
@@ -1683,7 +1683,7 @@
                                     <!-- /wp:paragraph -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"fontWeight":"700"}},"fontSize":"small"} -->
-                                    <p class="has-small-font-size" style="font-weight:700">Bold</p>
+                                    <p class="has-small-font-size" style="font-weight:700"><?php esc_html_e( 'Bold', 'systemstrap' ); ?></p>
                                     <!-- /wp:paragraph -->
                                 </div>
                                 <!-- /wp:group -->
@@ -1731,15 +1731,15 @@
 
         <!-- wp:group {"layout":{"type":"default"}} -->
         <div class="wp-block-group"><!-- wp:paragraph {"fontSize":"small"} -->
-            <p class="has-small-font-size"><strong>PUBLISHING</strong></p>
+            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<strong>PUBLISHING</strong>', 'systemstrap' ) ); ?></p>
             <!-- /wp:paragraph -->
 
             <!-- wp:heading {"fontSize":"xxx-large"} -->
-            <h2 class="wp-block-heading has-xxx-large-font-size">Content should feel organized.</h2>
+            <h2 class="wp-block-heading has-xxx-large-font-size"><?php esc_html_e( 'Content should feel organized.', 'systemstrap' ); ?></h2>
             <!-- /wp:heading -->
 
             <!-- wp:paragraph -->
-            <p>SystemStrap gives native WordPress content a clear, consistent structure — from posts and archives to calendars, comments, metadata, and navigation.</p>
+            <p><?php esc_html_e( 'SystemStrap gives native WordPress content a clear, consistent structure — from posts and archives to calendars, comments, metadata, and navigation.', 'systemstrap' ); ?></p>
             <!-- /wp:paragraph -->
 
             <!-- wp:columns {"verticalAlignment":"top","className":"systemstrap-publishing-layout is-style-default"} -->
@@ -1751,13 +1751,13 @@
                                 <div class="wp-block-group"><!-- wp:icon {"icon":"core/heading","style":{"elements":{"link":{"color":{"text":"var:preset|color|tertiary-color"}}}},"textColor":"tertiary-color"} /-->
 
                                     <!-- wp:heading {"level":3} -->
-                                    <h3 class="wp-block-heading">Latest Post</h3>
+                                    <h3 class="wp-block-heading"><?php esc_html_e( 'Latest Post', 'systemstrap' ); ?></h3>
                                     <!-- /wp:heading -->
                                 </div>
                                 <!-- /wp:group -->
 
                                 <!-- wp:paragraph {"className":"is-style-system-badge"} -->
-                                <p class="is-style-system-badge"><mark style="background-color:#0085BA" class="has-inline-color has-light-color">This Week</mark></p>
+                                <p class="is-style-system-badge"><mark style="background-color:#0085BA" class="has-inline-color has-light-color"><?php esc_html_e( 'This Week', 'systemstrap' ); ?></mark></p>
                                 <!-- /wp:paragraph -->
                             </div>
                             <!-- /wp:group -->
@@ -1798,7 +1798,7 @@
 
                             <!-- wp:query-no-results -->
                             <!-- wp:paragraph {"className":"query-latest-posts__empty","style":{"spacing":{"padding":{"right":"var:preset|spacing|30","left":"var:preset|spacing|30"}}}} -->
-                            <p class="query-latest-posts__empty" style="padding-right:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--30)">No posts were found.</p>
+                            <p class="query-latest-posts__empty" style="padding-right:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--30)"><?php esc_html_e( 'No posts were found.', 'systemstrap' ); ?></p>
                             <!-- /wp:paragraph -->
                             <!-- /wp:query-no-results -->
 
@@ -1943,15 +1943,15 @@
 
         <!-- wp:group {"className":"systemstrap-market-inner","layout":{"type":"default"}} -->
         <div class="wp-block-group systemstrap-market-inner"><!-- wp:paragraph {"fontSize":"small"} -->
-            <p class="has-small-font-size"><strong>MARKET</strong></p>
+            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<strong>MARKET</strong>', 'systemstrap' ) ); ?></p>
             <!-- /wp:paragraph -->
 
             <!-- wp:heading {"fontSize":"xxx-large"} -->
-            <h2 class="wp-block-heading has-xxx-large-font-size">Make the offer easy to understand.</h2>
+            <h2 class="wp-block-heading has-xxx-large-font-size"><?php esc_html_e( 'Make the offer easy to understand.', 'systemstrap' ); ?></h2>
             <!-- /wp:heading -->
 
             <!-- wp:paragraph -->
-            <p>Clear pricing, strong hierarchy, feature comparisons, and focused calls to action help turn complex choices into confident decisions.</p>
+            <p><?php esc_html_e( 'Clear pricing, strong hierarchy, feature comparisons, and focused calls to action help turn complex choices into confident decisions.', 'systemstrap' ); ?></p>
             <!-- /wp:paragraph -->
 
             <!-- wp:columns {"verticalAlignment":"center","className":"is-style-equal-heights systemstrap-market-pricing"} -->
@@ -1959,7 +1959,7 @@
                 <div class="wp-block-column is-vertically-aligned-center systemstrap-market-tier systemstrap-market-tier--side" style="flex-basis:30%"><!-- wp:group {"className":"is-style-system-panel systemstrap-market-tier-panel","style":{"shadow":"none","elements":{"link":{"color":{"text":"var:preset|color|success"}}}},"backgroundColor":"tertiary-bg","textColor":"success","layout":{"type":"default"}} -->
                     <div class="wp-block-group is-style-system-panel systemstrap-market-tier-panel has-success-color has-tertiary-bg-background-color has-text-color has-background has-link-color" style="box-shadow:none"><!-- wp:group {"className":"is-style-system-panel-header","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-panel-header"><!-- wp:heading {"level":3,"style":{"typography":{"textAlign":"center"}}} -->
-                            <h3 class="wp-block-heading has-text-align-center">Starter</h3>
+                            <h3 class="wp-block-heading has-text-align-center"><?php esc_html_e( 'Starter', 'systemstrap' ); ?></h3>
                             <!-- /wp:heading -->
                         </div>
                         <!-- /wp:group -->
@@ -1969,28 +1969,28 @@
                         <!-- /wp:heading -->
 
                         <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
-                        <p class="has-text-align-center">For personal sites and experiments.</p>
+                        <p class="has-text-align-center"><?php esc_html_e( 'For personal sites and experiments.', 'systemstrap' ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:list {"className":"is-style-system-list"} -->
                         <ul class="wp-block-list is-style-system-list"><!-- wp:list-item -->
-                            <li>1 project</li>
+                            <li><?php esc_html_e( '1 project', 'systemstrap' ); ?></li>
                             <!-- /wp:list-item -->
 
                             <!-- wp:list-item -->
-                            <li>Core design system</li>
+                            <li><?php esc_html_e( 'Core design system', 'systemstrap' ); ?></li>
                             <!-- /wp:list-item -->
 
                             <!-- wp:list-item -->
-                            <li>Community resources</li>
+                            <li><?php esc_html_e( 'Community resources', 'systemstrap' ); ?></li>
                             <!-- /wp:list-item -->
 
                             <!-- wp:list-item -->
-                            <li>Pattern library</li>
+                            <li><?php esc_html_e( 'Pattern library', 'systemstrap' ); ?></li>
                             <!-- /wp:list-item -->
 
                             <!-- wp:list-item -->
-                            <li>Self Help Center</li>
+                            <li><?php esc_html_e( 'Self Help Center', 'systemstrap' ); ?></li>
                             <!-- /wp:list-item -->
                         </ul>
                         <!-- /wp:list -->
@@ -1998,7 +1998,7 @@
                         <!-- wp:group {"className":"is-style-system-panel-footer","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-panel-footer"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                             <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline","style":{"dimensions":{"width":"100%"}}} -->
-                                <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button">Start Free</a></div>
+                                <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button"><?php esc_html_e( 'Start Free', 'systemstrap' ); ?></a></div>
                                 <!-- /wp:button -->
                             </div>
                             <!-- /wp:buttons -->
@@ -2013,11 +2013,11 @@
                 <div class="wp-block-column is-vertically-aligned-center systemstrap-market-tier systemstrap-market-tier--featured"><!-- wp:group {"className":"is-style-system-panel systemstrap-market-tier-panel","style":{"elements":{"link":{"color":{"text":"var:preset|color|danger"}}},"shadow":"var:preset|shadow|lg"},"backgroundColor":"base","textColor":"danger","layout":{"type":"default"}} -->
                     <div class="wp-block-group is-style-system-panel systemstrap-market-tier-panel has-danger-color has-base-background-color has-text-color has-background has-link-color" style="box-shadow:var(--wp--preset--shadow--lg)"><!-- wp:group {"className":"is-style-system-panel-header has-pattern-20-gradient-background","style":{"elements":{"link":{"color":{"text":"var:preset|color|danger"}}}},"textColor":"danger","gradient":"pattern-20","layout":{"type":"constrained"}} -->
                         <div class="wp-block-group is-style-system-panel-header has-pattern-20-gradient-background has-danger-color has-text-color has-background has-link-color"><!-- wp:paragraph {"className":"has-system-badge systemstrap-market-popular-badge","style":{"typography":{"textAlign":"center"}},"fontSize":"large"} -->
-                            <p class="has-text-align-center has-system-badge systemstrap-market-popular-badge has-large-font-size"><strong><mark style="background-color:#DD823B" class="has-inline-color">OUR MOST POPULAR</mark></strong></p>
+                            <p class="has-text-align-center has-system-badge systemstrap-market-popular-badge has-large-font-size"><strong><mark style="background-color:#DD823B" class="has-inline-color"><?php esc_html_e( 'OUR MOST POPULAR', 'systemstrap' ); ?></mark></strong></p>
                             <!-- /wp:paragraph -->
 
                             <!-- wp:heading {"level":3,"style":{"typography":{"textAlign":"center"},"elements":{"link":{"color":{"text":"var:preset|color|contrast"}}}},"textColor":"contrast","fontSize":"huge"} -->
-                            <h3 class="wp-block-heading has-text-align-center has-contrast-color has-text-color has-link-color has-huge-font-size">Pro</h3>
+                            <h3 class="wp-block-heading has-text-align-center has-contrast-color has-text-color has-link-color has-huge-font-size"><?php esc_html_e( 'Pro', 'systemstrap' ); ?></h3>
                             <!-- /wp:heading -->
 
                             <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center","orientation":"horizontal","verticalAlignment":"top"}} -->
@@ -2032,30 +2032,30 @@
                             <!-- /wp:group -->
 
                             <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"},"elements":{"link":{"color":{"text":"var:preset|color|secondary-color"}}}},"textColor":"secondary-color","fontSize":"large"} -->
-                            <p class="has-text-align-center has-secondary-color-color has-text-color has-link-color has-large-font-size">For serious builders shipping real projects.</p>
+                            <p class="has-text-align-center has-secondary-color-color has-text-color has-link-color has-large-font-size"><?php esc_html_e( 'For serious builders shipping real projects.', 'systemstrap' ); ?></p>
                             <!-- /wp:paragraph -->
                         </div>
                         <!-- /wp:group -->
 
                         <!-- wp:list {"className":"is-style-system-list"} -->
                         <ul class="wp-block-list is-style-system-list"><!-- wp:list-item -->
-                            <li><mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-secondary-color-color">Unlimited projects</mark></li>
+                            <li><mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-secondary-color-color"><?php esc_html_e( 'Unlimited projects', 'systemstrap' ); ?></mark></li>
                             <!-- /wp:list-item -->
 
                             <!-- wp:list-item -->
-                            <li><mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-secondary-color-color">Priority support</mark></li>
+                            <li><mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-secondary-color-color"><?php esc_html_e( 'Priority support', 'systemstrap' ); ?></mark></li>
                             <!-- /wp:list-item -->
 
                             <!-- wp:list-item -->
-                            <li><mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-secondary-color-color">Custom domains</mark></li>
+                            <li><mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-secondary-color-color"><?php esc_html_e( 'Custom domains', 'systemstrap' ); ?></mark></li>
                             <!-- /wp:list-item -->
 
                             <!-- wp:list-item -->
-                            <li><mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-secondary-color-color">Advanced component library</mark></li>
+                            <li><mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-secondary-color-color"><?php esc_html_e( 'Advanced component library', 'systemstrap' ); ?></mark></li>
                             <!-- /wp:list-item -->
 
                             <!-- wp:list-item -->
-                            <li><mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-secondary-color-color">All Pattern Labs</mark></li>
+                            <li><mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-secondary-color-color"><?php esc_html_e( 'All Pattern Labs', 'systemstrap' ); ?></mark></li>
                             <!-- /wp:list-item -->
                         </ul>
                         <!-- /wp:list -->
@@ -2063,7 +2063,7 @@
                         <!-- wp:group {"className":"is-style-system-panel-footer has-pattern-90-gradient-background","gradient":"pattern-90","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-panel-footer has-pattern-90-gradient-background has-background"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                             <div class="wp-block-buttons"><!-- wp:button {"textColor":"light","gradient":"luminous-vivid-orange-to-vivid-red","className":"has-luminous-vivid-orange-to-vivid-red-gradient-background","style":{"dimensions":{"width":"100%"},"elements":{"link":{"color":{"text":"var:preset|color|light"}}}}} -->
-                                <div class="wp-block-button has-luminous-vivid-orange-to-vivid-red-gradient-background"><a class="wp-block-button__link has-light-color has-luminous-vivid-orange-to-vivid-red-gradient-background has-text-color has-background has-link-color wp-element-button">Get Started</a></div>
+                                <div class="wp-block-button has-luminous-vivid-orange-to-vivid-red-gradient-background"><a class="wp-block-button__link has-light-color has-luminous-vivid-orange-to-vivid-red-gradient-background has-text-color has-background has-link-color wp-element-button"><?php esc_html_e( 'Get Started', 'systemstrap' ); ?></a></div>
                                 <!-- /wp:button -->
                             </div>
                             <!-- /wp:buttons -->
@@ -2078,7 +2078,7 @@
                 <div class="wp-block-column is-vertically-aligned-center systemstrap-market-tier systemstrap-market-tier--side" style="flex-basis:30%"><!-- wp:group {"className":"is-style-system-panel systemstrap-market-tier-panel","style":{"shadow":"none","elements":{"link":{"color":{"text":"var:preset|color|info"}}}},"backgroundColor":"tertiary-bg","textColor":"info","layout":{"type":"default"}} -->
                     <div class="wp-block-group is-style-system-panel systemstrap-market-tier-panel has-info-color has-tertiary-bg-background-color has-text-color has-background has-link-color" style="box-shadow:none"><!-- wp:group {"className":"is-style-system-panel-header","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-panel-header"><!-- wp:heading {"level":3,"style":{"typography":{"textAlign":"center"}}} -->
-                            <h3 class="wp-block-heading has-text-align-center">Studio</h3>
+                            <h3 class="wp-block-heading has-text-align-center"><?php esc_html_e( 'Studio', 'systemstrap' ); ?></h3>
                             <!-- /wp:heading -->
                         </div>
                         <!-- /wp:group -->
@@ -2088,28 +2088,28 @@
                         <!-- /wp:heading -->
 
                         <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
-                        <p class="has-text-align-center">For teams managing larger systems.</p>
+                        <p class="has-text-align-center"><?php esc_html_e( 'For teams managing larger systems.', 'systemstrap' ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:list {"className":"is-style-system-list"} -->
                         <ul class="wp-block-list is-style-system-list"><!-- wp:list-item -->
-                            <li>Everything in Pro</li>
+                            <li><?php esc_html_e( 'Everything in Pro', 'systemstrap' ); ?></li>
                             <!-- /wp:list-item -->
 
                             <!-- wp:list-item -->
-                            <li>Team workspaces</li>
+                            <li><?php esc_html_e( 'Team workspaces', 'systemstrap' ); ?></li>
                             <!-- /wp:list-item -->
 
                             <!-- wp:list-item -->
-                            <li>Shared component governance</li>
+                            <li><?php esc_html_e( 'Shared component governance', 'systemstrap' ); ?></li>
                             <!-- /wp:list-item -->
 
                             <!-- wp:list-item -->
-                            <li>Priority implementation support</li>
+                            <li><?php esc_html_e( 'Priority implementation support', 'systemstrap' ); ?></li>
                             <!-- /wp:list-item -->
 
                             <!-- wp:list-item -->
-                            <li>Release tooling</li>
+                            <li><?php esc_html_e( 'Release tooling', 'systemstrap' ); ?></li>
                             <!-- /wp:list-item -->
                         </ul>
                         <!-- /wp:list -->
@@ -2117,7 +2117,7 @@
                         <!-- wp:group {"className":"is-style-system-panel-footer","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-panel-footer"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                             <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline","style":{"dimensions":{"width":"100%"}}} -->
-                                <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button">Contact Sales</a></div>
+                                <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button"><?php esc_html_e( 'Contact Sales', 'systemstrap' ); ?></a></div>
                                 <!-- /wp:button -->
                             </div>
                             <!-- /wp:buttons -->
@@ -2244,24 +2244,24 @@
         <!-- wp:columns {"verticalAlignment":"top","className":"systemstrap-commerce-layout is-style-default"} -->
         <div class="wp-block-columns are-vertically-aligned-top systemstrap-commerce-layout is-style-default"><!-- wp:column {"verticalAlignment":"top","width":"22%","className":"systemstrap-commerce-copy"} -->
             <div class="wp-block-column is-vertically-aligned-top systemstrap-commerce-copy" style="flex-basis:22%"><!-- wp:paragraph {"fontSize":"small"} -->
-                <p class="has-small-font-size"><strong>COMMERCE PREVIEW</strong></p>
+                <p class="has-small-font-size"><?php echo wp_kses_post( __( '<strong>COMMERCE PREVIEW</strong>', 'systemstrap' ) ); ?></p>
                 <!-- /wp:paragraph -->
 
                 <!-- wp:heading {"fontSize":"xxx-large"} -->
-                <h2 class="wp-block-heading has-xxx-large-font-size">A storefront,<br>built your way.</h2>
+                <h2 class="wp-block-heading has-xxx-large-font-size"><?php echo wp_kses_post( __( 'A storefront,<br>built your way.', 'systemstrap' ) ); ?></h2>
                 <!-- /wp:heading -->
 
                 <!-- wp:paragraph {"fontSize":"medium"} -->
-                <p class="has-medium-font-size">Product cards, categories, and storefront-ready composition built from native WordPress blocks and SystemStrap design contracts.</p>
+                <p class="has-medium-font-size"><?php esc_html_e( 'Product cards, categories, and storefront-ready composition built from native WordPress blocks and SystemStrap design contracts.', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
 
                 <!-- wp:paragraph {"fontSize":"small"} -->
-                <p class="has-small-font-size">This is a native-block preview. When WooCommerce is installed, SystemStrap applies the same design language to live commerce components.</p>
+                <p class="has-small-font-size"><?php esc_html_e( 'This is a native-block preview. When WooCommerce is installed, SystemStrap applies the same design language to live commerce components.', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
 
                 <!-- wp:buttons -->
                 <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-button-pill","fontSize":"small"} -->
-                    <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-small-font-size has-custom-font-size wp-element-button" href="#community-preview">Commerce Ready →</a></div>
+                    <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-small-font-size has-custom-font-size wp-element-button" href="#community-preview"><?php esc_html_e( 'Commerce Ready →', 'systemstrap' ); ?></a></div>
                     <!-- /wp:button -->
                 </div>
                 <!-- /wp:buttons -->
@@ -2271,19 +2271,19 @@
             <!-- wp:column {"verticalAlignment":"top","width":"78%","className":"systemstrap-commerce-showcase"} -->
             <div class="wp-block-column is-vertically-aligned-top systemstrap-commerce-showcase" style="flex-basis:78%"><!-- wp:tabs {"className":"is-style-system-flat-list systemstrap-commerce-tabs"} -->
                 <div class="wp-block-tabs is-style-system-flat-list systemstrap-commerce-tabs"><!-- wp:tab-list {"className":"is-style-default","style":{"elements":{"link":{"color":{"text":"var:preset|color|primary"}}}},"textColor":"primary"} -->
-                    <div role="tablist" class="wp-block-tab-list is-style-default"><button class="has-primary-color has-text-color has-link-color" type="button" role="tab">Shop All</button><button class="has-primary-color has-text-color has-link-color" type="button" role="tab">Apparel</button><button class="has-primary-color has-text-color has-link-color" type="button" role="tab">Drinkware</button><button class="has-primary-color has-text-color has-link-color" type="button" role="tab">Print</button></div>
+                    <div role="tablist" class="wp-block-tab-list is-style-default"><button class="has-primary-color has-text-color has-link-color" type="button" role="tab"><?php esc_html_e( 'Shop All', 'systemstrap' ); ?></button><button class="has-primary-color has-text-color has-link-color" type="button" role="tab"><?php esc_html_e( 'Apparel', 'systemstrap' ); ?></button><button class="has-primary-color has-text-color has-link-color" type="button" role="tab"><?php esc_html_e( 'Drinkware', 'systemstrap' ); ?></button><button class="has-primary-color has-text-color has-link-color" type="button" role="tab"><?php esc_html_e( 'Print', 'systemstrap' ); ?></button></div>
                     <!-- /wp:tab-list -->
 
                     <!-- wp:tab-panels -->
-                    <div class="wp-block-tab-panels"><!-- wp:tab-panel {"label":"Shop All"} -->
+                    <div class="wp-block-tab-panels"><!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Shop All', 'systemstrap' ) ) ), 1, -1 ); ?>} -->
                         <section role="tabpanel" tabindex="0" class="wp-block-tab-panel"><!-- wp:group {"className":"is-style-equal-heights systemstrap-commerce-products","layout":{"type":"grid","columnCount":3}} -->
                             <div class="wp-block-group is-style-equal-heights systemstrap-commerce-products"><!-- wp:group {"className":"is-style-system-panel systemstrap-commerce-product","layout":{"type":"constrained"}} -->
                                 <div class="wp-block-group is-style-system-panel systemstrap-commerce-product"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-folded-shirt-alt.webp" alt="Folded SystemStrap T-shirt" /></figure>
+                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-folded-shirt-alt.webp" alt="<?php esc_attr_e( 'Folded SystemStrap T-shirt', 'systemstrap' ); ?>" /></figure>
                                     <!-- /wp:image -->
 
                                     <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}},"fontSize":"medium"} -->
-                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size">T-Shirt</h4>
+                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size"><?php esc_html_e( 'T-Shirt', 'systemstrap' ); ?></h4>
                                     <!-- /wp:heading -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
@@ -2293,7 +2293,7 @@
                                     <!-- wp:group {"className":"is-style-system-panel-footer","style":{"border":{"width":"0px","style":"none"}},"layout":{"type":"constrained"}} -->
                                     <div class="wp-block-group is-style-system-panel-footer" style="border-style:none;border-width:0px"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                                         <div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"primary","className":"is-style-button-pill","fontSize":"small"} -->
-                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button">Add to cart</a></div>
+                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Add to cart', 'systemstrap' ); ?></a></div>
                                             <!-- /wp:button -->
                                         </div>
                                         <!-- /wp:buttons -->
@@ -2304,11 +2304,11 @@
 
                                 <!-- wp:group {"className":"is-style-system-panel systemstrap-commerce-product","layout":{"type":"constrained"}} -->
                                 <div class="wp-block-group is-style-system-panel systemstrap-commerce-product"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-cap.webp" alt="SystemStrap cap" /></figure>
+                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-cap.webp" alt="<?php esc_attr_e( 'SystemStrap cap', 'systemstrap' ); ?>" /></figure>
                                     <!-- /wp:image -->
 
                                     <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}},"fontSize":"medium"} -->
-                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size">Cap</h4>
+                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size"><?php esc_html_e( 'Cap', 'systemstrap' ); ?></h4>
                                     <!-- /wp:heading -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
@@ -2318,7 +2318,7 @@
                                     <!-- wp:group {"className":"is-style-system-panel-footer","style":{"border":{"width":"0px","style":"none"}},"layout":{"type":"constrained"}} -->
                                     <div class="wp-block-group is-style-system-panel-footer" style="border-style:none;border-width:0px"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                                         <div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"primary","className":"is-style-button-pill","fontSize":"small"} -->
-                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button">Add to cart</a></div>
+                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Add to cart', 'systemstrap' ); ?></a></div>
                                             <!-- /wp:button -->
                                         </div>
                                         <!-- /wp:buttons -->
@@ -2329,11 +2329,11 @@
 
                                 <!-- wp:group {"className":"is-style-system-panel systemstrap-commerce-product","layout":{"type":"constrained"}} -->
                                 <div class="wp-block-group is-style-system-panel systemstrap-commerce-product"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-mug.webp" alt="SystemStrap mug" /></figure>
+                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-mug.webp" alt="<?php esc_attr_e( 'SystemStrap mug', 'systemstrap' ); ?>" /></figure>
                                     <!-- /wp:image -->
 
                                     <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}},"fontSize":"medium"} -->
-                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size">Mug</h4>
+                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size"><?php esc_html_e( 'Mug', 'systemstrap' ); ?></h4>
                                     <!-- /wp:heading -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
@@ -2343,7 +2343,7 @@
                                     <!-- wp:group {"className":"is-style-system-panel-footer","style":{"border":{"width":"0px","style":"none"}},"layout":{"type":"constrained"}} -->
                                     <div class="wp-block-group is-style-system-panel-footer" style="border-style:none;border-width:0px"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                                         <div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"primary","className":"is-style-button-pill","fontSize":"small"} -->
-                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button">Add to cart</a></div>
+                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Add to cart', 'systemstrap' ); ?></a></div>
                                             <!-- /wp:button -->
                                         </div>
                                         <!-- /wp:buttons -->
@@ -2354,11 +2354,11 @@
 
                                 <!-- wp:group {"className":"is-style-system-panel systemstrap-commerce-product","layout":{"type":"constrained"}} -->
                                 <div class="wp-block-group is-style-system-panel systemstrap-commerce-product"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-tour-poster.webp" alt="SystemStrap tour poster" /></figure>
+                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-tour-poster.webp" alt="<?php esc_attr_e( 'SystemStrap tour poster', 'systemstrap' ); ?>" /></figure>
                                     <!-- /wp:image -->
 
                                     <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}},"fontSize":"medium"} -->
-                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size">Tour Poster</h4>
+                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size"><?php esc_html_e( 'Tour Poster', 'systemstrap' ); ?></h4>
                                     <!-- /wp:heading -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
@@ -2368,7 +2368,7 @@
                                     <!-- wp:group {"className":"is-style-system-panel-footer","style":{"border":{"width":"0px","style":"none"}},"layout":{"type":"constrained"}} -->
                                     <div class="wp-block-group is-style-system-panel-footer" style="border-style:none;border-width:0px"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                                         <div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"primary","className":"is-style-button-pill","fontSize":"small"} -->
-                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button">Add to cart</a></div>
+                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Add to cart', 'systemstrap' ); ?></a></div>
                                             <!-- /wp:button -->
                                         </div>
                                         <!-- /wp:buttons -->
@@ -2379,11 +2379,11 @@
 
                                 <!-- wp:group {"className":"is-style-system-panel systemstrap-commerce-product","layout":{"type":"constrained"}} -->
                                 <div class="wp-block-group is-style-system-panel systemstrap-commerce-product"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-water-bottle.webp" alt="SystemStrap water bottle" /></figure>
+                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-water-bottle.webp" alt="<?php esc_attr_e( 'SystemStrap water bottle', 'systemstrap' ); ?>" /></figure>
                                     <!-- /wp:image -->
 
                                     <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}},"fontSize":"medium"} -->
-                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size">Water Bottle</h4>
+                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size"><?php esc_html_e( 'Water Bottle', 'systemstrap' ); ?></h4>
                                     <!-- /wp:heading -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
@@ -2393,7 +2393,7 @@
                                     <!-- wp:group {"className":"is-style-system-panel-footer","style":{"border":{"width":"0px","style":"none"}},"layout":{"type":"constrained"}} -->
                                     <div class="wp-block-group is-style-system-panel-footer" style="border-style:none;border-width:0px"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                                         <div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"primary","className":"is-style-button-pill","fontSize":"small"} -->
-                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button">Add to cart</a></div>
+                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Add to cart', 'systemstrap' ); ?></a></div>
                                             <!-- /wp:button -->
                                         </div>
                                         <!-- /wp:buttons -->
@@ -2404,11 +2404,11 @@
 
                                 <!-- wp:group {"className":"is-style-system-panel systemstrap-commerce-product","layout":{"type":"constrained"}} -->
                                 <div class="wp-block-group is-style-system-panel systemstrap-commerce-product"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-sticker-pack.webp" alt="SystemStrap sticker pack" /></figure>
+                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-sticker-pack.webp" alt="<?php esc_attr_e( 'SystemStrap sticker pack', 'systemstrap' ); ?>" /></figure>
                                     <!-- /wp:image -->
 
                                     <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}},"fontSize":"medium"} -->
-                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size">Sticker Pack</h4>
+                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size"><?php esc_html_e( 'Sticker Pack', 'systemstrap' ); ?></h4>
                                     <!-- /wp:heading -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
@@ -2418,7 +2418,7 @@
                                     <!-- wp:group {"className":"is-style-system-panel-footer","style":{"border":{"width":"0px","style":"none"}},"layout":{"type":"constrained"}} -->
                                     <div class="wp-block-group is-style-system-panel-footer" style="border-style:none;border-width:0px"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                                         <div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"primary","className":"is-style-button-pill","fontSize":"small"} -->
-                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button">Add to cart</a></div>
+                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Add to cart', 'systemstrap' ); ?></a></div>
                                             <!-- /wp:button -->
                                         </div>
                                         <!-- /wp:buttons -->
@@ -2431,15 +2431,15 @@
                         </section>
                         <!-- /wp:tab-panel -->
 
-                        <!-- wp:tab-panel {"label":"Apparel"} -->
+                        <!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Apparel', 'systemstrap' ) ) ), 1, -1 ); ?>} -->
                         <section role="tabpanel" tabindex="0" class="wp-block-tab-panel"><!-- wp:group {"className":"is-style-equal-heights systemstrap-commerce-products systemstrap-commerce-products\u002d\u002dapparel","layout":{"type":"grid","columnCount":3}} -->
                             <div class="wp-block-group is-style-equal-heights systemstrap-commerce-products systemstrap-commerce-products--apparel"><!-- wp:group {"className":"is-style-system-panel systemstrap-commerce-product","backgroundColor":"base","layout":{"type":"constrained"}} -->
                                 <div class="wp-block-group is-style-system-panel systemstrap-commerce-product has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-terra-systemstrap-shirt.webp" alt="Terra wearing a SystemStrap shirt" /></figure>
+                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-terra-systemstrap-shirt.webp" alt="<?php esc_attr_e( 'Terra wearing a SystemStrap shirt', 'systemstrap' ); ?>" /></figure>
                                     <!-- /wp:image -->
 
                                     <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}},"fontSize":"medium"} -->
-                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size">T-Shirt</h4>
+                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size"><?php esc_html_e( 'T-Shirt', 'systemstrap' ); ?></h4>
                                     <!-- /wp:heading -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
@@ -2449,7 +2449,7 @@
                                     <!-- wp:group {"className":"is-style-system-panel-footer","style":{"border":{"width":"0px","style":"none"}},"layout":{"type":"constrained"}} -->
                                     <div class="wp-block-group is-style-system-panel-footer" style="border-style:none;border-width:0px"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                                         <div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"primary","className":"is-style-button-pill","fontSize":"small"} -->
-                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button">Add to cart</a></div>
+                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Add to cart', 'systemstrap' ); ?></a></div>
                                             <!-- /wp:button -->
                                         </div>
                                         <!-- /wp:buttons -->
@@ -2460,11 +2460,11 @@
 
                                 <!-- wp:group {"className":"is-style-system-panel systemstrap-commerce-product","backgroundColor":"base","layout":{"type":"constrained"}} -->
                                 <div class="wp-block-group is-style-system-panel systemstrap-commerce-product has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-folded-shirt-alt.webp" alt="Folded SystemStrap T-shirt" /></figure>
+                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-folded-shirt-alt.webp" alt="<?php esc_attr_e( 'Folded SystemStrap T-shirt', 'systemstrap' ); ?>" /></figure>
                                     <!-- /wp:image -->
 
                                     <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}},"fontSize":"medium"} -->
-                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size">T-Shirt</h4>
+                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size"><?php esc_html_e( 'T-Shirt', 'systemstrap' ); ?></h4>
                                     <!-- /wp:heading -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
@@ -2474,7 +2474,7 @@
                                     <!-- wp:group {"className":"is-style-system-panel-footer","style":{"border":{"width":"0px","style":"none"}},"layout":{"type":"constrained"}} -->
                                     <div class="wp-block-group is-style-system-panel-footer" style="border-style:none;border-width:0px"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                                         <div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"primary","className":"is-style-button-pill","fontSize":"small"} -->
-                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button">Add to cart</a></div>
+                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Add to cart', 'systemstrap' ); ?></a></div>
                                             <!-- /wp:button -->
                                         </div>
                                         <!-- /wp:buttons -->
@@ -2485,11 +2485,11 @@
 
                                 <!-- wp:group {"className":"is-style-system-panel systemstrap-commerce-product","backgroundColor":"base","layout":{"type":"constrained"}} -->
                                 <div class="wp-block-group is-style-system-panel systemstrap-commerce-product has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-cap.webp" alt="SystemStrap cap" /></figure>
+                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-cap.webp" alt="<?php esc_attr_e( 'SystemStrap cap', 'systemstrap' ); ?>" /></figure>
                                     <!-- /wp:image -->
 
                                     <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}},"fontSize":"medium"} -->
-                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size">Cap</h4>
+                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size"><?php esc_html_e( 'Cap', 'systemstrap' ); ?></h4>
                                     <!-- /wp:heading -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
@@ -2499,7 +2499,7 @@
                                     <!-- wp:group {"className":"is-style-system-panel-footer","style":{"border":{"width":"0px","style":"none"}},"layout":{"type":"constrained"}} -->
                                     <div class="wp-block-group is-style-system-panel-footer" style="border-style:none;border-width:0px"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                                         <div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"primary","className":"is-style-button-pill","fontSize":"small"} -->
-                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button">Add to cart</a></div>
+                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Add to cart', 'systemstrap' ); ?></a></div>
                                             <!-- /wp:button -->
                                         </div>
                                         <!-- /wp:buttons -->
@@ -2512,15 +2512,15 @@
                         </section>
                         <!-- /wp:tab-panel -->
 
-                        <!-- wp:tab-panel {"label":"Drinkware"} -->
+                        <!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Drinkware', 'systemstrap' ) ) ), 1, -1 ); ?>} -->
                         <section role="tabpanel" tabindex="0" class="wp-block-tab-panel"><!-- wp:group {"className":"is-style-equal-heights systemstrap-commerce-products systemstrap-commerce-products\u002d\u002dtwo","layout":{"type":"grid","columnCount":2}} -->
                             <div class="wp-block-group is-style-equal-heights systemstrap-commerce-products systemstrap-commerce-products--two"><!-- wp:group {"className":"is-style-system-panel systemstrap-commerce-product","backgroundColor":"base","layout":{"type":"constrained"}} -->
                                 <div class="wp-block-group is-style-system-panel systemstrap-commerce-product has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-mug.webp" alt="SystemStrap mug" /></figure>
+                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-mug.webp" alt="<?php esc_attr_e( 'SystemStrap mug', 'systemstrap' ); ?>" /></figure>
                                     <!-- /wp:image -->
 
                                     <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}},"fontSize":"medium"} -->
-                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size">Mug</h4>
+                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size"><?php esc_html_e( 'Mug', 'systemstrap' ); ?></h4>
                                     <!-- /wp:heading -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
@@ -2530,7 +2530,7 @@
                                     <!-- wp:group {"className":"is-style-system-panel-footer","style":{"border":{"width":"0px","style":"none"}},"layout":{"type":"constrained"}} -->
                                     <div class="wp-block-group is-style-system-panel-footer" style="border-style:none;border-width:0px"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                                         <div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"primary","className":"is-style-button-pill","fontSize":"small"} -->
-                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button">Add to cart</a></div>
+                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Add to cart', 'systemstrap' ); ?></a></div>
                                             <!-- /wp:button -->
                                         </div>
                                         <!-- /wp:buttons -->
@@ -2541,11 +2541,11 @@
 
                                 <!-- wp:group {"className":"is-style-system-panel systemstrap-commerce-product","backgroundColor":"base","layout":{"type":"constrained"}} -->
                                 <div class="wp-block-group is-style-system-panel systemstrap-commerce-product has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-water-bottle.webp" alt="SystemStrap water bottle" /></figure>
+                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-water-bottle.webp" alt="<?php esc_attr_e( 'SystemStrap water bottle', 'systemstrap' ); ?>" /></figure>
                                     <!-- /wp:image -->
 
                                     <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}},"fontSize":"medium"} -->
-                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size">Water Bottle</h4>
+                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size"><?php esc_html_e( 'Water Bottle', 'systemstrap' ); ?></h4>
                                     <!-- /wp:heading -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
@@ -2555,7 +2555,7 @@
                                     <!-- wp:group {"className":"is-style-system-panel-footer","style":{"border":{"width":"0px","style":"none"}},"layout":{"type":"constrained"}} -->
                                     <div class="wp-block-group is-style-system-panel-footer" style="border-style:none;border-width:0px"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                                         <div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"primary","className":"is-style-button-pill","fontSize":"small"} -->
-                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button">Add to cart</a></div>
+                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Add to cart', 'systemstrap' ); ?></a></div>
                                             <!-- /wp:button -->
                                         </div>
                                         <!-- /wp:buttons -->
@@ -2568,15 +2568,15 @@
                         </section>
                         <!-- /wp:tab-panel -->
 
-                        <!-- wp:tab-panel {"label":"Print"} -->
+                        <!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Print', 'systemstrap' ) ) ), 1, -1 ); ?>} -->
                         <section role="tabpanel" tabindex="0" class="wp-block-tab-panel"><!-- wp:group {"className":"is-style-equal-heights systemstrap-commerce-products systemstrap-commerce-products\u002d\u002dtwo","layout":{"type":"grid","columnCount":2}} -->
                             <div class="wp-block-group is-style-equal-heights systemstrap-commerce-products systemstrap-commerce-products--two"><!-- wp:group {"className":"is-style-system-panel systemstrap-commerce-product","backgroundColor":"base","layout":{"type":"constrained"}} -->
                                 <div class="wp-block-group is-style-system-panel systemstrap-commerce-product has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-tour-poster.webp" alt="SystemStrap tour poster" /></figure>
+                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-tour-poster.webp" alt="<?php esc_attr_e( 'SystemStrap tour poster', 'systemstrap' ); ?>" /></figure>
                                     <!-- /wp:image -->
 
                                     <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}},"fontSize":"medium"} -->
-                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size">Tour Poster</h4>
+                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size"><?php esc_html_e( 'Tour Poster', 'systemstrap' ); ?></h4>
                                     <!-- /wp:heading -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
@@ -2586,7 +2586,7 @@
                                     <!-- wp:group {"className":"is-style-system-panel-footer","style":{"border":{"width":"0px","style":"none"}},"layout":{"type":"constrained"}} -->
                                     <div class="wp-block-group is-style-system-panel-footer" style="border-style:none;border-width:0px"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                                         <div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"primary","className":"is-style-button-pill","fontSize":"small"} -->
-                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button">Add to cart</a></div>
+                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Add to cart', 'systemstrap' ); ?></a></div>
                                             <!-- /wp:button -->
                                         </div>
                                         <!-- /wp:buttons -->
@@ -2597,11 +2597,11 @@
 
                                 <!-- wp:group {"className":"is-style-system-panel systemstrap-commerce-product","backgroundColor":"base","layout":{"type":"constrained"}} -->
                                 <div class="wp-block-group is-style-system-panel systemstrap-commerce-product has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-sticker-pack.webp" alt="SystemStrap sticker pack" /></figure>
+                                    <figure class="wp-block-image size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/product-systemstrap-sticker-pack.webp" alt="<?php esc_attr_e( 'SystemStrap sticker pack', 'systemstrap' ); ?>" /></figure>
                                     <!-- /wp:image -->
 
                                     <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}},"fontSize":"medium"} -->
-                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size">Sticker Pack</h4>
+                                    <h4 class="wp-block-heading has-text-align-center has-medium-font-size"><?php esc_html_e( 'Sticker Pack', 'systemstrap' ); ?></h4>
                                     <!-- /wp:heading -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
@@ -2611,7 +2611,7 @@
                                     <!-- wp:group {"className":"is-style-system-panel-footer","style":{"border":{"width":"0px","style":"none"}},"layout":{"type":"constrained"}} -->
                                     <div class="wp-block-group is-style-system-panel-footer" style="border-style:none;border-width:0px"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                                         <div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"primary","className":"is-style-button-pill","fontSize":"small"} -->
-                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button">Add to cart</a></div>
+                                            <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-primary-background-color has-background has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Add to cart', 'systemstrap' ); ?></a></div>
                                             <!-- /wp:button -->
                                         </div>
                                         <!-- /wp:buttons -->
@@ -2687,24 +2687,24 @@
         <!-- wp:columns {"verticalAlignment":"top","className":"systemstrap-community-layout is-style-default"} -->
         <div class="wp-block-columns are-vertically-aligned-top systemstrap-community-layout is-style-default"><!-- wp:column {"verticalAlignment":"top","width":"27%","className":"systemstrap-community-copy"} -->
             <div class="wp-block-column is-vertically-aligned-top systemstrap-community-copy" style="flex-basis:27%"><!-- wp:paragraph {"fontSize":"small"} -->
-                <p class="has-small-font-size"><strong>COMMUNITY PREVIEW</strong></p>
+                <p class="has-small-font-size"><?php echo wp_kses_post( __( '<strong>COMMUNITY PREVIEW</strong>', 'systemstrap' ) ); ?></p>
                 <!-- /wp:paragraph -->
 
                 <!-- wp:heading {"fontSize":"xxx-large"} -->
-                <h2 class="wp-block-heading has-xxx-large-font-size">A community,<br>ready to grow.</h2>
+                <h2 class="wp-block-heading has-xxx-large-font-size"><?php echo wp_kses_post( __( 'A community,<br>ready to grow.', 'systemstrap' ) ); ?></h2>
                 <!-- /wp:heading -->
 
                 <!-- wp:paragraph {"fontSize":"medium"} -->
-                <p class="has-medium-font-size">Members, activity, and familiar social surfaces assembled from native WordPress blocks and the SystemStrap design system.</p>
+                <p class="has-medium-font-size"><?php esc_html_e( 'Members, activity, and familiar social surfaces assembled from native WordPress blocks and the SystemStrap design system.', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
 
                 <!-- wp:paragraph {"fontSize":"small"} -->
-                <p class="has-small-font-size">This is a native-block preview. When BuddyPress is active, SystemStrap adapts live community interfaces to the same visual language.</p>
+                <p class="has-small-font-size"><?php esc_html_e( 'This is a native-block preview. When BuddyPress is active, SystemStrap adapts live community interfaces to the same visual language.', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
 
                 <!-- wp:buttons -->
                 <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-button-pill"} -->
-                    <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link wp-element-button" href="#market">Join Now →</a></div>
+                    <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link wp-element-button" href="#market"><?php esc_html_e( 'Join Now →', 'systemstrap' ); ?></a></div>
                     <!-- /wp:button -->
                 </div>
                 <!-- /wp:buttons -->
@@ -2718,21 +2718,21 @@
                         <div class="wp-block-columns are-vertically-aligned-stretch is-not-stacked-on-mobile is-style-equal-heights"><!-- wp:column {"width":"50%"} -->
                             <div class="wp-block-column" style="flex-basis:50%"><!-- wp:group {"className":"is-style-system-panel","backgroundColor":"base","layout":{"type":"constrained"}} -->
                                 <div class="wp-block-group is-style-system-panel has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","align":"center"} -->
-                                    <figure class="wp-block-image aligncenter size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-twix-rottweiler.webp" alt="Twix the Rottweiler" /></figure>
+                                    <figure class="wp-block-image aligncenter size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-twix-rottweiler.webp" alt="<?php esc_attr_e( 'Twix the Rottweiler', 'systemstrap' ); ?>" /></figure>
                                     <!-- /wp:image -->
 
                                     <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}}} -->
-                                    <h4 class="wp-block-heading has-text-align-center">Twix</h4>
+                                    <h4 class="wp-block-heading has-text-align-center"><?php esc_html_e( 'Twix', 'systemstrap' ); ?></h4>
                                     <!-- /wp:heading -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"textColor":"secondary-color","fontSize":"small"} -->
-                                    <p class="has-text-align-center has-secondary-color-color has-text-color has-small-font-size">Active 3 minutes ago</p>
+                                    <p class="has-text-align-center has-secondary-color-color has-text-color has-small-font-size"><?php esc_html_e( 'Active 3 minutes ago', 'systemstrap' ); ?></p>
                                     <!-- /wp:paragraph -->
 
                                     <!-- wp:group {"className":"is-style-system-panel-footer","style":{"border":{"width":"0px","style":"none"}},"layout":{"type":"constrained"}} -->
                                     <div class="wp-block-group is-style-system-panel-footer" style="border-style:none;border-width:0px"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                                         <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-button-pill-outline","fontSize":"small"} -->
-                                            <div class="wp-block-button is-style-button-pill-outline"><a class="wp-block-button__link has-small-font-size has-custom-font-size wp-element-button">Add Friend</a></div>
+                                            <div class="wp-block-button is-style-button-pill-outline"><a class="wp-block-button__link has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Add Friend', 'systemstrap' ); ?></a></div>
                                             <!-- /wp:button -->
                                         </div>
                                         <!-- /wp:buttons -->
@@ -2746,21 +2746,21 @@
                             <!-- wp:column {"width":"50%"} -->
                             <div class="wp-block-column" style="flex-basis:50%"><!-- wp:group {"className":"is-style-system-panel","backgroundColor":"base","layout":{"type":"constrained"}} -->
                                 <div class="wp-block-group is-style-system-panel has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","align":"center"} -->
-                                    <figure class="wp-block-image aligncenter size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-meyer-french-bulldog.webp" alt="Meyer the French Bulldog" /></figure>
+                                    <figure class="wp-block-image aligncenter size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-meyer-french-bulldog.webp" alt="<?php esc_attr_e( 'Meyer the French Bulldog', 'systemstrap' ); ?>" /></figure>
                                     <!-- /wp:image -->
 
                                     <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}}} -->
-                                    <h4 class="wp-block-heading has-text-align-center">Meyer</h4>
+                                    <h4 class="wp-block-heading has-text-align-center"><?php esc_html_e( 'Meyer', 'systemstrap' ); ?></h4>
                                     <!-- /wp:heading -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"textColor":"secondary-color","fontSize":"small"} -->
-                                    <p class="has-text-align-center has-secondary-color-color has-text-color has-small-font-size">Active 12 minutes ago</p>
+                                    <p class="has-text-align-center has-secondary-color-color has-text-color has-small-font-size"><?php esc_html_e( 'Active 12 minutes ago', 'systemstrap' ); ?></p>
                                     <!-- /wp:paragraph -->
 
                                     <!-- wp:group {"className":"is-style-system-panel-footer","style":{"border":{"width":"0px","style":"none"}},"layout":{"type":"constrained"}} -->
                                     <div class="wp-block-group is-style-system-panel-footer" style="border-style:none;border-width:0px"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                                         <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-button-pill-outline","fontSize":"small"} -->
-                                            <div class="wp-block-button is-style-button-pill-outline"><a class="wp-block-button__link has-small-font-size has-custom-font-size wp-element-button">Message</a></div>
+                                            <div class="wp-block-button is-style-button-pill-outline"><a class="wp-block-button__link has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Message', 'systemstrap' ); ?></a></div>
                                             <!-- /wp:button -->
                                         </div>
                                         <!-- /wp:buttons -->
@@ -2777,21 +2777,21 @@
                         <div class="wp-block-columns are-vertically-aligned-stretch is-not-stacked-on-mobile is-style-equal-heights"><!-- wp:column {"width":"50%"} -->
                             <div class="wp-block-column" style="flex-basis:50%"><!-- wp:group {"className":"is-style-system-panel","backgroundColor":"base","layout":{"type":"constrained"}} -->
                                 <div class="wp-block-group is-style-system-panel has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","align":"center"} -->
-                                    <figure class="wp-block-image aligncenter size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-henry-tabby-cat.webp" alt="Henry the orange tabby cat" /></figure>
+                                    <figure class="wp-block-image aligncenter size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-henry-tabby-cat.webp" alt="<?php esc_attr_e( 'Henry the orange tabby cat', 'systemstrap' ); ?>" /></figure>
                                     <!-- /wp:image -->
 
                                     <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}}} -->
-                                    <h4 class="wp-block-heading has-text-align-center">Henry</h4>
+                                    <h4 class="wp-block-heading has-text-align-center"><?php esc_html_e( 'Henry', 'systemstrap' ); ?></h4>
                                     <!-- /wp:heading -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"textColor":"secondary-color","fontSize":"small"} -->
-                                    <p class="has-text-align-center has-secondary-color-color has-text-color has-small-font-size">Active 1 hour ago</p>
+                                    <p class="has-text-align-center has-secondary-color-color has-text-color has-small-font-size"><?php esc_html_e( 'Active 1 hour ago', 'systemstrap' ); ?></p>
                                     <!-- /wp:paragraph -->
 
                                     <!-- wp:group {"className":"is-style-system-panel-footer","style":{"border":{"width":"0px","style":"none"}},"layout":{"type":"constrained"}} -->
                                     <div class="wp-block-group is-style-system-panel-footer" style="border-style:none;border-width:0px"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                                         <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-button-pill-outline","fontSize":"small"} -->
-                                            <div class="wp-block-button is-style-button-pill-outline"><a class="wp-block-button__link has-small-font-size has-custom-font-size wp-element-button">Add Friend</a></div>
+                                            <div class="wp-block-button is-style-button-pill-outline"><a class="wp-block-button__link has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Add Friend', 'systemstrap' ); ?></a></div>
                                             <!-- /wp:button -->
                                         </div>
                                         <!-- /wp:buttons -->
@@ -2805,21 +2805,21 @@
                             <!-- wp:column {"width":"50%"} -->
                             <div class="wp-block-column" style="flex-basis:50%"><!-- wp:group {"className":"is-style-system-panel","backgroundColor":"base","layout":{"type":"constrained"}} -->
                                 <div class="wp-block-group is-style-system-panel has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","align":"center"} -->
-                                    <figure class="wp-block-image aligncenter size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-albert-pot-belly-pig.webp" alt="Albert the pot-belly pig" /></figure>
+                                    <figure class="wp-block-image aligncenter size-full"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-albert-pot-belly-pig.webp" alt="<?php esc_attr_e( 'Albert the pot-belly pig', 'systemstrap' ); ?>" /></figure>
                                     <!-- /wp:image -->
 
                                     <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center"}}} -->
-                                    <h4 class="wp-block-heading has-text-align-center">Albert</h4>
+                                    <h4 class="wp-block-heading has-text-align-center"><?php esc_html_e( 'Albert', 'systemstrap' ); ?></h4>
                                     <!-- /wp:heading -->
 
                                     <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"textColor":"secondary-color","fontSize":"small"} -->
-                                    <p class="has-text-align-center has-secondary-color-color has-text-color has-small-font-size">Active 2 hours ago</p>
+                                    <p class="has-text-align-center has-secondary-color-color has-text-color has-small-font-size"><?php esc_html_e( 'Active 2 hours ago', 'systemstrap' ); ?></p>
                                     <!-- /wp:paragraph -->
 
                                     <!-- wp:group {"className":"is-style-system-panel-footer","style":{"border":{"width":"0px","style":"none"}},"layout":{"type":"constrained"}} -->
                                     <div class="wp-block-group is-style-system-panel-footer" style="border-style:none;border-width:0px"><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
                                         <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-button-pill-outline","fontSize":"small"} -->
-                                            <div class="wp-block-button is-style-button-pill-outline"><a class="wp-block-button__link has-small-font-size has-custom-font-size wp-element-button">Add Friend</a></div>
+                                            <div class="wp-block-button is-style-button-pill-outline"><a class="wp-block-button__link has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Add Friend', 'systemstrap' ); ?></a></div>
                                             <!-- /wp:button -->
                                         </div>
                                         <!-- /wp:buttons -->
@@ -2838,7 +2838,7 @@
                     <div class="wp-block-column is-vertically-aligned-top systemstrap-community-widgets" style="flex-basis:38%"><!-- wp:group {"className":"is-style-system-panel systemstrap-community-updates","backgroundColor":"base","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-panel systemstrap-community-updates has-base-background-color has-background"><!-- wp:group {"className":"is-style-system-panel-header","layout":{"type":"constrained"}} -->
                             <div class="wp-block-group is-style-system-panel-header"><!-- wp:heading {"level":3,"fontSize":"large"} -->
-                                <h3 class="wp-block-heading has-large-font-size">Latest Updates</h3>
+                                <h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Latest Updates', 'systemstrap' ); ?></h3>
                                 <!-- /wp:heading -->
                             </div>
                             <!-- /wp:group -->
@@ -2846,17 +2846,17 @@
                             <!-- wp:group {"layout":{"type":"constrained"}} -->
                             <div class="wp-block-group"><!-- wp:media-text {"mediaId":0,"mediaLink":"","mediaType":"image","mediaWidth":22,"verticalAlignment":"center"} -->
                                 <div class="wp-block-media-text is-stacked-on-mobile is-vertically-aligned-center" style="grid-template-columns:22% auto">
-                                    <figure class="wp-block-media-text__media"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-twix-rottweiler.webp" alt="Twix the Rottweiler" /></figure>
+                                    <figure class="wp-block-media-text__media"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-twix-rottweiler.webp" alt="<?php esc_attr_e( 'Twix the Rottweiler', 'systemstrap' ); ?>" /></figure>
                                     <div class="wp-block-media-text__content"><!-- wp:heading {"level":5} -->
-                                        <h5 class="wp-block-heading">Twix</h5>
+                                        <h5 class="wp-block-heading"><?php esc_html_e( 'Twix', 'systemstrap' ); ?></h5>
                                         <!-- /wp:heading -->
 
                                         <!-- wp:paragraph {"textColor":"secondary-color","fontSize":"small"} -->
-                                        <p class="has-secondary-color-color has-text-color has-small-font-size">19 minutes ago</p>
+                                        <p class="has-secondary-color-color has-text-color has-small-font-size"><?php esc_html_e( '19 minutes ago', 'systemstrap' ); ?></p>
                                         <!-- /wp:paragraph -->
 
                                         <!-- wp:paragraph {"fontSize":"small"} -->
-                                        <p class="has-small-font-size">Just published a new project on the site!</p>
+                                        <p class="has-small-font-size"><?php esc_html_e( 'Just published a new project on the site!', 'systemstrap' ); ?></p>
                                         <!-- /wp:paragraph -->
                                     </div>
                                 </div>
@@ -2868,17 +2868,17 @@
 
                                 <!-- wp:media-text {"mediaId":0,"mediaLink":"","mediaType":"image","mediaWidth":22,"verticalAlignment":"center"} -->
                                 <div class="wp-block-media-text is-stacked-on-mobile is-vertically-aligned-center" style="grid-template-columns:22% auto">
-                                    <figure class="wp-block-media-text__media"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-albert-pot-belly-pig.webp" alt="Albert the pot-belly pig" /></figure>
+                                    <figure class="wp-block-media-text__media"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-albert-pot-belly-pig.webp" alt="<?php esc_attr_e( 'Albert the pot-belly pig', 'systemstrap' ); ?>" /></figure>
                                     <div class="wp-block-media-text__content"><!-- wp:heading {"level":5} -->
-                                        <h5 class="wp-block-heading">Albert</h5>
+                                        <h5 class="wp-block-heading"><?php esc_html_e( 'Albert', 'systemstrap' ); ?></h5>
                                         <!-- /wp:heading -->
 
                                         <!-- wp:paragraph {"textColor":"secondary-color","fontSize":"small"} -->
-                                        <p class="has-secondary-color-color has-text-color has-small-font-size">2 hours ago</p>
+                                        <p class="has-secondary-color-color has-text-color has-small-font-size"><?php esc_html_e( '2 hours ago', 'systemstrap' ); ?></p>
                                         <!-- /wp:paragraph -->
 
                                         <!-- wp:paragraph {"fontSize":"small"} -->
-                                        <p class="has-small-font-size">Updated my profile and added a few new links.</p>
+                                        <p class="has-small-font-size"><?php esc_html_e( 'Updated my profile and added a few new links.', 'systemstrap' ); ?></p>
                                         <!-- /wp:paragraph -->
                                     </div>
                                 </div>
@@ -2891,7 +2891,7 @@
                         <!-- wp:group {"className":"is-style-system-panel","backgroundColor":"base","layout":{"type":"default"}} -->
                         <div class="wp-block-group is-style-system-panel has-base-background-color has-background"><!-- wp:group {"className":"is-style-system-panel-header","layout":{"type":"constrained"}} -->
                             <div class="wp-block-group is-style-system-panel-header"><!-- wp:heading {"level":3,"fontSize":"large"} -->
-                                <h3 class="wp-block-heading has-large-font-size">Recently Active</h3>
+                                <h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Recently Active', 'systemstrap' ); ?></h3>
                                 <!-- /wp:heading -->
                             </div>
                             <!-- /wp:group -->
@@ -2899,28 +2899,28 @@
                             <!-- wp:columns {"isStackedOnMobile":false,"className":"is-style-equal-heights"} -->
                             <div class="wp-block-columns is-not-stacked-on-mobile is-style-equal-heights"><!-- wp:column -->
                                 <div class="wp-block-column"><!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"thumbnail","linkDestination":"none","className":"is-style-rounded"} -->
-                                    <figure class="wp-block-image size-thumbnail is-style-rounded"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-twix-rottweiler.webp" alt="Twix" style="aspect-ratio:1;object-fit:cover" /></figure>
+                                    <figure class="wp-block-image size-thumbnail is-style-rounded"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-twix-rottweiler.webp" alt="<?php esc_attr_e( 'Twix', 'systemstrap' ); ?>" style="aspect-ratio:1;object-fit:cover" /></figure>
                                     <!-- /wp:image -->
                                 </div>
                                 <!-- /wp:column -->
 
                                 <!-- wp:column -->
                                 <div class="wp-block-column"><!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"thumbnail","linkDestination":"none","className":"is-style-rounded"} -->
-                                    <figure class="wp-block-image size-thumbnail is-style-rounded"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-meyer-french-bulldog.webp" alt="Meyer" style="aspect-ratio:1;object-fit:cover" /></figure>
+                                    <figure class="wp-block-image size-thumbnail is-style-rounded"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-meyer-french-bulldog.webp" alt="<?php esc_attr_e( 'Meyer', 'systemstrap' ); ?>" style="aspect-ratio:1;object-fit:cover" /></figure>
                                     <!-- /wp:image -->
                                 </div>
                                 <!-- /wp:column -->
 
                                 <!-- wp:column -->
                                 <div class="wp-block-column"><!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"thumbnail","linkDestination":"none","className":"is-style-rounded"} -->
-                                    <figure class="wp-block-image size-thumbnail is-style-rounded"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-henry-tabby-cat.webp" alt="Henry" style="aspect-ratio:1;object-fit:cover" /></figure>
+                                    <figure class="wp-block-image size-thumbnail is-style-rounded"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-henry-tabby-cat.webp" alt="<?php esc_attr_e( 'Henry', 'systemstrap' ); ?>" style="aspect-ratio:1;object-fit:cover" /></figure>
                                     <!-- /wp:image -->
                                 </div>
                                 <!-- /wp:column -->
 
                                 <!-- wp:column -->
                                 <div class="wp-block-column"><!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"thumbnail","linkDestination":"none","className":"is-style-rounded"} -->
-                                    <figure class="wp-block-image size-thumbnail is-style-rounded"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-albert-pot-belly-pig.webp" alt="Albert" style="aspect-ratio:1;object-fit:cover" /></figure>
+                                    <figure class="wp-block-image size-thumbnail is-style-rounded"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/member-albert-pot-belly-pig.webp" alt="<?php esc_attr_e( 'Albert', 'systemstrap' ); ?>" style="aspect-ratio:1;object-fit:cover" /></figure>
                                     <!-- /wp:image -->
                                 </div>
                                 <!-- /wp:column -->
@@ -2942,15 +2942,15 @@
     <!-- wp:group {"align":"full","anchor":"systemstrap-by-the-numbers","backgroundColor":"base","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|30","right":"var:preset|spacing|30"},"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained"}} -->
     <div class="wp-block-group alignfull has-base-background-color has-background" id="systemstrap-by-the-numbers" style="padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--30)">
         <!-- wp:paragraph {"fontSize":"small"} -->
-        <p class="has-secondary-color-color has-text-color has-small-font-size"><strong>SYSTEMSTRAP / BY THE NUMBERS</strong></p>
+        <p class="has-secondary-color-color has-text-color has-small-font-size"><?php echo wp_kses_post( __( '<strong>SYSTEMSTRAP / BY THE NUMBERS</strong>', 'systemstrap' ) ); ?></p>
         <!-- /wp:paragraph -->
 
         <!-- wp:heading {"level":2,"fontSize":"xx-large"} -->
-        <h2 class="wp-block-heading has-xx-large-font-size">Default Blocks. Endless Possibilities.</h2>
+        <h2 class="wp-block-heading has-xx-large-font-size"><?php esc_html_e( 'Default Blocks. Endless Possibilities.', 'systemstrap' ); ?></h2>
         <!-- /wp:heading -->
 
         <!-- wp:paragraph {"textColor":"secondary-color"} -->
-        <p class="has-secondary-color-color has-text-color">A complete system. Down to the details.</p>
+        <p class="has-secondary-color-color has-text-color"><?php esc_html_e( 'A complete system. Down to the details.', 'systemstrap' ); ?></p>
         <!-- /wp:paragraph -->
 
         <!-- wp:separator {"className":"is-style-wide","backgroundColor":"border-color"} -->
@@ -2962,16 +2962,16 @@
             <!-- wp:column -->
             <div class="wp-block-column">
                 <!-- wp:paragraph {"fontSize":"small"} -->
-                <p class="has-secondary-color-color has-text-color has-small-font-size">01 / DESIGN FREEDOM</p>
+                <p class="has-secondary-color-color has-text-color has-small-font-size"><?php esc_html_e( '01 / DESIGN FREEDOM', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
                 <!-- wp:heading {"level":3,"fontSize":"xx-large"} -->
                 <h3 class="wp-block-heading has-xx-large-font-size">468</h3>
                 <!-- /wp:heading -->
                 <!-- wp:paragraph {"fontSize":"small"} -->
-                <p class="has-small-font-size">Possible design combinations</p>
+                <p class="has-small-font-size"><?php esc_html_e( 'Possible design combinations', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
                 <!-- wp:paragraph {"fontSize":"small"} -->
-                <p class="has-secondary-color-color has-text-color has-small-font-size">26 color × 6 typography × 3 layout styles</p>
+                <p class="has-secondary-color-color has-text-color has-small-font-size"><?php esc_html_e( '26 color × 6 typography × 3 layout styles', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
             </div>
             <!-- /wp:column -->
@@ -2979,16 +2979,16 @@
             <!-- wp:column -->
             <div class="wp-block-column">
                 <!-- wp:paragraph {"fontSize":"small"} -->
-                <p class="has-secondary-color-color has-text-color has-small-font-size">02 / BLOCK SYSTEM</p>
+                <p class="has-secondary-color-color has-text-color has-small-font-size"><?php esc_html_e( '02 / BLOCK SYSTEM', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
                 <!-- wp:heading {"level":3,"fontSize":"xx-large"} -->
                 <h3 class="wp-block-heading has-xx-large-font-size">24</h3>
                 <!-- /wp:heading -->
                 <!-- wp:paragraph {"fontSize":"small"} -->
-                <p class="has-small-font-size">Unique block styles</p>
+                <p class="has-small-font-size"><?php esc_html_e( 'Unique block styles', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
                 <!-- wp:paragraph {"fontSize":"small"} -->
-                <p class="has-secondary-color-color has-text-color has-small-font-size">Native blocks. Reusable treatments.</p>
+                <p class="has-secondary-color-color has-text-color has-small-font-size"><?php esc_html_e( 'Native blocks. Reusable treatments.', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
             </div>
             <!-- /wp:column -->
@@ -2996,16 +2996,16 @@
             <!-- wp:column -->
             <div class="wp-block-column">
                 <!-- wp:paragraph {"fontSize":"small"} -->
-                <p class="has-secondary-color-color has-text-color has-small-font-size">03 / DEVELOPER EXTENSIBILITY</p>
+                <p class="has-secondary-color-color has-text-color has-small-font-size"><?php esc_html_e( '03 / DEVELOPER EXTENSIBILITY', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
                 <!-- wp:heading {"level":3,"fontSize":"xx-large"} -->
                 <h3 class="wp-block-heading has-xx-large-font-size">69</h3>
                 <!-- /wp:heading -->
                 <!-- wp:paragraph {"fontSize":"small"} -->
-                <p class="has-small-font-size">Named action hooks</p>
+                <p class="has-small-font-size"><?php esc_html_e( 'Named action hooks', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
                 <!-- wp:paragraph {"fontSize":"small"} -->
-                <p class="has-secondary-color-color has-text-color has-small-font-size">PHP extension points embedded in block content.</p>
+                <p class="has-secondary-color-color has-text-color has-small-font-size"><?php esc_html_e( 'PHP extension points embedded in block content.', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
             </div>
             <!-- /wp:column -->
@@ -3015,7 +3015,7 @@
         <!-- wp:group {"style":{"border":{"top":{"color":"var:preset|color|border-color","width":"1px"}},"spacing":{"padding":{"top":"var:preset|spacing|30"},"blockGap":"var:preset|spacing|20"}},"layout":{"type":"constrained"}} -->
         <div class="wp-block-group" style="border-top-color:var(--wp--preset--color--border-color);border-top-width:1px;padding-top:var(--wp--preset--spacing--30)">
             <!-- wp:paragraph {"fontSize":"small"} -->
-            <p class="has-small-font-size"><strong>EVERY COLOR STYLE SHIPS WITH A COMPLETE PALETTE</strong></p>
+            <p class="has-small-font-size"><?php echo wp_kses_post( __( '<strong>EVERY COLOR STYLE SHIPS WITH A COMPLETE PALETTE</strong>', 'systemstrap' ) ); ?></p>
             <!-- /wp:paragraph -->
 
             <!-- wp:columns {"isStackedOnMobile":false,"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|20","left":"var:preset|spacing|30"}}}} -->
@@ -3026,7 +3026,7 @@
                     <h3 class="wp-block-heading has-x-large-font-size">20</h3>
                     <!-- /wp:heading -->
                     <!-- wp:paragraph {"fontSize":"small"} -->
-                    <p class="has-secondary-color-color has-text-color has-small-font-size">Color presets</p>
+                    <p class="has-secondary-color-color has-text-color has-small-font-size"><?php esc_html_e( 'Color presets', 'systemstrap' ); ?></p>
                     <!-- /wp:paragraph -->
                 </div>
                 <!-- /wp:column -->
@@ -3036,7 +3036,7 @@
                     <h3 class="wp-block-heading has-x-large-font-size">42</h3>
                     <!-- /wp:heading -->
                     <!-- wp:paragraph {"fontSize":"small"} -->
-                    <p class="has-secondary-color-color has-text-color has-small-font-size">Gradients</p>
+                    <p class="has-secondary-color-color has-text-color has-small-font-size"><?php esc_html_e( 'Gradients', 'systemstrap' ); ?></p>
                     <!-- /wp:paragraph -->
                 </div>
                 <!-- /wp:column -->
@@ -3046,7 +3046,7 @@
                     <h3 class="wp-block-heading has-x-large-font-size">18</h3>
                     <!-- /wp:heading -->
                     <!-- wp:paragraph {"fontSize":"small"} -->
-                    <p class="has-secondary-color-color has-text-color has-small-font-size">Duotones</p>
+                    <p class="has-secondary-color-color has-text-color has-small-font-size"><?php esc_html_e( 'Duotones', 'systemstrap' ); ?></p>
                     <!-- /wp:paragraph -->
                 </div>
                 <!-- /wp:column -->
@@ -3054,7 +3054,7 @@
             <!-- /wp:columns -->
 
             <!-- wp:paragraph {"fontSize":"small"} -->
-            <p class="has-secondary-color-color has-text-color has-small-font-size">GRADIENT MAP / 04 core · 16 accent · 10 pattern · 12 texture <strong>— in each of 26 color styles.</strong></p>
+            <p class="has-secondary-color-color has-text-color has-small-font-size"><?php echo wp_kses_post( __( 'GRADIENT MAP / 04 core · 16 accent · 10 pattern · 12 texture <strong>— in each of 26 color styles.</strong>', 'systemstrap' ) ); ?></p>
             <!-- /wp:paragraph -->
         </div>
         <!-- /wp:group -->
@@ -3064,24 +3064,24 @@
     <!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}},"background":{"backgroundImage":{"url":"<?php echo esc_url(get_template_directory_uri()); ?>/assets/media/front-page/prefooter-wave-right-transparent.png","source":"file","title":"prefooter-wave-right-transparent"},"backgroundSize":"cover"}},"backgroundColor":"dark","layout":{"type":"constrained"},"anchor":"real-sites"} -->
     <div class="wp-block-group alignfull has-dark-background-color has-background" id="real-sites" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:group {"layout":{"type":"default"}} -->
         <div class="wp-block-group"><!-- wp:paragraph {"textColor":"light","fontSize":"small"} -->
-            <p class="has-light-color has-text-color has-small-font-size"><strong>BUILD FOR REAL SITES</strong></p>
+            <p class="has-light-color has-text-color has-small-font-size"><?php echo wp_kses_post( __( '<strong>BUILD FOR REAL SITES</strong>', 'systemstrap' ) ); ?></p>
             <!-- /wp:paragraph -->
 
             <!-- wp:heading {"textColor":"light","fontSize":"xxx-large"} -->
-            <h2 class="wp-block-heading has-light-color has-text-color has-xxx-large-font-size">Same blocks. Different expectations.</h2>
+            <h2 class="wp-block-heading has-light-color has-text-color has-xxx-large-font-size"><?php esc_html_e( 'Same blocks. Different expectations.', 'systemstrap' ); ?></h2>
             <!-- /wp:heading -->
 
             <!-- wp:paragraph {"textColor":"light","fontSize":"medium"} -->
-            <p class="has-light-color has-text-color has-medium-font-size">SystemStrap keeps WordPress recognizable while giving every page a coordinated design language. Start with Core blocks, shape them with reusable styles and patterns, and carry the same system from a simple landing page to publishing, commerce, and community.</p>
+            <p class="has-light-color has-text-color has-medium-font-size"><?php esc_html_e( 'SystemStrap keeps WordPress recognizable while giving every page a coordinated design language. Start with Core blocks, shape them with reusable styles and patterns, and carry the same system from a simple landing page to publishing, commerce, and community.', 'systemstrap' ); ?></p>
             <!-- /wp:paragraph -->
 
             <!-- wp:paragraph {"textColor":"light"} -->
-            <p class="has-light-color has-text-color">No proprietary builder. No locked-in content. Just a theme built to help real sites grow without giving up the editor underneath.</p>
+            <p class="has-light-color has-text-color"><?php esc_html_e( 'No proprietary builder. No locked-in content. Just a theme built to help real sites grow without giving up the editor underneath.', 'systemstrap' ); ?></p>
             <!-- /wp:paragraph -->
 
             <!-- wp:buttons -->
             <div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"light","textColor":"dark","className":"is-style-button-pill","style":{"elements":{"link":{"color":{"text":"var:preset|color|dark"}}}},"fontSize":"small"} -->
-                <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-dark-color has-light-background-color has-text-color has-background has-link-color has-small-font-size has-custom-font-size wp-element-button" href="#hero">Explore Theme ↑</a></div>
+                <div class="wp-block-button is-style-button-pill"><a class="wp-block-button__link has-dark-color has-light-background-color has-text-color has-background has-link-color has-small-font-size has-custom-font-size wp-element-button" href="#hero"><?php esc_html_e( 'Explore Theme ↑', 'systemstrap' ); ?></a></div>
                 <!-- /wp:button -->
             </div>
             <!-- /wp:buttons -->

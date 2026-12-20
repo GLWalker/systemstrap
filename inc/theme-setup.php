@@ -81,7 +81,7 @@ if (! function_exists('strap_custom_block_category')) {
 	{
 		$new_category = array(
 			'slug'  => 'systemstrap',
-			'title' => 'SystemStrap',
+			'title' => __('SystemStrap', 'systemstrap'),
 			'icon'  => null,
 		);
 

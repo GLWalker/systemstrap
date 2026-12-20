@@ -22,7 +22,7 @@
 		<h3 class="wp-block-heading"><?php esc_html_e('Search', 'systemstrap'); ?></h3>
 		<!-- /wp:heading -->
 
-		<!-- wp:search {"label":"Search products","showLabel":false,"placeholder":"Search products…","buttonText":"Search","buttonUseIcon":true,"query":{"post_type":"product"}} /-->
+		<!-- wp:search {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Search products', 'systemstrap' ) ) ), 1, -1 ); ?>,"showLabel":false,<?php echo substr( serialize_block_attributes( array( 'placeholder' => __( 'Search products…', 'systemstrap' ) ) ), 1, -1 ); ?>,<?php echo substr( serialize_block_attributes( array( 'buttonText' => __( 'Search', 'systemstrap' ) ) ), 1, -1 ); ?>,"buttonUseIcon":true,"query":{"post_type":"product"}} /-->
 
 	</div>
 	<!-- /wp:group -->

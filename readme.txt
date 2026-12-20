@@ -72,7 +72,7 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 = Theme screenshot =
 
-screenshot.jpg is a capture of the rendered SystemStrap front page, provided for distribution with the theme.
+screenshot.png shows SystemStrap rendering sample journal content.
 Source: SystemStrap theme author
 Copyright: 2026 SystemStrap contributors
 License: GPL-2.0-or-later

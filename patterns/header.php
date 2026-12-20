@@ -43,15 +43,15 @@
 
 			<!-- wp:navigation {"metadata":{"ignoredHookedBlocks":["woocommerce/customer-account","woocommerce/mini-cart"]},"style":{"spacing":{"blockGap":"var(--wp--custom--navigation-gap)"}},"layout":{"type":"flex","justifyContent":"right","flexWrap":"nowrap"}} -->
 
-				<!-- wp:home-link {"label":"<?php echo esc_attr_x( 'Home', 'header navigation label', 'systemstrap' ); ?>"} /-->
+				<!-- wp:home-link {<?php echo substr( serialize_block_attributes( array( 'label' => _x( 'Home', 'header navigation label', 'systemstrap' ) ) ), 1, -1 ); ?>} /-->
 
-				<!-- wp:navigation-link {"label":"<?php echo esc_attr_x( 'Colors', 'header navigation label', 'systemstrap' ); ?>","url":"<?php echo esc_url( home_url( '/#colors' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
+				<!-- wp:navigation-link {<?php echo substr( serialize_block_attributes( array( 'label' => _x( 'Colors', 'header navigation label', 'systemstrap' ) ) ), 1, -1 ); ?>,"url":"<?php echo esc_url( home_url( '/#colors' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
 
-				<!-- wp:navigation-link {"label":"<?php echo esc_attr_x( 'Styles', 'header navigation label', 'systemstrap' ); ?>","url":"<?php echo esc_url( home_url( '/#theme-styles' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
+				<!-- wp:navigation-link {<?php echo substr( serialize_block_attributes( array( 'label' => _x( 'Styles', 'header navigation label', 'systemstrap' ) ) ), 1, -1 ); ?>,"url":"<?php echo esc_url( home_url( '/#theme-styles' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
 
-				<!-- wp:navigation-link {"label":"<?php echo esc_attr_x( 'Type', 'header navigation label', 'systemstrap' ); ?>","url":"<?php echo esc_url( home_url( '/#typography' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
+				<!-- wp:navigation-link {<?php echo substr( serialize_block_attributes( array( 'label' => _x( 'Type', 'header navigation label', 'systemstrap' ) ) ), 1, -1 ); ?>,"url":"<?php echo esc_url( home_url( '/#typography' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
 
-				<!-- wp:navigation-link {"label":"<?php echo esc_attr_x( 'Publish', 'header navigation label', 'systemstrap' ); ?>","url":"<?php echo esc_url( home_url( '/#publishing' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
+				<!-- wp:navigation-link {<?php echo substr( serialize_block_attributes( array( 'label' => _x( 'Publish', 'header navigation label', 'systemstrap' ) ) ), 1, -1 ); ?>,"url":"<?php echo esc_url( home_url( '/#publishing' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
 
 			<!-- /wp:navigation -->
 

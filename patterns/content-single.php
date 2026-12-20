@@ -36,9 +36,9 @@
 			<!-- wp:group {"tagName":"nav","className":"post-navigation","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 			<nav class="wp-block-group post-navigation">
 
-				<!-- wp:post-navigation-link {"type":"previous","label":"<?php echo esc_attr_x( 'Previous: ', 'Previous post navigation label', 'systemstrap' ); ?>","showTitle":true,"linkLabel":true,"arrow":"chevron"} /-->
+				<!-- wp:post-navigation-link {"type":"previous",<?php echo substr( serialize_block_attributes( array( 'label' => _x( 'Previous: ', 'Previous post navigation label', 'systemstrap' ) ) ), 1, -1 ); ?>,"showTitle":true,"linkLabel":true,"arrow":"chevron"} /-->
 
-				<!-- wp:post-navigation-link {"label":"<?php echo esc_attr_x( 'Next: ', 'Next post navigation label', 'systemstrap' ); ?>","showTitle":true,"linkLabel":true,"arrow":"chevron"} /-->
+				<!-- wp:post-navigation-link {<?php echo substr( serialize_block_attributes( array( 'label' => _x( 'Next: ', 'Next post navigation label', 'systemstrap' ) ) ), 1, -1 ); ?>,"showTitle":true,"linkLabel":true,"arrow":"chevron"} /-->
 
 			</nav>
 			<!-- /wp:group -->

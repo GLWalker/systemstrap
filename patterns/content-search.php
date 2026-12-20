@@ -36,7 +36,7 @@
 				<p class="has-large-font-size" style="margin-top:0;margin-bottom:0"><?php esc_html_e('Refine your search or explore the matching content below.', 'systemstrap'); ?></p>
 				<!-- /wp:paragraph -->
 
-				<!-- wp:search {"label":"<?php echo esc_attr_x('Search', 'search results form label', 'systemstrap'); ?>","showLabel":false,"placeholder":"<?php echo esc_attr_x('Search the site…', 'search results form placeholder', 'systemstrap'); ?>","width":100,"widthUnit":"%","buttonText":"<?php echo esc_attr_x('Search', 'search results form button text', 'systemstrap'); ?>","buttonUseIcon":true} /-->
+				<!-- wp:search {<?php echo substr( serialize_block_attributes( array( 'label' => _x( 'Search', 'search results form label', 'systemstrap' ) ) ), 1, -1 ); ?>,"showLabel":false,<?php echo substr( serialize_block_attributes( array( 'placeholder' => _x( 'Search the site…', 'search results form placeholder', 'systemstrap' ) ) ), 1, -1 ); ?>,"width":100,"widthUnit":"%",<?php echo substr( serialize_block_attributes( array( 'buttonText' => _x( 'Search', 'search results form button text', 'systemstrap' ) ) ), 1, -1 ); ?>,"buttonUseIcon":true} /-->
 
 			</div>
 			<!-- /wp:group -->

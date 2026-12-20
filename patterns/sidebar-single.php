@@ -21,7 +21,7 @@
 		<h3 class="wp-block-heading"><?php esc_html_e( 'Search', 'systemstrap' ); ?></h3>
 		<!-- /wp:heading -->
 
-		<!-- wp:search {"label":"Search","showLabel":false,"placeholder":"Search…","buttonText":"Search","buttonUseIcon":true} /-->
+		<!-- wp:search {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Search', 'systemstrap' ) ) ), 1, -1 ); ?>,"showLabel":false,<?php echo substr( serialize_block_attributes( array( 'placeholder' => __( 'Search…', 'systemstrap' ) ) ), 1, -1 ); ?>,<?php echo substr( serialize_block_attributes( array( 'buttonText' => __( 'Search', 'systemstrap' ) ) ), 1, -1 ); ?>,"buttonUseIcon":true} /-->
 
 	</div>
 	<!-- /wp:group -->

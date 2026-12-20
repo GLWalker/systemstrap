@@ -240,6 +240,34 @@ function strap_get_color_context_variations()
 		}
 	}
 
+	$labels = [
+		'Aurora'                  => __('Aurora', 'systemstrap'),
+		'Cobalt'                  => __('Cobalt', 'systemstrap'),
+		'Coffee'                  => __('Coffee', 'systemstrap'),
+		'Dark Aurora'             => __('Dark Aurora', 'systemstrap'),
+		'Dark Cobalt'             => __('Dark Cobalt', 'systemstrap'),
+		'Dark Coffee'             => __('Dark Coffee', 'systemstrap'),
+		'Dark Default'            => __('Dark Default', 'systemstrap'),
+		'Dark Forest'             => __('Dark Forest', 'systemstrap'),
+		'Dark Neon Pop'           => __('Dark Neon Pop', 'systemstrap'),
+		'Dark Ocean'              => __('Dark Ocean', 'systemstrap'),
+		'Dark Radioactive Cactus' => __('Dark Radioactive Cactus', 'systemstrap'),
+		'Dark Rosewood'           => __('Dark Rosewood', 'systemstrap'),
+		'Dark Sand'               => __('Dark Sand', 'systemstrap'),
+		'Dark Slate'              => __('Dark Slate', 'systemstrap'),
+		'Forest'                  => __('Forest', 'systemstrap'),
+		'Neon Pop'                => __('Neon Pop', 'systemstrap'),
+		'Ocean'                   => __('Ocean', 'systemstrap'),
+		'Radioactive Cactus'      => __('Radioactive Cactus', 'systemstrap'),
+		'Rosewood'                => __('Rosewood', 'systemstrap'),
+		'Sand'                    => __('Sand', 'systemstrap'),
+		'Slate'                   => __('Slate', 'systemstrap'),
+		'WordSmith'               => __('WordSmith', 'systemstrap'),
+		'WordSmith Dark'          => __('WordSmith Dark', 'systemstrap'),
+		'Wylde'                   => __('Wylde', 'systemstrap'),
+		'Wylde Dark'              => __('Wylde Dark', 'systemstrap'),
+	];
+
 	ksort($files, SORT_STRING);
 	foreach ($files as $file) {
 		if (! is_readable($file)) {
@@ -277,7 +305,7 @@ function strap_get_color_context_variations()
 
 		$variations[] = [
 			'name'         => $style_slug,
-			'label'        => $title,
+			'label'        => $labels[$title] ?? $title,
 			'inline_style' => $css,
 		];
 	}

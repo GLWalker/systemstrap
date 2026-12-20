@@ -82,7 +82,7 @@
                     <!-- wp:group {"className":"query-media-object__footer-row","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"right","verticalAlignment":"center"}} -->
                     <div class="wp-block-group query-media-object__footer-row">
 
-                        <!-- wp:read-more {"content":"View Result","className":"query-media-object__read-more wp-element-button","fontSize":"small"} /-->
+                        <!-- wp:read-more {<?php echo substr( serialize_block_attributes( array( 'content' => __( 'View Result', 'systemstrap' ) ) ), 1, -1 ); ?>,"className":"query-media-object__read-more wp-element-button","fontSize":"small"} /-->
 
                     </div>
                     <!-- /wp:group -->

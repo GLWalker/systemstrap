@@ -13,81 +13,81 @@
 ?>
 <!-- wp:group {"metadata":{"categories":["systemstrap-labs"],"patternName":"systemstrap/lab-queries","name":"Query Lab"},"align":"full","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull"><!-- wp:heading {"level":1} -->
-    <h1 class="wp-block-heading">Query Lab</h1>
+    <h1 class="wp-block-heading"><?php esc_html_e( 'Query Lab', 'systemstrap' ); ?></h1>
     <!-- /wp:heading -->
 
     <!-- wp:paragraph -->
-    <p>Native WordPress Query Loops pushed through SystemStrap layout, directory patterns, metadata, pagination, empty states, ordering, responsive behavior, and application-style composition.</p>
+    <p><?php esc_html_e( 'Native WordPress Query Loops pushed through SystemStrap layout, directory patterns, metadata, pagination, empty states, ordering, responsive behavior, and application-style composition.', 'systemstrap' ); ?></p>
     <!-- /wp:paragraph -->
 
     <!-- wp:tabs {"className":"is-style-system-vertical"} -->
     <div class="wp-block-tabs is-style-system-vertical"><!-- wp:tab-list {"className":"is-style-default"} -->
-        <div role="tablist" class="wp-block-tab-list is-style-default"><button type="button" role="tab">Queries</button><button type="button" role="tab">Patterns</button><button type="button" role="tab">Layout</button><button type="button" role="tab">Pagination</button><button type="button" role="tab">Empty</button><button type="button" role="tab">Context</button></div>
+        <div role="tablist" class="wp-block-tab-list is-style-default"><button type="button" role="tab"><?php esc_html_e( 'Queries', 'systemstrap' ); ?></button><button type="button" role="tab"><?php esc_html_e( 'Patterns', 'systemstrap' ); ?></button><button type="button" role="tab"><?php esc_html_e( 'Layout', 'systemstrap' ); ?></button><button type="button" role="tab"><?php esc_html_e( 'Pagination', 'systemstrap' ); ?></button><button type="button" role="tab"><?php esc_html_e( 'Empty', 'systemstrap' ); ?></button><button type="button" role="tab"><?php esc_html_e( 'Context', 'systemstrap' ); ?></button></div>
         <!-- /wp:tab-list -->
 
         <!-- wp:tab-panels {"className":"is-style-system-panel"} -->
-        <div class="wp-block-tab-panels is-style-system-panel"><!-- wp:tab-panel {"label":"Queries"} -->
+        <div class="wp-block-tab-panels is-style-system-panel"><!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Queries', 'systemstrap' ) ) ), 1, -1 ); ?>} -->
             <section role="tabpanel" tabindex="0" class="wp-block-tab-panel"><!-- wp:heading {"level":3} -->
-                <h3 class="wp-block-heading">Core Owns the Loop</h3>
+                <h3 class="wp-block-heading"><?php esc_html_e( 'Core Owns the Loop', 'systemstrap' ); ?></h3>
                 <!-- /wp:heading -->
 
                 <!-- wp:paragraph -->
-                <p>The Query block owns data selection, Post Template repetition, no-results behavior, and pagination. SystemStrap styles those native pieces without replacing the Query Loop model.</p>
+                <p><?php esc_html_e( 'The Query block owns data selection, Post Template repetition, no-results behavior, and pagination. SystemStrap styles those native pieces without replacing the Query Loop model.', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
             </section>
             <!-- /wp:tab-panel -->
 
-            <!-- wp:tab-panel {"label":"Patterns"} -->
+            <!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Patterns', 'systemstrap' ) ) ), 1, -1 ); ?>} -->
             <section role="tabpanel" tabindex="0" class="wp-block-tab-panel"><!-- wp:heading {"level":3} -->
-                <h3 class="wp-block-heading">Shipping Query Patterns</h3>
+                <h3 class="wp-block-heading"><?php esc_html_e( 'Shipping Query Patterns', 'systemstrap' ); ?></h3>
                 <!-- /wp:heading -->
 
                 <!-- wp:paragraph -->
-                <p>Directory Grid, Directory Image Grid, Directory Listing, Latest Posts List, and Media Object are production patterns. The Lab references those canonical patterns directly instead of maintaining demonstration forks.</p>
+                <p><?php esc_html_e( 'Directory Grid, Directory Image Grid, Directory Listing, Latest Posts List, and Media Object are production patterns. The Lab references those canonical patterns directly instead of maintaining demonstration forks.', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
             </section>
             <!-- /wp:tab-panel -->
 
-            <!-- wp:tab-panel {"label":"Layout"} -->
+            <!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Layout', 'systemstrap' ) ) ), 1, -1 ); ?>} -->
             <section role="tabpanel" tabindex="0" class="wp-block-tab-panel"><!-- wp:heading {"level":3} -->
-                <h3 class="wp-block-heading">One Data Model, Many Presentations</h3>
+                <h3 class="wp-block-heading"><?php esc_html_e( 'One Data Model, Many Presentations', 'systemstrap' ); ?></h3>
                 <!-- /wp:heading -->
 
                 <!-- wp:paragraph -->
-                <p>Post Template can render cards, editorial lists, media objects, compact indexes, or application rows. Layout changes presentation without changing the underlying Query contract.</p>
+                <p><?php esc_html_e( 'Post Template can render cards, editorial lists, media objects, compact indexes, or application rows. Layout changes presentation without changing the underlying Query contract.', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
             </section>
             <!-- /wp:tab-panel -->
 
-            <!-- wp:tab-panel {"label":"Pagination"} -->
+            <!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Pagination', 'systemstrap' ) ) ), 1, -1 ); ?>} -->
             <section role="tabpanel" tabindex="0" class="wp-block-tab-panel"><!-- wp:heading {"level":3} -->
-                <h3 class="wp-block-heading">Seven Pagination Treatments</h3>
+                <h3 class="wp-block-heading"><?php esc_html_e( 'Seven Pagination Treatments', 'systemstrap' ); ?></h3>
                 <!-- /wp:heading -->
 
                 <!-- wp:paragraph -->
-                <p>System UI Pagination supports default, Badge, Outline, Pill, Pill Outline, Square, and Square Outline treatments while Previous, Numbers, and Next remain native pagination blocks.</p>
+                <p><?php esc_html_e( 'System UI Pagination supports default, Badge, Outline, Pill, Pill Outline, Square, and Square Outline treatments while Previous, Numbers, and Next remain native pagination blocks.', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
             </section>
             <!-- /wp:tab-panel -->
 
-            <!-- wp:tab-panel {"label":"Empty"} -->
+            <!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Empty', 'systemstrap' ) ) ), 1, -1 ); ?>} -->
             <section role="tabpanel" tabindex="0" class="wp-block-tab-panel"><!-- wp:heading {"level":3} -->
-                <h3 class="wp-block-heading">Queries Own the Message, Pages Own Search</h3>
+                <h3 class="wp-block-heading"><?php esc_html_e( 'Queries Own the Message, Pages Own Search', 'systemstrap' ); ?></h3>
                 <!-- /wp:heading -->
 
                 <!-- wp:paragraph -->
-                <p>No-results regions explain the empty state. Search pages own the page-level Search control, so individual Query patterns do not need to repeat a Search form inside every empty state.</p>
+                <p><?php esc_html_e( 'No-results regions explain the empty state. Search pages own the page-level Search control, so individual Query patterns do not need to repeat a Search form inside every empty state.', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
             </section>
             <!-- /wp:tab-panel -->
 
-            <!-- wp:tab-panel {"label":"Context"} -->
+            <!-- wp:tab-panel {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Context', 'systemstrap' ) ) ), 1, -1 ); ?>} -->
             <section role="tabpanel" tabindex="0" class="wp-block-tab-panel"><!-- wp:heading {"level":3} -->
-                <h3 class="wp-block-heading">Author Intent Still Wins</h3>
+                <h3 class="wp-block-heading"><?php esc_html_e( 'Author Intent Still Wins', 'systemstrap' ); ?></h3>
                 <!-- /wp:heading -->
 
                 <!-- wp:paragraph -->
-                <p>Queries can sit inside Panels, carry badges and metadata, expose totals, and use semantic presentation while post data stays dynamic and editor-owned.</p>
+                <p><?php esc_html_e( 'Queries can sit inside Panels, carry badges and metadata, expose totals, and use semantic presentation while post data stays dynamic and editor-owned.', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
             </section>
             <!-- /wp:tab-panel -->
@@ -98,11 +98,11 @@
 
     <!-- wp:group {"layout":{"type":"constrained"}} -->
     <div class="wp-block-group"><!-- wp:heading -->
-        <h2 class="wp-block-heading">Structure First</h2>
+        <h2 class="wp-block-heading"><?php esc_html_e( 'Structure First', 'systemstrap' ); ?></h2>
         <!-- /wp:heading -->
 
         <!-- wp:paragraph -->
-        <p>This is the native baseline: independent Query, three-column Post Template, featured image, title, metadata, excerpt, Read More, no-results message, and pagination.</p>
+        <p><?php esc_html_e( 'This is the native baseline: independent Query, three-column Post Template, featured image, title, metadata, excerpt, Read More, no-results message, and pagination.', 'systemstrap' ); ?></p>
         <!-- /wp:paragraph -->
 
         <!-- wp:query {"queryId":901,"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false,"excludeCurrent":null},"align":"wide"} -->
@@ -119,25 +119,25 @@
                 </div>
                 <!-- /wp:group -->
 
-                <!-- wp:post-excerpt {"moreText":"Continue reading","excerptLength":18} /-->
+                <!-- wp:post-excerpt {<?php echo substr( serialize_block_attributes( array( 'moreText' => __( 'Continue reading', 'systemstrap' ) ) ), 1, -1 ); ?>,"excerptLength":18} /-->
 
-                <!-- wp:read-more {"content":"Read the full post"} /-->
+                <!-- wp:read-more {<?php echo substr( serialize_block_attributes( array( 'content' => __( 'Read the full post', 'systemstrap' ) ) ), 1, -1 ); ?>} /-->
             </div>
             <!-- /wp:group -->
             <!-- /wp:post-template -->
 
             <!-- wp:query-no-results -->
             <!-- wp:paragraph -->
-            <p>No posts matched this query.</p>
+            <p><?php esc_html_e( 'No posts matched this query.', 'systemstrap' ); ?></p>
             <!-- /wp:paragraph -->
             <!-- /wp:query-no-results -->
 
             <!-- wp:query-pagination {"className":"is-style-system-ui-pagination","layout":{"type":"flex","justifyContent":"space-between"}} -->
-            <!-- wp:query-pagination-previous {"label":"Previous"} /-->
+            <!-- wp:query-pagination-previous {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Previous', 'systemstrap' ) ) ), 1, -1 ); ?>} /-->
 
             <!-- wp:query-pagination-numbers /-->
 
-            <!-- wp:query-pagination-next {"label":"Next"} /-->
+            <!-- wp:query-pagination-next {<?php echo substr( serialize_block_attributes( array( 'label' => __( 'Next', 'systemstrap' ) ) ), 1, -1 ); ?>} /-->
             <!-- /wp:query-pagination -->
         </div>
         <!-- /wp:query -->
@@ -146,11 +146,11 @@
 
     <!-- wp:group {"layout":{"type":"constrained"}} -->
     <div class="wp-block-group"><!-- wp:heading -->
-        <h2 class="wp-block-heading">System UI Query</h2>
+        <h2 class="wp-block-heading"><?php esc_html_e( 'System UI Query', 'systemstrap' ); ?></h2>
         <!-- /wp:heading -->
 
         <!-- wp:paragraph -->
-        <p>The Query style adds SystemStrap presentation around an otherwise ordinary Post Template. Titles, dates, and excerpts remain native post blocks.</p>
+        <p><?php esc_html_e( 'The Query style adds SystemStrap presentation around an otherwise ordinary Post Template. Titles, dates, and excerpts remain native post blocks.', 'systemstrap' ); ?></p>
         <!-- /wp:paragraph -->
 
         <!-- wp:query {"queryId":902,"query":{"perPage":4,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false,"excludeCurrent":null},"className":"is-style-system-ui-query"} -->
@@ -164,7 +164,7 @@
 
             <!-- wp:query-no-results -->
             <!-- wp:paragraph -->
-            <p>No posts matched this query.</p>
+            <p><?php esc_html_e( 'No posts matched this query.', 'systemstrap' ); ?></p>
             <!-- /wp:paragraph -->
             <!-- /wp:query-no-results -->
         </div>
@@ -174,18 +174,18 @@
 
     <!-- wp:group {"layout":{"type":"constrained"}} -->
     <div class="wp-block-group"><!-- wp:heading -->
-        <h2 class="wp-block-heading">Shipping Pattern Gallery</h2>
+        <h2 class="wp-block-heading"><?php esc_html_e( 'Shipping Pattern Gallery', 'systemstrap' ); ?></h2>
         <!-- /wp:heading -->
 
         <!-- wp:paragraph -->
-        <p>These are the actual production Query patterns. Keeping them referenced by slug makes this Lab a live regression surface for the canonical implementations rather than a second set of copied fixtures.</p>
+        <p><?php esc_html_e( 'These are the actual production Query patterns. Keeping them referenced by slug makes this Lab a live regression surface for the canonical implementations rather than a second set of copied fixtures.', 'systemstrap' ); ?></p>
         <!-- /wp:paragraph -->
 
         <!-- wp:heading {"level":3} -->
-        <h3 class="wp-block-heading">Directory Grid</h3>
+        <h3 class="wp-block-heading"><?php esc_html_e( 'Directory Grid', 'systemstrap' ); ?></h3>
         <!-- /wp:heading -->
 
-        <!-- wp:query {"queryId":103,"query":{"perPage":8,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true,"taxQuery":null,"parents":[],"format":[],"excludeCurrent":null},"enhancedPagination":true,"metadata":{"patternName":"systemstrap/query-directory-grid","name":"Query Directory Grid","description":"A responsive directory grid with taxonomy badges, excerpts, and pagination.","categories":["query","posts","systemstrap"]},"className":"query-directory-grid query-directory-grid__query is-style-system-ui-query","layout":{"type":"constrained"}} -->
+        <!-- wp:query {"queryId":103,"query":{"perPage":8,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true,"taxQuery":null,"parents":[],"format":[],"excludeCurrent":null},"enhancedPagination":true,"metadata":{"patternName":"systemstrap/query-directory-grid","name":"Query Directory Grid",<?php echo substr( serialize_block_attributes( array( 'description' => __( 'A responsive directory grid with taxonomy badges, excerpts, and pagination.', 'systemstrap' ) ) ), 1, -1 ); ?>,"categories":["query","posts","systemstrap"]},"className":"query-directory-grid query-directory-grid__query is-style-system-ui-query","layout":{"type":"constrained"}} -->
         <div class="wp-block-query query-directory-grid query-directory-grid__query is-style-system-ui-query"><!-- wp:post-template {"className":"query-directory-grid__items","layout":{"type":"grid","columnCount":3}} -->
             <!-- wp:group {"className":"query-directory-grid__card","layout":{"type":"default"}} -->
             <div class="wp-block-group query-directory-grid__card"><!-- wp:group {"className":"query-directory-grid__body","layout":{"type":"default"}} -->
@@ -211,7 +211,7 @@
 
             <!-- wp:query-no-results -->
             <!-- wp:paragraph {"className":"query-directory-grid__empty"} -->
-            <p class="query-directory-grid__empty">No listings were found.</p>
+            <p class="query-directory-grid__empty"><?php esc_html_e( 'No listings were found.', 'systemstrap' ); ?></p>
             <!-- /wp:paragraph -->
             <!-- /wp:query-no-results -->
 
@@ -231,10 +231,10 @@
         <!-- /wp:query -->
 
         <!-- wp:heading {"level":3} -->
-        <h3 class="wp-block-heading">Directory Image Grid</h3>
+        <h3 class="wp-block-heading"><?php esc_html_e( 'Directory Image Grid', 'systemstrap' ); ?></h3>
         <!-- /wp:heading -->
 
-        <!-- wp:query {"queryId":105,"query":{"perPage":8,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true,"taxQuery":null,"parents":[],"format":[],"excludeCurrent":null},"enhancedPagination":true,"metadata":{"patternName":"systemstrap/query-directory-image-grid","name":"Query Directory Image Grid","description":"A responsive directory grid with featured images, taxonomy badges, excerpts, and pagination.","categories":["query","posts","systemstrap"]},"className":"query-directory-image-grid query-directory-image-grid__query is-style-system-ui-query","layout":{"type":"constrained"}} -->
+        <!-- wp:query {"queryId":105,"query":{"perPage":8,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true,"taxQuery":null,"parents":[],"format":[],"excludeCurrent":null},"enhancedPagination":true,"metadata":{"patternName":"systemstrap/query-directory-image-grid","name":"Query Directory Image Grid",<?php echo substr( serialize_block_attributes( array( 'description' => __( 'A responsive directory grid with featured images, taxonomy badges, excerpts, and pagination.', 'systemstrap' ) ) ), 1, -1 ); ?>,"categories":["query","posts","systemstrap"]},"className":"query-directory-image-grid query-directory-image-grid__query is-style-system-ui-query","layout":{"type":"constrained"}} -->
         <div class="wp-block-query query-directory-image-grid query-directory-image-grid__query is-style-system-ui-query"><!-- wp:post-template {"className":"query-directory-image-grid__items","layout":{"type":"grid","columnCount":3}} -->
             <!-- wp:group {"className":"query-directory-image-grid__card","layout":{"type":"default"}} -->
             <div class="wp-block-group query-directory-image-grid__card"><!-- wp:group {"className":"query-directory-image-grid__media","layout":{"type":"default"}} -->
@@ -264,7 +264,7 @@
 
             <!-- wp:query-no-results -->
             <!-- wp:paragraph {"className":"query-directory-image-grid__empty"} -->
-            <p class="query-directory-image-grid__empty">No listings were found.</p>
+            <p class="query-directory-image-grid__empty"><?php esc_html_e( 'No listings were found.', 'systemstrap' ); ?></p>
             <!-- /wp:paragraph -->
             <!-- /wp:query-no-results -->
 
@@ -284,15 +284,15 @@
         <!-- /wp:query -->
 
         <!-- wp:heading {"level":3} -->
-        <h3 class="wp-block-heading">Directory Listing</h3>
+        <h3 class="wp-block-heading"><?php esc_html_e( 'Directory Listing', 'systemstrap' ); ?></h3>
         <!-- /wp:heading -->
 
-        <!-- wp:group {"metadata":{"patternName":"systemstrap/query-directory-listing","name":"Query Directory Listing","description":"A responsive directory listing with titles, excerpts, taxonomy terms, and pagination.","categories":["query","posts","systemstrap"]},"className":"query-directory-listing","style":{"spacing":{"blockGap":"0"}},"layout":{"type":"constrained"}} -->
+        <!-- wp:group {"metadata":{"patternName":"systemstrap/query-directory-listing","name":"Query Directory Listing",<?php echo substr( serialize_block_attributes( array( 'description' => __( 'A responsive directory listing with titles, excerpts, taxonomy terms, and pagination.', 'systemstrap' ) ) ), 1, -1 ); ?>,"categories":["query","posts","systemstrap"]},"className":"query-directory-listing","style":{"spacing":{"blockGap":"0"}},"layout":{"type":"constrained"}} -->
         <div class="wp-block-group query-directory-listing"><!-- wp:group {"className":"query-directory-listing__header","layout":{"type":"flex","flexWrap":"nowrap"}} -->
             <div class="wp-block-group query-directory-listing__header"><!-- wp:icon {"icon":"core/cover","className":"query-directory-listing__header-icon"} /-->
 
                 <!-- wp:heading {"className":"query-directory-listing__heading","fontSize":"large"} -->
-                <h2 class="wp-block-heading query-directory-listing__heading has-large-font-size">Directory</h2>
+                <h2 class="wp-block-heading query-directory-listing__heading has-large-font-size"><?php esc_html_e( 'Directory', 'systemstrap' ); ?></h2>
                 <!-- /wp:heading -->
             </div>
             <!-- /wp:group -->
@@ -317,7 +317,7 @@
 
                 <!-- wp:query-no-results -->
                 <!-- wp:paragraph {"className":"query-directory-listing__empty"} -->
-                <p class="query-directory-listing__empty">No listings were found.</p>
+                <p class="query-directory-listing__empty"><?php esc_html_e( 'No listings were found.', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
                 <!-- /wp:query-no-results -->
 
@@ -337,16 +337,16 @@
         <!-- /wp:group -->
 
         <!-- wp:heading {"level":3} -->
-        <h3 class="wp-block-heading">Latest Posts List</h3>
+        <h3 class="wp-block-heading"><?php esc_html_e( 'Latest Posts List', 'systemstrap' ); ?></h3>
         <!-- /wp:heading -->
 
-        <!-- wp:group {"tagName":"section","metadata":{"patternName":"systemstrap/query-latest-posts-list","name":"Latest Posts List","description":"A responsive latest-posts query with a stacked date, featured image, excerpt, taxonomy terms, and pagination.","categories":["query","posts","systemstrap"]},"className":"query-latest-posts is-style-system-panel","layout":{"type":"constrained"}} -->
+        <!-- wp:group {"tagName":"section","metadata":{"patternName":"systemstrap/query-latest-posts-list","name":"Latest Posts List",<?php echo substr( serialize_block_attributes( array( 'description' => __( 'A responsive latest-posts query with a stacked date, featured image, excerpt, taxonomy terms, and pagination.', 'systemstrap' ) ) ), 1, -1 ); ?>,"categories":["query","posts","systemstrap"]},"className":"query-latest-posts is-style-system-panel","layout":{"type":"constrained"}} -->
         <section class="wp-block-group query-latest-posts is-style-system-panel"><!-- wp:group {"tagName":"header","className":"query-latest-posts__header is-style-system-panel-header","layout":{"type":"flex","flexWrap":"nowrap"}} -->
             <header class="wp-block-group query-latest-posts__header is-style-system-panel-header"><!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap"}} -->
                 <div class="wp-block-group"><!-- wp:icon {"icon":"core/calendar","className":"query-latest-posts__header-icon"} /-->
 
                     <!-- wp:heading {"className":"query-latest-posts__heading","fontSize":"large"} -->
-                    <h2 class="wp-block-heading query-latest-posts__heading has-large-font-size">Latest Posts</h2>
+                    <h2 class="wp-block-heading query-latest-posts__heading has-large-font-size"><?php esc_html_e( 'Latest Posts', 'systemstrap' ); ?></h2>
                     <!-- /wp:heading -->
                 </div>
                 <!-- /wp:group -->
@@ -387,7 +387,7 @@
 
                 <!-- wp:query-no-results -->
                 <!-- wp:paragraph {"className":"query-latest-posts__empty"} -->
-                <p class="query-latest-posts__empty">No posts were found.</p>
+                <p class="query-latest-posts__empty"><?php esc_html_e( 'No posts were found.', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
                 <!-- /wp:query-no-results -->
 
@@ -409,20 +409,20 @@
         <!-- /wp:group -->
 
         <!-- wp:heading {"level":3} -->
-        <h3 class="wp-block-heading">Media Object</h3>
+        <h3 class="wp-block-heading"><?php esc_html_e( 'Media Object', 'systemstrap' ); ?></h3>
         <!-- /wp:heading -->
 
-        <!-- wp:group {"metadata":{"patternName":"systemstrap/query-media-object","name":"Query Media Object","description":"A responsive media-object query for search and archive results with optional featured images, post meta, excerpts, result counts, and pagination.","categories":["query","posts","systemstrap"]},"className":"query-media-object__wrapper","layout":{"type":"constrained"}} -->
+        <!-- wp:group {"metadata":{"patternName":"systemstrap/query-media-object","name":"Query Media Object",<?php echo substr( serialize_block_attributes( array( 'description' => __( 'A responsive media-object query for search and archive results with optional featured images, post meta, excerpts, result counts, and pagination.', 'systemstrap' ) ) ), 1, -1 ); ?>,"categories":["query","posts","systemstrap"]},"className":"query-media-object__wrapper","layout":{"type":"constrained"}} -->
         <div class="wp-block-group query-media-object__wrapper"><!-- wp:query {"queryId":101,"query":{"perPage":8,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true,"taxQuery":null,"parents":[],"format":[],"excludeCurrent":null},"className":"query-media-object","layout":{"type":"constrained"}} -->
             <div class="wp-block-query query-media-object"><!-- wp:query-no-results -->
                 <!-- wp:group {"className":"query-media-object__empty is-style-system-panel","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained"}} -->
                 <div class="wp-block-group query-media-object__empty is-style-system-panel"><!-- wp:group {"className":"query-media-object__empty-content","style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"layout":{"type":"constrained"}} -->
                     <div class="wp-block-group query-media-object__empty-content"><!-- wp:heading {"level":3,"fontSize":"large"} -->
-                        <h3 class="wp-block-heading has-large-font-size">Nothing found.</h3>
+                        <h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Nothing found.', 'systemstrap' ); ?></h3>
                         <!-- /wp:heading -->
 
                         <!-- wp:paragraph -->
-                        <p>Try another search term or browse from a different starting point.</p>
+                        <p><?php esc_html_e( 'Try another search term or browse from a different starting point.', 'systemstrap' ); ?></p>
                         <!-- /wp:paragraph -->
                     </div>
                     <!-- /wp:group -->
@@ -471,7 +471,7 @@
                             <!-- /wp:group -->
 
                             <!-- wp:group {"className":"query-media-object__footer-row","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"right","verticalAlignment":"center"}} -->
-                            <div class="wp-block-group query-media-object__footer-row"><!-- wp:read-more {"content":"View Result","className":"query-media-object__read-more wp-element-button","fontSize":"small"} /--></div>
+                            <div class="wp-block-group query-media-object__footer-row"><!-- wp:read-more {<?php echo substr( serialize_block_attributes( array( 'content' => __( 'View Result', 'systemstrap' ) ) ), 1, -1 ); ?>,"className":"query-media-object__read-more wp-element-button","fontSize":"small"} /--></div>
                             <!-- /wp:group -->
                         </div>
                         <!-- /wp:group -->
@@ -502,11 +502,11 @@
 
     <!-- wp:group {"layout":{"type":"constrained"}} -->
     <div class="wp-block-group"><!-- wp:heading -->
-        <h2 class="wp-block-heading">Ordering Lab</h2>
+        <h2 class="wp-block-heading"><?php esc_html_e( 'Ordering Lab', 'systemstrap' ); ?></h2>
         <!-- /wp:heading -->
 
         <!-- wp:paragraph -->
-        <p>The same post type can answer different questions by changing Query controls rather than rebuilding presentation. One side shows recent activity; the other acts like an alphabetical index.</p>
+        <p><?php esc_html_e( 'The same post type can answer different questions by changing Query controls rather than rebuilding presentation. One side shows recent activity; the other acts like an alphabetical index.', 'systemstrap' ); ?></p>
         <!-- /wp:paragraph -->
 
         <!-- wp:columns {"className":"is-style-equal-heights"} -->
@@ -514,7 +514,7 @@
             <div class="wp-block-column"><!-- wp:group {"className":"is-style-system-panel","backgroundColor":"base","layout":{"type":"constrained"}} -->
                 <div class="wp-block-group is-style-system-panel has-base-background-color has-background"><!-- wp:group {"className":"is-style-system-panel-header","layout":{"type":"default"}} -->
                     <div class="wp-block-group is-style-system-panel-header"><!-- wp:heading {"level":4} -->
-                        <h4 class="wp-block-heading">Newest First</h4>
+                        <h4 class="wp-block-heading"><?php esc_html_e( 'Newest First', 'systemstrap' ); ?></h4>
                         <!-- /wp:heading -->
                     </div>
                     <!-- /wp:group -->
@@ -536,7 +536,7 @@
             <div class="wp-block-column"><!-- wp:group {"className":"is-style-system-flat-panel","backgroundColor":"base","layout":{"type":"constrained"}} -->
                 <div class="wp-block-group is-style-system-flat-panel has-base-background-color has-background"><!-- wp:group {"className":"is-style-system-panel-header","layout":{"type":"default"}} -->
                     <div class="wp-block-group is-style-system-panel-header"><!-- wp:heading {"level":4} -->
-                        <h4 class="wp-block-heading">Alphabetical Index</h4>
+                        <h4 class="wp-block-heading"><?php esc_html_e( 'Alphabetical Index', 'systemstrap' ); ?></h4>
                         <!-- /wp:heading -->
                     </div>
                     <!-- /wp:group -->
@@ -560,18 +560,18 @@
 
     <!-- wp:group {"layout":{"type":"constrained"}} -->
     <div class="wp-block-group"><!-- wp:heading -->
-        <h2 class="wp-block-heading">Compact Index vs Editorial Cards</h2>
+        <h2 class="wp-block-heading"><?php esc_html_e( 'Compact Index vs Editorial Cards', 'systemstrap' ); ?></h2>
         <!-- /wp:heading -->
 
         <!-- wp:paragraph -->
-        <p>Post Template layout is presentation. The left side behaves like a compact directory; the right side gives the same content room to breathe as editorial cards.</p>
+        <p><?php esc_html_e( 'Post Template layout is presentation. The left side behaves like a compact directory; the right side gives the same content room to breathe as editorial cards.', 'systemstrap' ); ?></p>
         <!-- /wp:paragraph -->
 
         <!-- wp:columns {"className":"is-style-default"} -->
         <div class="wp-block-columns is-style-default"><!-- wp:column -->
             <div class="wp-block-column"><!-- wp:group {"className":"is-style-system-flat-panel","backgroundColor":"base","layout":{"type":"constrained"}} -->
                 <div class="wp-block-group is-style-system-flat-panel has-base-background-color has-background"><!-- wp:heading {"level":4} -->
-                    <h4 class="wp-block-heading">Compact Index</h4>
+                    <h4 class="wp-block-heading"><?php esc_html_e( 'Compact Index', 'systemstrap' ); ?></h4>
                     <!-- /wp:heading -->
 
                     <!-- wp:separator -->
@@ -611,7 +611,7 @@
 
                         <!-- wp:post-excerpt {"moreText":"","excerptLength":18} /-->
 
-                        <!-- wp:read-more {"content":"Read article"} /-->
+                        <!-- wp:read-more {<?php echo substr( serialize_block_attributes( array( 'content' => __( 'Read article', 'systemstrap' ) ) ), 1, -1 ); ?>} /-->
                     </div>
                     <!-- /wp:group -->
                     <!-- /wp:post-template -->
@@ -626,11 +626,11 @@
 
     <!-- wp:group {"layout":{"type":"constrained"}} -->
     <div class="wp-block-group"><!-- wp:heading -->
-        <h2 class="wp-block-heading">Pagination Registry</h2>
+        <h2 class="wp-block-heading"><?php esc_html_e( 'Pagination Registry', 'systemstrap' ); ?></h2>
         <!-- /wp:heading -->
 
         <!-- wp:paragraph -->
-        <p>One Query provides the page state while seven Pagination blocks exercise the complete SystemStrap pagination family. Previous, Numbers, and Next remain ordinary Core children in every treatment.</p>
+        <p><?php esc_html_e( 'One Query provides the page state while seven Pagination blocks exercise the complete SystemStrap pagination family. Previous, Numbers, and Next remain ordinary Core children in every treatment.', 'systemstrap' ); ?></p>
         <!-- /wp:paragraph -->
 
         <!-- wp:query {"queryId":907,"query":{"perPage":1,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false,"excludeCurrent":null}} -->
@@ -641,7 +641,7 @@
             <!-- wp:columns {"className":"is-style-equal-heights"} -->
             <div class="wp-block-columns is-style-equal-heights"><!-- wp:column -->
                 <div class="wp-block-column"><!-- wp:paragraph -->
-                    <p><strong>System UI</strong></p>
+                    <p><?php echo wp_kses_post( __( '<strong>System UI</strong>', 'systemstrap' ) ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:query-pagination {"className":"is-style-system-ui-pagination","layout":{"type":"flex","justifyContent":"space-between"}} -->
@@ -656,7 +656,7 @@
 
                 <!-- wp:column -->
                 <div class="wp-block-column"><!-- wp:paragraph -->
-                    <p><strong>Badge</strong></p>
+                    <p><?php echo wp_kses_post( __( '<strong>Badge</strong>', 'systemstrap' ) ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:query-pagination {"className":"is-style-system-ui-pagination-badge","layout":{"type":"flex","justifyContent":"space-between"}} -->
@@ -671,7 +671,7 @@
 
                 <!-- wp:column -->
                 <div class="wp-block-column"><!-- wp:paragraph -->
-                    <p><strong>Outline</strong></p>
+                    <p><?php echo wp_kses_post( __( '<strong>Outline</strong>', 'systemstrap' ) ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:query-pagination {"className":"is-style-system-ui-pagination-outline","layout":{"type":"flex","justifyContent":"space-between"}} -->
@@ -689,7 +689,7 @@
             <!-- wp:columns {"className":"is-style-equal-heights"} -->
             <div class="wp-block-columns is-style-equal-heights"><!-- wp:column -->
                 <div class="wp-block-column"><!-- wp:paragraph -->
-                    <p><strong>Pill</strong></p>
+                    <p><?php echo wp_kses_post( __( '<strong>Pill</strong>', 'systemstrap' ) ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:query-pagination {"className":"is-style-system-ui-pagination-pill","layout":{"type":"flex","justifyContent":"space-between"}} -->
@@ -704,7 +704,7 @@
 
                 <!-- wp:column -->
                 <div class="wp-block-column"><!-- wp:paragraph -->
-                    <p><strong>Pill Outline</strong></p>
+                    <p><?php echo wp_kses_post( __( '<strong>Pill Outline</strong>', 'systemstrap' ) ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:query-pagination {"className":"is-style-system-ui-pagination-pill-outline","layout":{"type":"flex","justifyContent":"space-between"}} -->
@@ -719,7 +719,7 @@
 
                 <!-- wp:column -->
                 <div class="wp-block-column"><!-- wp:paragraph -->
-                    <p><strong>Square</strong></p>
+                    <p><?php echo wp_kses_post( __( '<strong>Square</strong>', 'systemstrap' ) ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:query-pagination {"className":"is-style-system-ui-pagination-square","layout":{"type":"flex","justifyContent":"space-between"}} -->
@@ -734,7 +734,7 @@
 
                 <!-- wp:column -->
                 <div class="wp-block-column"><!-- wp:paragraph -->
-                    <p><strong>Square Outline</strong></p>
+                    <p><?php echo wp_kses_post( __( '<strong>Square Outline</strong>', 'systemstrap' ) ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:query-pagination {"className":"is-style-system-ui-pagination-square-outline","layout":{"type":"flex","justifyContent":"space-between"}} -->
@@ -755,11 +755,11 @@
 
     <!-- wp:group {"layout":{"type":"constrained"}} -->
     <div class="wp-block-group"><!-- wp:heading -->
-        <h2 class="wp-block-heading">Pagination Accent Stress</h2>
+        <h2 class="wp-block-heading"><?php esc_html_e( 'Pagination Accent Stress', 'systemstrap' ); ?></h2>
         <!-- /wp:heading -->
 
         <!-- wp:paragraph -->
-        <p>Pagination accepts normal authored color context. These specimens deliberately vary semantic background ownership while keeping the structural pagination style unchanged.</p>
+        <p><?php esc_html_e( 'Pagination accepts normal authored color context. These specimens deliberately vary semantic background ownership while keeping the structural pagination style unchanged.', 'systemstrap' ); ?></p>
         <!-- /wp:paragraph -->
 
         <!-- wp:query {"queryId":908,"query":{"perPage":1,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false,"excludeCurrent":null}} -->
@@ -770,7 +770,7 @@
             <!-- wp:columns {"className":"is-style-equal-heights"} -->
             <div class="wp-block-columns is-style-equal-heights"><!-- wp:column -->
                 <div class="wp-block-column"><!-- wp:paragraph -->
-                    <p><strong>Success Pill</strong></p>
+                    <p><?php echo wp_kses_post( __( '<strong>Success Pill</strong>', 'systemstrap' ) ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:query-pagination {"className":"is-style-system-ui-pagination-pill","backgroundColor":"success","layout":{"type":"flex","justifyContent":"space-between"}} -->
@@ -785,7 +785,7 @@
 
                 <!-- wp:column -->
                 <div class="wp-block-column"><!-- wp:paragraph -->
-                    <p><strong>Info Outline</strong></p>
+                    <p><?php echo wp_kses_post( __( '<strong>Info Outline</strong>', 'systemstrap' ) ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:query-pagination {"className":"is-style-system-ui-pagination-outline","backgroundColor":"info","layout":{"type":"flex","justifyContent":"space-between"}} -->
@@ -800,7 +800,7 @@
 
                 <!-- wp:column -->
                 <div class="wp-block-column"><!-- wp:paragraph -->
-                    <p><strong>Warning Square</strong></p>
+                    <p><?php echo wp_kses_post( __( '<strong>Warning Square</strong>', 'systemstrap' ) ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:query-pagination {"className":"is-style-system-ui-pagination-square","backgroundColor":"warning","layout":{"type":"flex","justifyContent":"space-between"}} -->
@@ -815,7 +815,7 @@
 
                 <!-- wp:column -->
                 <div class="wp-block-column"><!-- wp:paragraph -->
-                    <p><strong>Danger Badge</strong></p>
+                    <p><?php echo wp_kses_post( __( '<strong>Danger Badge</strong>', 'systemstrap' ) ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:query-pagination {"className":"is-style-system-ui-pagination-badge","backgroundColor":"danger","layout":{"type":"flex","justifyContent":"space-between"}} -->
@@ -836,17 +836,17 @@
 
     <!-- wp:group {"layout":{"type":"constrained"}} -->
     <div class="wp-block-group"><!-- wp:heading -->
-        <h2 class="wp-block-heading">Query Total + Pagination</h2>
+        <h2 class="wp-block-heading"><?php esc_html_e( 'Query Total + Pagination', 'systemstrap' ); ?></h2>
         <!-- /wp:heading -->
 
         <!-- wp:paragraph -->
-        <p>Query Total communicates result position while Pagination owns movement. They can share a footer without either block pretending to own the other.</p>
+        <p><?php esc_html_e( 'Query Total communicates result position while Pagination owns movement. They can share a footer without either block pretending to own the other.', 'systemstrap' ); ?></p>
         <!-- /wp:paragraph -->
 
         <!-- wp:group {"className":"is-style-system-panel","backgroundColor":"base","layout":{"type":"default"}} -->
         <div class="wp-block-group is-style-system-panel has-base-background-color has-background"><!-- wp:group {"className":"is-style-system-panel-header","layout":{"type":"default"}} -->
             <div class="wp-block-group is-style-system-panel-header"><!-- wp:heading {"level":3} -->
-                <h3 class="wp-block-heading">Result Browser</h3>
+                <h3 class="wp-block-heading"><?php esc_html_e( 'Result Browser', 'systemstrap' ); ?></h3>
                 <!-- /wp:heading -->
             </div>
             <!-- /wp:group -->
@@ -879,11 +879,11 @@
 
     <!-- wp:group {"layout":{"type":"constrained"}} -->
     <div class="wp-block-group"><!-- wp:heading -->
-        <h2 class="wp-block-heading">Empty-State Contract</h2>
+        <h2 class="wp-block-heading"><?php esc_html_e( 'Empty-State Contract', 'systemstrap' ); ?></h2>
         <!-- /wp:heading -->
 
         <!-- wp:paragraph -->
-        <p>These Queries deliberately search for a fixture string that should not exist. Each Query owns only its empty-state message. A search-results page can provide one prominent Search control above the entire results region instead of duplicating Search inside every Query.</p>
+        <p><?php esc_html_e( 'These Queries deliberately search for a fixture string that should not exist. Each Query owns only its empty-state message. A search-results page can provide one prominent Search control above the entire results region instead of duplicating Search inside every Query.', 'systemstrap' ); ?></p>
         <!-- /wp:paragraph -->
 
         <!-- wp:columns {"className":"is-style-equal-heights"} -->
@@ -895,7 +895,7 @@
 
                     <!-- wp:query-no-results -->
                     <!-- wp:paragraph -->
-                    <p>Nothing found. Try another search term or browse from a different starting point.</p>
+                    <p><?php esc_html_e( 'Nothing found. Try another search term or browse from a different starting point.', 'systemstrap' ); ?></p>
                     <!-- /wp:paragraph -->
                     <!-- /wp:query-no-results -->
                 </div>
@@ -912,11 +912,11 @@
                     <!-- wp:query-no-results -->
                     <!-- wp:group {"className":"is-style-system-flat-panel","backgroundColor":"base","layout":{"type":"constrained"}} -->
                     <div class="wp-block-group is-style-system-flat-panel has-base-background-color has-background"><!-- wp:heading {"level":4} -->
-                        <h4 class="wp-block-heading">No directory entries</h4>
+                        <h4 class="wp-block-heading"><?php esc_html_e( 'No directory entries', 'systemstrap' ); ?></h4>
                         <!-- /wp:heading -->
 
                         <!-- wp:paragraph -->
-                        <p>No listings matched the current query.</p>
+                        <p><?php esc_html_e( 'No listings matched the current query.', 'systemstrap' ); ?></p>
                         <!-- /wp:paragraph -->
                     </div>
                     <!-- /wp:group -->
@@ -935,11 +935,11 @@
                     <!-- wp:query-no-results -->
                     <!-- wp:group {"className":"is-style-system-panel","backgroundColor":"base","layout":{"type":"constrained"}} -->
                     <div class="wp-block-group is-style-system-panel has-base-background-color has-background"><!-- wp:heading {"level":4} -->
-                        <h4 class="wp-block-heading">No posts available</h4>
+                        <h4 class="wp-block-heading"><?php esc_html_e( 'No posts available', 'systemstrap' ); ?></h4>
                         <!-- /wp:heading -->
 
                         <!-- wp:paragraph -->
-                        <p>There are no posts to display for this filter. Change the filter or continue browsing elsewhere.</p>
+                        <p><?php esc_html_e( 'There are no posts to display for this filter. Change the filter or continue browsing elsewhere.', 'systemstrap' ); ?></p>
                         <!-- /wp:paragraph -->
                     </div>
                     <!-- /wp:group -->
@@ -955,11 +955,11 @@
 
     <!-- wp:group {"layout":{"type":"constrained"}} -->
     <div class="wp-block-group"><!-- wp:heading -->
-        <h2 class="wp-block-heading">SystemStrap Query Control Center</h2>
+        <h2 class="wp-block-heading"><?php esc_html_e( 'SystemStrap Query Control Center', 'systemstrap' ); ?></h2>
         <!-- /wp:heading -->
 
         <!-- wp:paragraph -->
-        <p>The final fixture treats Query as an application surface without abandoning native post blocks: Panel framing, live result count, compact metadata, badges, dynamic post data, and pagination all stay composable.</p>
+        <p><?php esc_html_e( 'The final fixture treats Query as an application surface without abandoning native post blocks: Panel framing, live result count, compact metadata, badges, dynamic post data, and pagination all stay composable.', 'systemstrap' ); ?></p>
         <!-- /wp:paragraph -->
 
         <!-- wp:group {"tagName":"section","metadata":{"patternName":"systemstrap/query-latest-posts-list","categories":["posts"],"name":"Latest Posts List"},"className":"query-latest-posts is-style-system-flat-panel","backgroundColor":"tertiary-bg","layout":{"type":"constrained"}} -->
@@ -967,17 +967,17 @@
             <div class="wp-block-group is-style-system-panel-header has-secondary-bg-background-color has-background"><!-- wp:group {"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
                 <div class="wp-block-group"><!-- wp:group {"layout":{"type":"constrained"}} -->
                     <div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-system-badge","fontSize":"small"} -->
-                        <p class="is-style-system-badge has-small-font-size"><strong><mark style="background-color:#009933" class="has-inline-color has-light-color">CONTENT</mark> // <mark style="background-color:#DD823B" class="has-inline-color has-light-color">LIVE INDEX</mark></strong></p>
+                        <p class="is-style-system-badge has-small-font-size"><strong><mark style="background-color:#009933" class="has-inline-color has-light-color"><?php esc_html_e( 'CONTENT', 'systemstrap' ); ?></mark> // <mark style="background-color:#DD823B" class="has-inline-color has-light-color"><?php esc_html_e( 'LIVE INDEX', 'systemstrap' ); ?></mark></strong></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:heading {"level":3} -->
-                        <h3 class="wp-block-heading">Query Control Center</h3>
+                        <h3 class="wp-block-heading"><?php esc_html_e( 'Query Control Center', 'systemstrap' ); ?></h3>
                         <!-- /wp:heading -->
                     </div>
                     <!-- /wp:group -->
 
                     <!-- wp:paragraph {"className":"is-style-system-badge"} -->
-                    <p class="is-style-system-badge"><mark style="background-color:#0085BA" class="has-inline-color has-light-color">Dynamic</mark></p>
+                    <p class="is-style-system-badge"><mark style="background-color:#0085BA" class="has-inline-color has-light-color"><?php esc_html_e( 'Dynamic', 'systemstrap' ); ?></mark></p>
                     <!-- /wp:paragraph -->
                 </div>
                 <!-- /wp:group -->
@@ -1018,7 +1018,7 @@
 
                 <!-- wp:query-no-results -->
                 <!-- wp:paragraph {"className":"query-latest-posts__empty","style":{"spacing":{"padding":{"right":"var:preset|spacing|30","left":"var:preset|spacing|30"}}}} -->
-                <p class="query-latest-posts__empty" style="padding-right:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--30)">No posts were found.</p>
+                <p class="query-latest-posts__empty" style="padding-right:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--30)"><?php esc_html_e( 'No posts were found.', 'systemstrap' ); ?></p>
                 <!-- /wp:paragraph -->
                 <!-- /wp:query-no-results -->
 

@@ -431,7 +431,7 @@ add_filter(
 			$processor,
 			array(
 				'role'       => 'toolbar',
-				'aria-label' => 'Toolbar',
+				'aria-label' => __('Toolbar', 'systemstrap'),
 			)
 		);
 
@@ -458,7 +458,7 @@ add_filter(
 			$processor,
 			array(
 				'role'       => 'group',
-				'aria-label' => 'Button group',
+				'aria-label' => __('Button group', 'systemstrap'),
 			)
 		);
 
@@ -516,7 +516,7 @@ add_filter(
 			$processor->set_attribute('role', 'navigation');
 		}
 
-		$processor->set_attribute('aria-label', 'Breadcrumbs');
+		$processor->set_attribute('aria-label', __('Breadcrumbs', 'systemstrap'));
 		return $processor->get_updated_html();
 	},
 	10,
@@ -591,91 +591,91 @@ function strap_get_main_page_semantics(string $class_name): array
 {
 	$semantics = array(
 		'itemtype'   => 'WebPage',
-		'aria_label' => 'Main content',
+		'aria_label' => __('Main content', 'systemstrap'),
 	);
 
 	if (str_contains($class_name, 'main-search')) {
 		$semantics['itemtype']   = 'SearchResultsPage';
 		$semantics['aria_label'] = str_contains($class_name, 'main-woocommerce-product-search')
-			? 'Product search results'
-			: 'Search results';
+			? __('Product search results', 'systemstrap')
+			: __('Search results', 'systemstrap');
 		return $semantics;
 	}
 
 	if (str_contains($class_name, 'main-woocommerce-single-product')) {
 		$semantics['itemtype']   = 'ItemPage';
-		$semantics['aria_label'] = 'Product';
+		$semantics['aria_label'] = __('Product', 'systemstrap');
 		return $semantics;
 	}
 
 	if (str_contains($class_name, 'main-woocommerce-catalog')) {
 		$semantics['itemtype']   = 'CollectionPage';
-		$semantics['aria_label'] = 'Product catalog';
+		$semantics['aria_label'] = __('Product catalog', 'systemstrap');
 		return $semantics;
 	}
 
 	if (str_contains($class_name, 'main-woocommerce-cart')) {
-		$semantics['aria_label'] = 'Shopping cart';
+		$semantics['aria_label'] = __('Shopping cart', 'systemstrap');
 		return $semantics;
 	}
 
 	if (str_contains($class_name, 'main-woocommerce-checkout')) {
-		$semantics['aria_label'] = 'Checkout';
+		$semantics['aria_label'] = __('Checkout', 'systemstrap');
 		return $semantics;
 	}
 
 	if (str_contains($class_name, 'main-woocommerce-order-confirmation')) {
-		$semantics['aria_label'] = 'Order confirmation';
+		$semantics['aria_label'] = __('Order confirmation', 'systemstrap');
 		return $semantics;
 	}
 
 	if (str_contains($class_name, 'main-woocommerce-account')) {
-		$semantics['aria_label'] = 'My account';
+		$semantics['aria_label'] = __('My account', 'systemstrap');
 		return $semantics;
 	}
 
 	if (str_contains($class_name, 'main-buddypress') && function_exists('is_buddypress') && is_buddypress()) {
 		if (function_exists('bp_is_register_page') && bp_is_register_page()) {
-			$semantics['aria_label'] = 'Registration';
+			$semantics['aria_label'] = __('Registration', 'systemstrap');
 			return $semantics;
 		}
 
 		if (function_exists('bp_is_activation_page') && bp_is_activation_page()) {
-			$semantics['aria_label'] = 'Activation';
+			$semantics['aria_label'] = __('Activation', 'systemstrap');
 			return $semantics;
 		}
 
 		if (function_exists('bp_is_messages_component') && bp_is_messages_component()) {
-			$semantics['aria_label'] = 'Messages';
+			$semantics['aria_label'] = __('Messages', 'systemstrap');
 			return $semantics;
 		}
 
 		if (function_exists('bp_is_notifications_component') && bp_is_notifications_component()) {
-			$semantics['aria_label'] = 'Notifications';
+			$semantics['aria_label'] = __('Notifications', 'systemstrap');
 			return $semantics;
 		}
 
 		if (function_exists('bp_is_settings_component') && bp_is_settings_component()) {
-			$semantics['aria_label'] = 'Settings';
+			$semantics['aria_label'] = __('Settings', 'systemstrap');
 			return $semantics;
 		}
 
 		if (function_exists('bp_is_user') && bp_is_user()) {
 			$semantics['itemtype']   = 'ProfilePage';
-			$semantics['aria_label'] = 'Member profile';
+			$semantics['aria_label'] = __('Member profile', 'systemstrap');
 			return $semantics;
 		}
 
 		if (function_exists('bp_is_group') && bp_is_group()) {
-			$semantics['aria_label'] = 'Group';
+			$semantics['aria_label'] = __('Group', 'systemstrap');
 			return $semantics;
 		}
 
 		$directory_contexts = array(
-			'bp_is_activity_directory' => 'Activity',
-			'bp_is_members_directory'  => 'Members directory',
-			'bp_is_groups_directory'   => 'Groups directory',
-			'bp_is_blogs_directory'    => 'Sites directory',
+			'bp_is_activity_directory' => __('Activity', 'systemstrap'),
+			'bp_is_members_directory'  => __('Members directory', 'systemstrap'),
+			'bp_is_groups_directory'   => __('Groups directory', 'systemstrap'),
+			'bp_is_blogs_directory'    => __('Sites directory', 'systemstrap'),
 		);
 
 		foreach ($directory_contexts as $callback => $label) {
@@ -686,7 +686,7 @@ function strap_get_main_page_semantics(string $class_name): array
 			}
 		}
 
-		$semantics['aria_label'] = 'BuddyPress';
+		$semantics['aria_label'] = __('BuddyPress', 'systemstrap');
 		return $semantics;
 	}
 
@@ -713,7 +713,7 @@ function strap_structured_data_parts_block_filter(string $block_content, array $
 			array(
 				'id'         => 'masthead',
 				'role'       => 'banner',
-				'aria-label' => 'Site header',
+				'aria-label' => __('Site header', 'systemstrap'),
 				'itemscope'  => true,
 				'itemtype'   => 'https://schema.org/WPHeader',
 			)
@@ -742,7 +742,7 @@ function strap_structured_data_parts_block_filter(string $block_content, array $
 			array(
 				'id'         => 'colophon',
 				'role'       => 'contentinfo',
-				'aria-label' => 'Site footer',
+				'aria-label' => __('Site footer', 'systemstrap'),
 				'itemscope'  => true,
 				'itemtype'   => 'https://schema.org/WPFooter',
 			)
@@ -751,7 +751,7 @@ function strap_structured_data_parts_block_filter(string $block_content, array $
 	}
 
 	if (str_contains($class_name, 'secondary-content') || str_contains($class_name, 'tertiary-content')) {
-		$label = str_contains($class_name, 'tertiary-content') ? 'Tertiary content' : 'Secondary content';
+		$label = str_contains($class_name, 'tertiary-content') ? __('Tertiary content', 'systemstrap') : __('Secondary content', 'systemstrap');
 
 		strap_html_processor_set_attributes(
 			$processor,
@@ -830,7 +830,7 @@ function strap_entry_meta_content_block_filter(string $block_content, array $blo
 		return $block_content;
 	}
 
-	$processor->set_attribute('aria-label', 'Entry meta');
+	$processor->set_attribute('aria-label', __('Entry meta', 'systemstrap'));
 	return $processor->get_updated_html();
 }
 
@@ -847,7 +847,7 @@ function strap_post_nav_content_block_filter(string $block_content, array $block
 		return $block_content;
 	}
 
-	$processor->set_attribute('aria-label', 'Post navigation');
+	$processor->set_attribute('aria-label', __('Post navigation', 'systemstrap'));
 	return $processor->get_updated_html();
 }
 
@@ -901,7 +901,7 @@ function strap_categories_content_block_filter(string $block_content, array $blo
 			$processor,
 			array(
 				'role'       => 'list',
-				'aria-label' => 'Categories',
+				'aria-label' => __('Categories', 'systemstrap'),
 			)
 		);
 	}
@@ -926,7 +926,7 @@ function strap_archives_content_block_filter(string $block_content, array $block
 			$processor,
 			array(
 				'role'       => 'list',
-				'aria-label' => 'Archives',
+				'aria-label' => __('Archives', 'systemstrap'),
 			)
 		);
 	}
@@ -948,7 +948,7 @@ function strap_social_links_block_filter(string $block_content, array $block): s
 	if ($processor->next_tag('UL')) {
 		$processor->set_attribute('role', 'list');
 		if (false === $processor->get_attribute('aria-label')) {
-			$processor->set_attribute('aria-label', 'Social links');
+			$processor->set_attribute('aria-label', __('Social links', 'systemstrap'));
 		}
 	}
 
@@ -966,7 +966,7 @@ function strap_search_block_filter(string $block_content, array $block): string
 		return $block_content;
 	}
 
-	$label = ! empty($block['attrs']['label']) ? wp_strip_all_tags($block['attrs']['label']) : 'Search';
+	$label = ! empty($block['attrs']['label']) ? wp_strip_all_tags($block['attrs']['label']) : __('Search', 'systemstrap');
 	if (false === $processor->get_attribute('aria-label')) {
 		$processor->set_attribute('aria-label', $label);
 	}
@@ -986,11 +986,11 @@ function strap_post_comments_form_block_filter(string $block_content, array $blo
 	}
 
 	if ($processor->next_tag()) {
-		$processor->set_attribute('aria-label', 'Comment form');
+		$processor->set_attribute('aria-label', __('Comment form', 'systemstrap'));
 	}
 
 	if ($processor->next_tag('FORM') && false === $processor->get_attribute('aria-label')) {
-		$processor->set_attribute('aria-label', 'Comment submission form');
+		$processor->set_attribute('aria-label', __('Comment submission form', 'systemstrap'));
 	}
 
 	return $processor->get_updated_html();
@@ -1195,6 +1195,7 @@ function strap_post_author_name_block_filter(string $block_content, array $block
 			'<a href="%1$s" target="%2$s" class="wp-block-post-author-name__link url fn n" title="%3$s" rel="author" itemprop="url"><span class="author-name" itemprop="name">%4$s</span></a>',
 			esc_url(get_author_posts_url($author_id)),
 			esc_attr($block['attrs']['linkTarget'] ?? '_self'),
+			/* translators: %s: Post author name. */
 			esc_attr(sprintf(__('View all posts by %s', 'systemstrap'), $author_name_text)),
 			esc_html($author_name_text)
 		);
@@ -1323,7 +1324,7 @@ function strap_tag_cloud_block_filter(string $block_content, array $block): stri
 	}
 
 	if ($processor->next_tag('P')) {
-		$processor->set_attribute('aria-label', 'Tag cloud');
+		$processor->set_attribute('aria-label', __('Tag cloud', 'systemstrap'));
 	}
 
 	while ($processor->next_tag('A')) {
@@ -1345,9 +1346,10 @@ function strap_post_terms_block_filter(string $block_content, array $block): str
 	}
 
 	$term  = ! empty($block['attrs']['term']) ? sanitize_key($block['attrs']['term']) : '';
-	$label = 'Post taxonomy';
+	$label = __('Post taxonomy', 'systemstrap');
 	if ($term) {
-		$label = 'Post ' . sanitize_text_field($term);
+		/* translators: %s: Taxonomy slug. */
+		$label = sprintf(__('Post %s', 'systemstrap'), sanitize_text_field($term));
 	}
 
 	if (in_array($processor->get_tag(), array('UL', 'OL'), true)) {
@@ -1560,7 +1562,7 @@ function strap_buddypress_semantic_block_filter(string $block_content, array $bl
 			$processor,
 			array(
 				'role'       => 'feed',
-				'aria-label' => 'Activity feed',
+				'aria-label' => __('Activity feed', 'systemstrap'),
 			)
 		);
 		return $processor->get_updated_html();
@@ -1571,7 +1573,7 @@ function strap_buddypress_semantic_block_filter(string $block_content, array $bl
 			$processor,
 			array(
 				'role'       => 'region',
-				'aria-label' => 'Members directory',
+				'aria-label' => __('Members directory', 'systemstrap'),
 			)
 		);
 		return $processor->get_updated_html();
@@ -1582,7 +1584,7 @@ function strap_buddypress_semantic_block_filter(string $block_content, array $bl
 			$processor,
 			array(
 				'role'       => 'region',
-				'aria-label' => 'Groups directory',
+				'aria-label' => __('Groups directory', 'systemstrap'),
 			)
 		);
 		return $processor->get_updated_html();
@@ -1593,7 +1595,7 @@ function strap_buddypress_semantic_block_filter(string $block_content, array $bl
 			$processor,
 			array(
 				'role'       => 'region',
-				'aria-label' => 'Sites directory',
+				'aria-label' => __('Sites directory', 'systemstrap'),
 			)
 		);
 		return $processor->get_updated_html();

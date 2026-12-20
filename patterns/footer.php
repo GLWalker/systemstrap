@@ -46,15 +46,15 @@
 
 				<!-- wp:navigation {"metadata":{"ignoredHookedBlocks":["woocommerce/customer-account","woocommerce/mini-cart"]},"overlayMenu":"never","style":{"spacing":{"blockGap":"var(--wp--custom--navigation-gap)"}},"layout":{"type":"flex","justifyContent":"right","flexWrap":"wrap"}} -->
 
-					<!-- wp:home-link {"label":"<?php echo esc_attr_x( 'Home', 'footer navigation label', 'systemstrap' ); ?>"} /-->
+					<!-- wp:home-link {<?php echo substr( serialize_block_attributes( array( 'label' => _x( 'Home', 'footer navigation label', 'systemstrap' ) ) ), 1, -1 ); ?>} /-->
 
-					<!-- wp:navigation-link {"label":"<?php echo esc_attr_x( 'Colors', 'footer navigation label', 'systemstrap' ); ?>","url":"<?php echo esc_url( home_url( '/#colors' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
+					<!-- wp:navigation-link {<?php echo substr( serialize_block_attributes( array( 'label' => _x( 'Colors', 'footer navigation label', 'systemstrap' ) ) ), 1, -1 ); ?>,"url":"<?php echo esc_url( home_url( '/#colors' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
 
-					<!-- wp:navigation-link {"label":"<?php echo esc_attr_x( 'Styles', 'footer navigation label', 'systemstrap' ); ?>","url":"<?php echo esc_url( home_url( '/#theme-styles' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
+					<!-- wp:navigation-link {<?php echo substr( serialize_block_attributes( array( 'label' => _x( 'Styles', 'footer navigation label', 'systemstrap' ) ) ), 1, -1 ); ?>,"url":"<?php echo esc_url( home_url( '/#theme-styles' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
 
-					<!-- wp:navigation-link {"label":"<?php echo esc_attr_x( 'Type', 'footer navigation label', 'systemstrap' ); ?>","url":"<?php echo esc_url( home_url( '/#typography' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
+					<!-- wp:navigation-link {<?php echo substr( serialize_block_attributes( array( 'label' => _x( 'Type', 'footer navigation label', 'systemstrap' ) ) ), 1, -1 ); ?>,"url":"<?php echo esc_url( home_url( '/#typography' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
 
-					<!-- wp:navigation-link {"label":"<?php echo esc_attr_x( 'Publish', 'footer navigation label', 'systemstrap' ); ?>","url":"<?php echo esc_url( home_url( '/#publishing' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
+					<!-- wp:navigation-link {<?php echo substr( serialize_block_attributes( array( 'label' => _x( 'Publish', 'footer navigation label', 'systemstrap' ) ) ), 1, -1 ); ?>,"url":"<?php echo esc_url( home_url( '/#publishing' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
 
 				<!-- /wp:navigation -->
 
@@ -96,7 +96,7 @@
 			<!-- wp:paragraph {"fontSize":"small"} -->
 			<p class="has-small-font-size">
 	<?php esc_html_e( 'Designed with', 'systemstrap' ); ?>
-	<a href="<?php echo esc_url( 'https://wordpress.org/' ); ?>">WordPress</a>
+	<a href="<?php echo esc_url( 'https://wordpress.org/' ); ?>"><?php esc_html_e( 'WordPress', 'systemstrap' ); ?></a>
 </p>
 			<!-- /wp:paragraph -->
 
